@@ -1171,7 +1171,7 @@
       "sub": "算术几何",
       "since": "",
       "proposer": "Boris Zilber、Richard Pink",
-      "summary": "多个特殊条件同时成立的点或子簇，被称为意外相交。有限性描述这些交集为何稀少。",
+      "summary": "Zilber–Pink 猜想预言异常的特殊相交受到有限性约束。12 月 7 日，Alpöge 与合作者宣布借助 Claude 得到所有混合 Shimura 簇的有效结果。截至快照，公开包给出了目标和有效界的表述，完整证明尚待公开核验。",
       "statement": "对混合 Shimura 簇中的不可约代数子簇 V，按照特殊闭包维数与自身维数之差定义缺陷，V 中最优子簇应该只有有限多个。",
       "aliases": [
         "Zilber–Pink conjecture for mixed Shimura varieties",
@@ -1193,7 +1193,7 @@
           "date": "2026-12-07",
           "kind": "公告",
           "title": "公开 ZilberPinkConjecture 的 Lean 陈述",
-          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 ZilberPinkConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "detail": "作者宣布得到有效 Zilber–Pink。ZilberPinkConjecture.lean 将纯与混合 Shimura 簇上的猜想及各自的有效界合为一个 Statement，末行 theorem statement : Statement := sorry 使用了证明占位符。另一个文件 ZilberPinkHeights.lean 的高度界也使用同一占位符。",
           "source": "https://alpo.ge/statements_only.tar.gz",
           "major": true,
           "model": "Claude（型号未公开）",
@@ -1512,7 +1512,7 @@
       "sub": "微分拓扑",
       "since": "",
       "proposer": "四维光滑流形分类问题",
-      "summary": "两个流形可以在连续意义下一样，却不能通过处处光滑、且逆也光滑的坐标对应相认。四维球面正是这样的例子吗？",
+      "summary": "一个流形可以与标准四维球面同胚，却不能通过光滑且逆也光滑的映射与它对应。OpenAI 和 Alpöge 使用 Anthropic 内部 Claude 制作的两个独立 Lean 工程都给出了反例。Sutherland 已复核两个工程，并在 Lean 中核对了它们所用命题之间的关系。",
       "statement": "每个与标准 S⁴ 同胚的光滑闭四维流形是否与标准 S⁴ 微分同胚？",
       "aliases": [
         "SPC4",
@@ -1530,6 +1530,14 @@
         {
           "label": "精确挑战命题",
           "url": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.lean"
+        },
+        {
+          "label": "Manolescu 发布的 Claude 证明与作者说明",
+          "url": "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2"
+        },
+        {
+          "label": "Sutherland 对两个 Lean 工程的命题比对与检查日志",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/"
         }
       ],
       "events": [
@@ -1544,6 +1552,26 @@
           "lead": "ai",
           "model": "OpenAI 内部模型",
           "batch": "openai-dec4"
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "独立证明",
+          "title": "Alpöge 与 Claude 的四维反例 Lean 工程公开",
+          "detail": "Alpöge 使用 Anthropic 内部 Claude 生成 Lean 代码，Manolescu 等拓扑学家获许可后发布。主定理 MonopoleEquations.existsExoticFourSphere 给出一个紧、Hausdorff、第二可数的光滑四维流形，它与标准四维球面同伦等价，却不微分同胚。",
+          "model": "Anthropic Claude 内部模型",
+          "people": ["Levent Alpöge", "Ciprian Manolescu"],
+          "source": "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2",
+          "major": true
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "Lean 验证",
+          "title": "Claude 的四维反例通过独立 Lean 核验",
+          "detail": "Andrew Sutherland 的日志于 02:12 UTC 更新，列出两个独立工程的编译、内核回放和定理比较。Lean 比对证明 Anthropic 给出的同伦等价反例蕴含 OpenAI 的挑战命题；结合同一页面核验的 Freedman 定理可得到同胚版本。",
+          "model": "Anthropic Claude 内部模型",
+          "people": ["Andrew Sutherland"],
+          "source": "https://math.mit.edu/~drew/exotic4sphere/",
+          "major": true
         }
       ]
     },
