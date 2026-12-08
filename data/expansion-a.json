@@ -1,0 +1,652 @@
+{
+  "problems": [
+    {
+      "id": "farrell-jones-k",
+      "zh": "群环的 K 理论组装猜想",
+      "en": "K-theoretic Farrell–Jones conjecture",
+      "field": "代数",
+      "sub": "代数 K 理论",
+      "aliases": [
+        "Farrell Jones",
+        "FJC"
+      ],
+      "tags": [
+        "群论",
+        "代数拓扑与同伦论"
+      ],
+      "summary": "群环的 K 群包含大量难以直接计算的信息。猜想说这些信息可以由群中虚循环子群提供的数据拼合出来。双曲群等已知类别以外仍需证明。",
+      "statement": "对离散群 G、含幺结合环 R 及整数 n，从虚循环子群族的分类空间 E_VCyc G 到点所诱导的等变组装映射 Hₙᴳ(E_VCyc G; K_R)→Kₙ(R[G]) 是否恒为同构？",
+      "proposer": "F. Thomas Farrell、Lowell Jones",
+      "sources": [
+        {
+          "label": "Farrell–Jones · 最初的同构猜想",
+          "url": "https://doi.org/10.2307/2152801"
+        },
+        {
+          "label": "Lück · 现代版本与已知范围",
+          "url": "https://arxiv.org/abs/2507.11337"
+        },
+        {
+          "label": "双曲群的 K 理论版本",
+          "url": "https://arxiv.org/abs/math/0701434"
+        }
+      ],
+      "events": [
+        {
+          "date": "2007-01-16",
+          "kind": "进展",
+          "title": "双曲群的 K 理论组装映射得到证明",
+          "detail": "Bartels、Lück、Reich 证明所有双曲群满足带系数版本，包含普通群环情形。",
+          "people": [
+            "Arthur Bartels",
+            "Wolfgang Lück",
+            "Holger Reich"
+          ],
+          "source": "https://arxiv.org/abs/math/0701434",
+          "major": true
+        }
+      ],
+      "since": "1993"
+    },
+    {
+      "id": "rota-basis",
+      "zh": "Rota 基猜想（向量空间）",
+      "en": "Rota’s basis conjecture for vector spaces",
+      "field": "代数",
+      "sub": "线性与多重线性代数",
+      "aliases": [
+        "Rota basis conjecture",
+        "RBC"
+      ],
+      "tags": [
+        "代数与枚举组合"
+      ],
+      "summary": "把 n 组基向量各自排成一行，能否只通过行内重排，让每一列也是一组基？目前已知可构造 (1−o(1))n 个完整且不交的横贯基。",
+      "statement": "任意域上 n 维向量空间的 n 组有序基，是否可以分别施加置换，使所得 n×n 阵列每列皆为一组基？同一向量在不同输入基中出现按不同位置处理。",
+      "proposer": "Gian-Carlo Rota",
+      "sources": [
+        {
+          "label": "Pokrovskiy · 拟阵版本的渐近结果",
+          "url": "https://arxiv.org/abs/2008.06045"
+        },
+        {
+          "label": "若干完整横贯基的渐近最优打包",
+          "url": "https://arxiv.org/abs/2508.05601"
+        }
+      ],
+      "events": [
+        {
+          "date": "2020-08-13",
+          "kind": "进展",
+          "title": "渐近构造许多彼此不交的彩色独立集",
+          "detail": "对秩 n 拟阵的 n 个基，可取 n−o(n) 个不交的彩色独立集，各含 n−o(n) 个元素。猜想要求恰好 n 个大小为 n 的基。",
+          "people": [
+            "Alexey Pokrovskiy"
+          ],
+          "source": "https://arxiv.org/abs/2008.06045",
+          "major": true
+        },
+        {
+          "date": "2025-08-07",
+          "kind": "进展",
+          "title": "渐近最优打包覆盖完整的横贯基",
+          "detail": "可取 (1−o(1))n 个不交的完整横贯基；覆盖全部输入元素则只需 (1+o(1))n 个横贯基。精确 n 个的分割仍更强。",
+          "people": [
+            "Richard Montgomery",
+            "Lisa Sauermann"
+          ],
+          "source": "https://arxiv.org/abs/2508.05601",
+          "major": true
+        }
+      ],
+      "since": "1989"
+    },
+    {
+      "id": "dilworth-congruence",
+      "zh": "Dilworth 同余格表示问题",
+      "en": "Dilworth’s congruence lattice problem",
+      "field": "代数",
+      "sub": "格论与泛代数",
+      "aliases": [
+        "CLP",
+        "迪尔沃思同余格问题"
+      ],
+      "tags": [],
+      "summary": "格上的等价关系若与交、并运算相容，就构成一个同余格。所有这样的格都分配且代数，但逆向刻画有反例。",
+      "statement": "每个分配代数格 D 是否都同构于某个格 L 的同余关系组成的格 Con(L)？",
+      "proposer": "Robert P. Dilworth（1940 年代）",
+      "sources": [
+        {
+          "label": "Wehrung · 不可表示的分配代数格",
+          "url": "https://arxiv.org/abs/math/0601059"
+        }
+      ],
+      "events": [
+        {
+          "date": "2006-01-04",
+          "kind": "首解",
+          "title": "Wehrung 构造不可表示的分配代数格",
+          "detail": "反例排除了对所有分配代数格的表示定理。此前有许多正向的有限或小基数情形。",
+          "people": [
+            "Friedrich Wehrung"
+          ],
+          "source": "https://arxiv.org/abs/math/0601059",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ],
+      "existenceBy": "1949"
+    },
+    {
+      "id": "projective-plane-12",
+      "zh": "12 阶有限射影平面的存在性",
+      "en": "Existence of a projective plane of order 12",
+      "field": "几何",
+      "sub": "有限几何",
+      "aliases": [
+        "order 12",
+        "射影平面阶数"
+      ],
+      "tags": [
+        "组合设计"
+      ],
+      "summary": "素数幂阶的射影平面可由有限域构造。12 不是素数幂，也逃过了经典的算术排除条件；即使存在，它的对称群也很小。",
+      "statement": "是否有 157 个点和 157 条直线，每条线含 13 点，每点在 13 条线上，任意两不同点唯一共线、任意两不同线唯一相交？",
+      "proposer": "有限射影平面阶数问题；本条采用 12 阶特例",
+      "sources": [
+        {
+          "label": "Moorhouse · 有限几何问题表",
+          "url": "https://ericmoorhouse.org/problems.html"
+        },
+        {
+          "label": "12 阶平面与 PG(3,3)",
+          "url": "https://doi.org/10.1016/S0012-365X(99)00091-6"
+        },
+        {
+          "label": "Akiyama、Suetake、Tanaka · 自同构群限制",
+          "url": "https://doi.org/10.1002/jcd.21869"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-12-05",
+          "kind": "进展",
+          "title": "潜在平面的共线变换群阶只可能为 1、2、3",
+          "detail": "作者排除 4 阶共线变换群。结合先前限制，这把可能群的阶压到三种；没有排除平面本身。",
+          "people": [
+            "Kenzi Akiyama",
+            "Chihiro Suetake",
+            "Masaki Tanaka"
+          ],
+          "source": "https://doi.org/10.1002/jcd.21869",
+          "major": true
+        }
+      ],
+      "existenceBy": "1999"
+    },
+    {
+      "id": "efimov-space",
+      "zh": "ZFC 中的 Efimov 空间问题",
+      "en": "Efimov space problem in ZFC",
+      "field": "拓扑",
+      "sub": "点集拓扑",
+      "aliases": [
+        "Efimov",
+        "叶菲莫夫空间"
+      ],
+      "tags": [
+        "集合论"
+      ],
+      "summary": "紧空间通常能通过收敛序列或极复杂的子空间来识别。能否只用通常集合论公理构造同时避开这两种现象的无限紧空间？",
+      "statement": "仅使用 ZFC，能否证明存在一个无限紧 Hausdorff 空间，其中既没有非平凡收敛序列，也没有同胚于 Stone–Čech 紧化 βℕ 的子空间？",
+      "proposer": "Boris Efimov",
+      "sources": [
+        {
+          "label": "Hart · Efimov’s problem",
+          "url": "https://fa.ewi.tudelft.nl/~hart/37/publications/the_papers/efimov.pdf"
+        },
+        {
+          "label": "Dow · 集合论假设与构造",
+          "url": "https://webpages.charlotte.edu/adow/efimov.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1976",
+          "kind": "进展",
+          "title": "在菱形原则下可构造这样的空间",
+          "detail": "Fedorchuk 的构造使用额外集合论原则 ◇，不能据此断定 ZFC 本身证明了存在性。",
+          "people": [
+            "Vladimir Fedorchuk"
+          ],
+          "source": "https://webpages.charlotte.edu/adow/efimov.pdf",
+          "major": true
+        }
+      ],
+      "existenceBy": "1976"
+    },
+    {
+      "id": "jones-unknot",
+      "zh": "Jones 多项式能否识别平凡结",
+      "en": "Does the Jones polynomial detect the unknot?",
+      "field": "拓扑",
+      "sub": "纽结与辫群",
+      "aliases": [
+        "Jones unknot conjecture",
+        "琼斯多项式"
+      ],
+      "tags": [],
+      "summary": "多项式可以证明很多绳结无法解开。会不会有一个真正打了结的闭环，算出的 Jones 多项式却和平凡圆一样？",
+      "statement": "在 S³ 中，若一个结 K 的归一化 Jones 多项式恒为 1，是否必有 K 与平凡结环境同痕？问题对象是单分支结。",
+      "proposer": "Jones 多项式识别问题",
+      "sources": [
+        {
+          "label": "Bigelow · 问题与辫群方法",
+          "url": "https://arxiv.org/abs/math/0012086"
+        },
+        {
+          "label": "Tuzun–Sikora · 至多 24 个交叉的核查",
+          "url": "https://arxiv.org/abs/2003.06724"
+        }
+      ],
+      "events": [
+        {
+          "date": "2020-03-15",
+          "kind": "进展",
+          "title": "交叉数至多 24 的结全部通过检验",
+          "detail": "在该交叉数范围，计算排查确认只有平凡结的归一化 Jones 多项式等于 1。",
+          "people": [
+            "Robert E. Tuzun",
+            "Adam S. Sikora"
+          ],
+          "source": "https://arxiv.org/abs/2003.06724",
+          "major": true
+        }
+      ],
+      "existenceBy": "2000"
+    },
+    {
+      "id": "sendov",
+      "zh": "Sendov 多项式临界点猜想",
+      "en": "Sendov’s conjecture",
+      "field": "分析",
+      "sub": "逼近论与特殊函数",
+      "aliases": [
+        "森多夫猜想",
+        "Ilieff–Sendov"
+      ],
+      "tags": [
+        "复分析与多复变"
+      ],
+      "summary": "复多项式的所有根都在单位圆盘内时，每个根附近能否找到一个导数的根？大次数结论之后，GPT-5.6 Pro 与 Mazur 的工作处理了每个次数。",
+      "statement": "设复多项式 p 的次数 n≥2，所有零点 |z|≤1。对 p 的每个零点 a，存在 p′ 的零点 w，使 |a−w|≤1。",
+      "proposer": "Blagovest Sendov",
+      "sources": [
+        {
+          "label": "Mazur · 8 月 5 日原稿",
+          "url": "https://www.proofatlas.ai/papers/sendov-conjecture/SENDOV_CONJECTURE_PROOF_AUGUST_5_2026.pdf"
+        },
+        {
+          "label": "原 Lean 定理与验证记录",
+          "url": "https://www.proofatlas.ai/formalizations/sendov-conjecture/"
+        },
+        {
+          "label": "Tao · 证明解读与独立形式化",
+          "url": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/"
+        },
+        {
+          "label": "Tao 的 Lean 定理 Sendov.sendov",
+          "url": "https://github.com/teorth/sendov/blob/master/Sendov/Conjecture.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2020-12-08",
+          "kind": "进展",
+          "title": "Tao 解决充分大次数的情形",
+          "detail": "当多项式次数足够大时，原来的距离一结论成立。该成果当时尚未覆盖每个有限次数。",
+          "people": [
+            "Terence Tao"
+          ],
+          "source": "https://arxiv.org/abs/2012.04125",
+          "major": true
+        },
+        {
+          "date": "2026-08-05",
+          "kind": "首解",
+          "title": "全次数命题获得 Lean 验证",
+          "detail": "GPT-5.6 Pro 参与数学探索、证明策略、精确计算及反向审查。Lech Mazur 设计工作流程、确定研究方向并整合输出。原形式化验证全部 n≥2 的主定理。",
+          "people": [
+            "Lech Mazur"
+          ],
+          "source": "https://www.proofatlas.ai/formalizations/sendov-conjecture/",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "GPT-5.6 Pro"
+        },
+        {
+          "date": "2026-08-12",
+          "kind": "形式化",
+          "title": "Tao 公开整理后的证明与另一套 Lean 工程",
+          "detail": "Tao 在 AI 协助下简化论证，给出可阅读的数学解释，并将重整后的论证形式化。",
+          "people": [
+            "Terence Tao"
+          ],
+          "source": "https://terrytao.wordpress.com/2026/08/12/a-digestion-of-the-proof-of-sendovs-conjecture/",
+          "major": true
+        }
+      ],
+      "since": "1958"
+    },
+    {
+      "id": "witten-kontsevich",
+      "zh": "Witten 的曲线交数与 KdV 猜想",
+      "en": "Witten–Kontsevich theorem",
+      "field": "微分方程与动力系统",
+      "sub": "可积系统",
+      "aliases": [
+        "KdV",
+        "Witten–Kontsevich"
+      ],
+      "tags": [
+        "代数几何",
+        "量子场论与规范理论"
+      ],
+      "summary": "把所有稳定曲线模空间的一族交数编成一个函数，会得到一个可积方程组的特殊解。几何计数因而可以用微分方程递推。",
+      "statement": "在 Witten 的标准时间变量和归一化下，稳定带标点曲线模空间 ψ 类交数的分配函数是满足弦方程的 KdV 层级 τ 函数。",
+      "proposer": "Edward Witten",
+      "sources": [
+        {
+          "label": "Kontsevich · 1991 年 MPIM 预印本",
+          "url": "https://archive.mpim-bonn.mpg.de/id/eprint/2283/1/preprint_1991_77.pdf"
+        },
+        {
+          "label": "期刊版",
+          "url": "https://doi.org/10.1007/BF02099526"
+        }
+      ],
+      "events": [
+        {
+          "date": "1991",
+          "kind": "首解",
+          "title": "Kontsevich 通过矩阵 Airy 积分证明猜想",
+          "detail": "证明借助带状图和矩阵模型，推出交数生成函数所满足的 KdV 方程。",
+          "people": [
+            "Maxim Kontsevich"
+          ],
+          "source": "https://archive.mpim-bonn.mpg.de/id/eprint/2283/1/preprint_1991_77.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "since": "1990"
+    },
+    {
+      "id": "kpz-pathwise",
+      "zh": "一维 KPZ 方程的路径式解",
+      "en": "Pathwise solution of the one-dimensional KPZ equation",
+      "field": "概率与统计",
+      "sub": "随机分析与随机方程",
+      "aliases": [
+        "KPZ",
+        "卡达尔–帕里西–张"
+      ],
+      "tags": [
+        "偏微分方程",
+        "统计力学"
+      ],
+      "summary": "界面在噪声下生长。形式上的坡度平方项没有普通函数意义；减去发散常数后，逼近可以收敛到一个严格定义的解。",
+      "statement": "对一维周期空间上的 KPZ 方程及论文所设初态，将时空白噪声光滑化并按规定重整化，能否构造与 Cole–Hopf 解一致的路径式解理论？",
+      "proposer": "Mehran Kardar、Giorgio Parisi、Yi-Cheng Zhang（模型）",
+      "sources": [
+        {
+          "label": "Hairer · Solving the KPZ equation",
+          "url": "https://arxiv.org/abs/1109.6811"
+        },
+        {
+          "label": "Annals 正式发表",
+          "url": "https://annals.math.princeton.edu/2013/178-2/p04"
+        }
+      ],
+      "events": [
+        {
+          "date": "2011-09-30",
+          "kind": "首解",
+          "title": "Hairer 构造重整化后的路径式解",
+          "detail": "给出对增强噪声连续的解映射，与已知的 Cole–Hopf 解一致，同时提供光滑逼近的收敛解释。",
+          "people": [
+            "Martin Hairer"
+          ],
+          "source": "https://arxiv.org/abs/1109.6811",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "since": "1986"
+    },
+    {
+      "id": "circular-law",
+      "zh": "有限二阶矩下的随机矩阵圆律",
+      "en": "Circular law under a finite second moment",
+      "field": "概率与统计",
+      "sub": "随机矩阵",
+      "aliases": [
+        "circular law",
+        "圆形律"
+      ],
+      "tags": [
+        "概率论与随机过程"
+      ],
+      "summary": "非对称随机矩阵的复特征值可能四散，但归一化后会在单位圆盘里形成均匀分布。只需独立同分布、均值零与单位方差。",
+      "statement": "设 Aₙ 的条目是同一零均值、方差一随机变量的独立副本。Aₙ/√n 的经验特征值分布几乎必然弱收敛到单位圆盘上的均匀概率测度。",
+      "proposer": "圆律猜想；非厄米随机矩阵谱分布",
+      "sources": [
+        {
+          "label": "Tao–Vu · 有限二阶矩版本首稿",
+          "url": "https://arxiv.org/abs/0807.4898v1"
+        },
+        {
+          "label": "已发表版本；Krishnapur 附录",
+          "url": "https://doi.org/10.1214/10-AOP534"
+        }
+      ],
+      "events": [
+        {
+          "date": "2008-07-30",
+          "kind": "首解",
+          "title": "Tao 与 Vu 在有限二阶矩下建立强圆律",
+          "detail": "证明借助经验谱分布的普适性和最小奇异值估计。后来发表版本包括 Manjunath Krishnapur 撰写的附录。",
+          "people": [
+            "Terence Tao",
+            "Van Vu"
+          ],
+          "source": "https://arxiv.org/abs/0807.4898v1",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "existenceBy": "2007"
+    },
+    {
+      "id": "planted-clique",
+      "zh": "平方根规模以下的种植团恢复",
+      "en": "Polynomial-time recovery of sub-square-root planted cliques",
+      "field": "概率与统计",
+      "sub": "高维统计",
+      "aliases": [
+        "planted clique",
+        "隐藏团",
+        "种植团猜想",
+        "植入团猜想"
+      ],
+      "tags": [
+        "随机与近似算法",
+        "随机矩阵"
+      ],
+      "summary": "在随机图里藏入一个团，穷举可以辨认比平方根规模小得多的信号。核心障碍是能否在多项式时间有效地找出顶点。",
+      "statement": "固定 0<ε<1/2。先独立采样 G(n,1/2)，再随机选 k=⌈n^(1/2−ε)⌉ 个顶点并补齐内部边。是否有随机多项式时间算法以 1−o(1) 概率精确恢复被选顶点？",
+      "proposer": "种植团问题；平均情形统计计算复杂度",
+      "sources": [
+        {
+          "label": "Kunisky–Mao · 平方根规模的改进算法",
+          "url": "https://arxiv.org/abs/2609.24780"
+        },
+        {
+          "label": "Alon–Krivelevich–Sudakov · 谱方法",
+          "url": "https://www.tau.ac.il/~nogaa/PDFS/clique3.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-21",
+          "kind": "进展",
+          "title": "改进平方根规模中可恢复的隐藏团常数",
+          "detail": "新算法对 k 与 √n 成正比的区间给出更小的常数阈值，未达到固定指数 1/2−ε。",
+          "people": [
+            "Dmitriy Kunisky",
+            "Songtao Mao"
+          ],
+          "source": "https://arxiv.org/abs/2609.24780",
+          "major": true
+        }
+      ],
+      "existenceBy": "1998"
+    },
+    {
+      "id": "doob-posterior",
+      "zh": "贝叶斯后验的先验几乎处处相合性",
+      "en": "Doob’s posterior consistency theorem",
+      "field": "概率与统计",
+      "sub": "贝叶斯统计与统计决策",
+      "aliases": [
+        "Doob theorem",
+        "后验相合性"
+      ],
+      "tags": [
+        "数理统计",
+        "概率论与随机过程"
+      ],
+      "summary": "即使先验十分一般，当独立数据不断到来，后验也会在先验几乎所有的真实参数上集中。例外的零测集可以非空。",
+      "statement": "设可识别的可测 i.i.d. 参数模型满足标准 Borel、可分度量等常规可测性条件。对任意先验 Π，是否对 Π 几乎处处的 θ₀，后验对 θ₀ 的每个邻域质量几乎必然趋于 1？",
+      "proposer": "Joseph L. Doob",
+      "sources": [
+        {
+          "label": "Doob · 1949 年原论文书目",
+          "url": "https://celebratio.org/Doob_JL/article/741/"
+        },
+        {
+          "label": "Miller · 完整现代陈述与证明",
+          "url": "https://arxiv.org/abs/1801.03122"
+        }
+      ],
+      "events": [
+        {
+          "date": "1949",
+          "kind": "首解",
+          "title": "Doob 用鞅收敛证明先验几乎处处的相合性",
+          "detail": "满先验测度的保证依赖可识别性与可测性；定理没有保证对任意固定参数都相合。",
+          "people": [
+            "Joseph L. Doob"
+          ],
+          "source": "https://arxiv.org/abs/1801.03122",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "since": "1949"
+    },
+    {
+      "id": "star-discrepancy-3",
+      "zh": "三维星偏差的最优渐近阶",
+      "en": "Optimal order of three-dimensional star discrepancy",
+      "field": "数值分析与科学计算",
+      "sub": "数值逼近与积分",
+      "aliases": [
+        "star discrepancy",
+        "拟蒙特卡洛",
+        "QMC"
+      ],
+      "tags": [
+        "离散与计算几何"
+      ],
+      "summary": "把 N 个点放进单位立方体，以原点为角的每个盒子都用点的比例来近似体积。最优布点下最坏误差的精确量级仍待确定。",
+      "statement": "对 P⊂[0,1)³、|P|=N，令 D*(P)=supₓ |N⁻¹#(P∩[0,x))−x₁x₂x₃|。求 infₚ D*(P) 关于 N 的渐近阶，允许与 N 无关的常数因子。",
+      "proposer": "不规则分布问题；Roth 等奠定下界理论",
+      "sources": [
+        {
+          "label": "Wengiel · 三维下界与构造预印本",
+          "url": "https://arxiv.org/abs/2611.24934"
+        },
+        {
+          "label": "Roth · 不规则分布下界",
+          "url": "https://doi.org/10.1112/S0025579300000541"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-18",
+          "kind": "进展",
+          "title": "预印本报告改进三维星偏差的上下界",
+          "detail": "对 N 倍星偏差，作者给出 (log N)^(3/2) 量级下界，以及 O((log N)^(2−1/16)) 的构造上界。两个指数仍不同。",
+          "people": [
+            "Nicola Wengiel"
+          ],
+          "source": "https://arxiv.org/abs/2611.24934",
+          "major": true
+        }
+      ],
+      "existenceBy": "1954"
+    },
+    {
+      "id": "lax-equivalence",
+      "zh": "线性差分格式稳定性与收敛性的等价",
+      "en": "Lax–Richtmyer equivalence theorem",
+      "field": "数值分析与科学计算",
+      "sub": "微分方程数值解",
+      "aliases": [
+        "Lax equivalence theorem",
+        "Lax 等价定理"
+      ],
+      "tags": [
+        "偏微分方程",
+        "验证计算与误差分析"
+      ],
+      "summary": "离散格式在单步上近似方程，并不保证许多步之后还算得准。在线性适定模型里，误差放大受到统一控制正是收敛所需的条件。",
+      "statement": "对适定线性初值问题及满足一致性条件的线性有限差分逼近族，在论文的范数、时间步长与有限时间区间假设下，算子幂一致有界的稳定性与收敛性等价。",
+      "proposer": "Peter Lax、Robert Richtmyer",
+      "sources": [
+        {
+          "label": "Lax–Richtmyer 原文",
+          "url": "https://math.berkeley.edu/~wilken/228B.S07/LaxRichtmyer.pdf"
+        },
+        {
+          "label": "期刊出版记录",
+          "url": "https://doi.org/10.1002/cpa.3160090206"
+        }
+      ],
+      "events": [
+        {
+          "date": "1956",
+          "kind": "首解",
+          "title": "Lax 与 Richtmyer 证明线性差分格式的等价定理",
+          "detail": "在一致性和连续原问题适定的前提下，稳定性既必要又充分。",
+          "people": [
+            "Peter Lax",
+            "Robert Richtmyer"
+          ],
+          "source": "https://doi.org/10.1002/cpa.3160090206",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "since": "1956"
+    }
+  ]
+}

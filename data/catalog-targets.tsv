@@ -1,0 +1,87 @@
+challenge	id	field	sub	zh	proposer	since	state	summary	statement
+Catalan	catalan-irrational	数论	超越数论	Catalan 常数的无理性			solved	奇数平方倒数的交错和能否写成两个整数的比？这是狄利克雷 β 函数在偶整数处最基本的算术问题之一。	证明 G = 1 − 1/3² + 1/5² − 1/7² + ⋯ 不是有理数。
+QuasiRiemannHypothesis	quasi-rh	数论	解析数论	拟黎曼猜想			solved	能否在临界带右侧挖出一整条固定宽度的无零点带？这比完整黎曼猜想弱，却比随高度不断收窄的经典零点排除区域强。	存在常数 θ < 1，使黎曼 ζ 函数在 Re(s) > θ 没有零点。首发目标给出 θ = 7/8。
+OrdinaryTwoPointCorrelations	two-point-chowla	数论	解析数论	普通平均下的两点 Chowla 猜想	Sarvadaman Chowla		solved	把整数按质因子总数的奇偶性标成正负，两处固定平移的符号是否渐渐失去相关性？问题要求对整数等权平均。	对固定非零整数 h，Liouville 函数满足 ∑(n≤X) λ(n)λ(n+h) = o(X)；忽略 n+h≤0 的有限项。
+OstmannPrimes	ostmann	数论	解析数论	Ostmann 逆哥德巴赫猜想	Hans-Heinrich Ostmann		solved	质数集能否拆成两个非平凡整数集合的和集？允许先增删有限多个元素，仍要求在所有充分大的整数处精确吻合。	不存在各含至少两个元素的非负整数集 A、B，使 A+B 与质数集的对称差有限。
+PiExponent	pi-irrationality-exponent	数论	丢番图逼近	π 的无理数度			solved	分母增大时，分数究竟能以多快的速度逼近 π？知道 π 超越并不能给出最优的逼近指数。	π 的无理数度等于 2。即对每个 ε>0，所有充分大的 q 与整数 p 都满足 |π−p/q| ≥ q^(−2−ε)。
+GaussianMoat	gaussian-moat	数论	代数数论	高斯素数壕沟问题			solved	在高斯整数平面上只落脚于素数，每一步都限制在固定长度内，能否一路走到无穷远？	对每个 D>0，用欧氏距离不超过 D 的边连接不同高斯素数，所得图没有无限连通分支。论文同时给出只依赖 D 的分支大小上界。
+QuadricBundles	griffiths-positive	几何	复几何	Griffiths 正性猜想	Phillip Griffiths		refuted	代数几何中的丰沛性是否足以选出具有正曲率的厄米度量？这把代数条件与复微分几何的正性联系起来。	每个复射影流形上的丰沛全纯向量丛是否都有严格 Griffiths 正的光滑厄米度量？反例已出现在 P¹×P¹ 上的秩二丛。
+KoebeCircleDomains	koebe-circle	分析	复分析与多复变	Koebe 圆域猜想的存在性部分	Paul Koebe	1908	solved	一个边界非常破碎的平面域，能否用保角变换整理成挖去一族圆盘和点的标准形？	黎曼球面中的每个域都保角等价于一个圆域，后者的每个补集分支均为闭圆盘或单点。
+Brennan	brennan	分析	复分析与多复变	Brennan 猜想	James Brennan	1978	solved	把平面区域保角地映到圆盘时，导数在边缘可能很大。在哪些幂次下，全部区域上的积分仍有限？	若 φ 将单连通平面真域双全纯地映到单位圆盘，则对每个 4/3<s<4，区域上 |φ′|^s 的面积积分有限。
+FalconerAllDimensions	falconer-distance	分析	几何测度论	Falconer 距离集猜想	Kenneth Falconer	1985	solved	一个分形即使没有体积，它内部两点间距的集合也可能占据正长度。问题寻找触发这一现象的维数门槛。	若 d≥2，E 是欧氏 d 维空间中的紧集且 Hausdorff 维数大于 d/2，则 {|x−y|∶x,y∈E} 的一维 Lebesgue 测度为正。
+FourierLLogL	fourier-llogl	分析	调和与傅里叶分析	L log L 的傅里叶级数逐点收敛			solved	函数刚好比可积多出一个对数因子，这够不够保证它的傅里叶部分和在几乎每一点还原原函数？	对圆周上满足 ∫ |f| log(2+|f|)<∞ 的复值函数，普通对称傅里叶部分和沿全部自然数几乎处处收敛到 f。
+MahlerConjecture	mahler-symmetric	几何	凸几何	中心对称 Mahler 体积积猜想	Kurt Mahler	1939	solved	凸体与它的极体，一个方向越宽，另一个往往越窄。两者体积的乘积最小能有多少？	对任意原点中心对称的 n 维凸体 K，有 vol(K)vol(K°) ≥ 4ⁿ/n!；立方体与交叉多胞体达到此值。
+GeneralMahler	mahler-general	几何	凸几何	非对称 Mahler 体积积猜想	Kurt Mahler		solved	放弃中心对称性后，体积积还依赖极点的位置。问题以最优极点衡量任意凸体，确定极小形状。	令 s(K) 为 Santaló 点，则 vol(K)vol((K−s(K))°) ≥ (n+1)^(n+1)/(n!)²，等号由单纯形实现。
+UniqueGamesTheorem	unique-games	理论计算机科学	计算复杂性	唯一博弈猜想	Subhash Khot	2002	solved	约束给一端选定颜色后，另一端允许的颜色唯一。区分几乎能满足全部约束与连少量约束都满足不了的实例，是否仍然困难？	对任意足够小的固定正数 ε、δ，存在有限字母表，使区分唯一博弈最优值至少 1−ε 与至多 δ 为 NP 难。
+LogspaceEquality	logspace-derandomization	理论计算机科学	随机与近似算法	对数空间的完全去随机化			solved	机器只有对数大小的工作区，掷硬币能否帮它决定确定性算法做不到的语言？	在多项式时间、有界错误的标准随机对数空间模型中，L = RL = BPL。
+MatchingFPRAS	matching-fpras	理论计算机科学	随机与近似算法	一般图完美匹配数的随机近似			solved	二分图中计数完美匹配已有随机近似算法。取消二分性后，能否仍以多项式代价可靠估计答案？	对任意有限简单图的完美匹配个数存在全多项式随机近似方案；可精确识别计数为零的情形。
+ThreeMachine	three-machine-scheduling	最优化与运筹	离散与组合优化	三台相同机器上的单位作业调度	Michael Garey、David Johnson		solved	若每项工作耗时一个单位，有些工作必须等另一些完成，怎样让三台相同的机器尽早全部收工？	给定显式先后约束 DAG，三台相同并行机上不可抢占的单位时长作业之最小完工时间可在确定性多项式时间求出。
+TwoWayDeterminization	sakoda-sipser	理论计算机科学	自动机与形式语言	Sakoda–Sipser 状态复杂度问题（可变字母表）	William Sakoda、Michael Sipser	1978	solved	如果确定性自动机允许读头来回走，它能否用很少的额外状态模拟非确定性？需要说明字母表能否随状态数增长。	在可增长的有限字母表上，存在小的单向非确定性有限自动机，识别同一语言的双向确定性自动机需要指数多个状态。
+ThreeTorus	banach-simple-spectrum	微分方程与动力系统	动力系统与遍历论	Banach 单重 Lebesgue 谱问题（保概率版本）	Stefan Banach		solved	一个保概率动力系统能否让所有均值为零的信号，都由单个信号的整数次时间平移组成的正交基表示？	存在保概率可逆系统，其 Koopman 算子在均值为零的复 L² 空间上具有单重 Lebesgue 谱；目标给出标准三维环面上的光滑保体积实现。
+Rokhlin	rokhlin-mixing	微分方程与动力系统	动力系统与遍历论	Rokhlin 多重混合问题	Vladimir Rokhlin		solved	两次远隔的观测趋于独立，是否强迫任意固定次数的远隔观测也一起趋于独立？	对一个可逆的保概率变换，二重混合推出每个有限阶的混合；各观测时刻须两两相距趋于无穷。
+StandardMapEntropy	standard-map-entropy	微分方程与动力系统	动力系统与遍历论	标准映射的正度量熵问题	Yakov Sinai		solved	描述转子的标准映射看似混沌，但能否在面积测度意义下证明持续的信息产生？	二维环面上的标准正弦映射对所有充分大的正参数都具有正的面积度量熵，因而满足正测度参数集上的存在问题。
+BorsukNine	borsuk-nine	几何	离散与计算几何	九维 Borsuk 直径分割命题			refuted	将有界集合拆成直径更小的部分，九维空间里十份总是够用吗？这个维数版本保留了比高维反例更强的要求。	每个正直径的九维欧氏紧集是否都能由十个严格较小直径的集合覆盖？以四维直线的秩一正交投影构造反例。
+CompleteCrossing	harary-hill	组合数学	图论	Harary–Hill 完全图交叉数猜想	Frank Harary、Anthony Hill		solved	把完全图画在纸上，每两点之间连一条边。即使允许任意弯曲，最少会发生多少次交叉？	Kₙ 的交叉数等于 ⌊n/2⌋⌊(n−1)/2⌋⌊(n−2)/2⌋⌊(n−3)/2⌋/4。
+BipartiteCrossing	zarankiewicz-crossing	组合数学	图论	Zarankiewicz 完全二分图交叉数猜想	Kazimierz Zarankiewicz		solved	两组点之间要把所有跨组配对都连起来。哪些交叉无论如何重新布线都不能消去？	Kₘ,ₙ 的交叉数等于 ⌊m/2⌋⌊(m−1)/2⌋⌊n/2⌋⌊(n−1)/2⌋。
+SeymourSecondNeighborhood	seymour-neighborhood	组合数学	图论	Seymour 第二邻域猜想	Paul Seymour		solved	沿着有向边走一步可以到一圈邻居。能否找到一个起点，恰好走两步才首次到达的顶点至少一样多？	每个非空有限定向图都有顶点 v 满足 |N⁺⁺(v)|≥|N⁺(v)|，其中 N⁺⁺ 取有向距离恰为二的点；无自环或反向成对边。
+CirculantHadamard	circulant-hadamard	组合数学	组合设计	循环 Hadamard 矩阵猜想	Herbert Ryser		solved	一行正负号的所有循环移位能否两两正交？这种额外的对称性把 Hadamard 存在性问题限制到特殊矩阵。	元素为 ±1、各行循环移位且 HHᵀ=nI 的实矩阵，只能具有阶数 1 或 4。
+BarnetteHamiltonian	barnette	组合数学	图论	Barnette 哈密顿圈猜想	David Barnette		solved	在平面上每个顶点只接三条边，两种颜色足以给顶点异色相邻，且删两点也不能断开。能否沿一个圈恰好访问每点一次？	每个有限简单、三正则、三顶点连通的二分平面图都有哈密顿圈。
+CycleDecomposition	erdos-gallai-cycles	组合数学	图论	Erdős–Gallai 圈分解猜想	Paul Erdős、Tibor Gallai		solved	即使一张图有平方数量级的边，能否只用线性数量的圈和单边把所有边恰好覆盖一次？	存在绝对常数 C，使任意 n 顶点有限简单无向图的边能划分成至多 Cn 个简单圈或单边。
+TorsionFreeZeroDivisors	kaplansky-zero-divisor	代数	环与结合代数	Kaplansky 零因子猜想	Irving Kaplansky		refuted	没有挠元的群能否在做群代数时产生零因子？这检验群结构如何控制代数中的乘法消去。	若群 G 无挠，域 k 上的群代数 k[G] 是否没有非零零因子？反例取 k 为二元域，G 可取有限表示且无挠。
+LittleFinitistic	little-finitistic	代数	范畴与同调代数	小有限维数猜想			refuted	在同一个有限维代数上，有些模的投射分解在有限步后终止。这些有限长度是否有统一上界？	对每个有限维复代数，有限生成模所实现的有限投射维数是否有上界？反例在同一个代数上实现无界的一族有限投射维数。
+Saxl	saxl	代数	表示论	Saxl 阶梯表示猜想	Jan Saxl		solved	对称群的一个不可约表示与自身作张量积，能否把该群所有不可约表示都容纳进来？	设 n=k(k+1)/2。对称群 Sₙ 的阶梯分拆 (k,k−1,…,1) 对应的复不可约表示之张量平方包含该群每个不可约复表示。
+CriticalPercolation	critical-percolation	概率与统计	随机几何与渗流	准传递图的临界渗流猜想	Itai Benjamini、Oded Schramm		solved	以临界概率独立保留图的边。从会断开的状态刚刚过渡到可无限连通时，无限簇已经存在吗？	在无限、连通、局部有限、准传递且边渗流临界概率 p_c<1 的图上，参数恰为 p_c 时几乎必然无无限簇。
+BenjaminiSchramm	percolation-nonuniqueness	概率与统计	随机几何与渗流	Benjamini–Schramm 非唯一相猜想	Itai Benjamini、Oded Schramm		solved	对非可和图提高保边概率时，出现无限簇和最终只剩一个无限簇这两个阈值是否严格分开？	每个无限连通、局部有限、非可和的准传递图上，Bernoulli 边渗流满足 p_c < p_u。
+DegreeRigidity	turing-degree-rigidity	数理逻辑与基础	可计算性理论	图灵度的刚性问题			solved	如果只知道哪些问题可以借助哪些问题计算，能不能把不同的图灵度整体重新命名而保持这个次序？	图灵度按图灵可约性构成的偏序的每个保序自同构均为恒等映射。
+TypeSystemNormalization	pts-normalization	数理逻辑与基础	类型论与数学基础	纯类型系统的弱正规化与强正规化	Henk Barendregt、Herman Geuvers、Jan Willem Klop		solved	如果每个合法表达式总有一种化简方式可以终止，会不会另有某种选择让化简永远走下去？	对任意纯类型系统，若每个良类型项均有 β 正规形，则每个良类型项的每条 β 归约序列都有限，包括开放上下文。
+CannonGeometricAction	cannon	拓扑	几何拓扑与流形	Cannon 双曲群猜想	James Cannon		solved	群在无穷远处看起来像一个球面，是否就能以三维双曲几何为模型？这连接了群的粗几何与流形。	边界同胚于 S² 的字双曲群，在双曲三空间上有适当（proper）且余紧的等距作用，核为有限群。
+ThompsonNonamenability	thompson-amenability	代数	群论	Thompson 群 F 的可和性			refuted	由一批简单分段线性变形生成的群，是否允许对所有有界函数作平移不变的平均？	Thompson 群 F 是否可和？F 是单位区间上断点为二进分数、斜率为 2 的整数次幂的递增分段线性自同胚群。
+SimpleAmenable	simple-amenable	代数	群论	无限有限呈示单可和群的存在性			solved	一个无限群能否同时用有限个关系定义、没有非平凡正规子群，又拥有不变平均？这三项要求分别限制群的描述、商和平均行为。	存在无限、有限呈示、单且可和的群。
+EntropyPhotonNumber	entropy-photon	信息与工程数学	信息论	熵光子数不等式			solved	两个独立的量子光场在分束器上混合，输出的信息熵与输入信息熵之间应满足怎样的下界？	有限多个玻色模式、有限平均能量的独立输入经透射率 η 的分束器混合后，输出熵光子数至少是两输入熵光子数按 η 和 1−η 的加权和。
+QACParity	qac-parity	理论计算机科学	量子计算	常深量子电路的奇偶性问题	Cristopher Moore		solved	浅量子线路拥有无界输入门并允许辅助量子比特时，能否以固定优势辨认总奇偶？	多项式总比特数、常深、任意单比特门和无界 Toffoli 门的电路，辅助比特零初始化，只测量一个输出比特，无法以固定正的最坏情形优势计算奇偶。
+ExactQuantumFactoring	exact-quantum-factoring	理论计算机科学	量子计算	固定有限门集上的精确量子分解			solved	量子算法通常容许一定的失败概率。若要求每次都正确，并限制门库只能有固定有限种门，整因数分解还能高效吗？	存在一个固定有限门集与一致生成的量子电路族，对每个输入整数以概率一输出完整素因数分解；门数与比特数均为输入位长的多项式。
+InterpolatedFactors	free-group-factors	分析	算子理论与算子代数	自由群因子同构问题			solved	把不同秩的自由群变成算子代数之后，还能从代数本身看出原来有几个自由生成元吗？	自由群因子 L(F₂) 与 L(F₃) 同构，因此所有插值自由群因子 L(F_r)（1<r≤∞）同构。
+KadisonSimilarity	kadison-similarity	分析	算子理论与算子代数	Kadison 相似性问题	Richard Kadison	1955	solved	有界的代数表示是否总能通过换取等价的希尔伯特空间坐标，变成保持伴随的表示？	从含幺复 C* 代数到希尔伯特空间有界算子的有界复线性保幺代数同态，经某有界可逆算子共轭后成为 * 同态。
+KadisonRingrose	kadison-ringrose	代数	范畴与同调代数	Kadison–Ringrose 有界上同调猜想	Richard Kadison、John Ringrose		solved	冯诺依曼代数的高阶有界上同调会不会总是消失？这反映有界多线性变形是否都能由低阶数据解释。	对复冯诺依曼代数 M，以自身为系数的每个次数 n≥2 的有界 Hochschild 余循环都有有界原像。
+FactorGeneration	factor-generator	分析	算子理论与算子代数	II₁ 因子的单生成元问题			solved	一个庞大的算子代数能否从单独一个算子及其伴随，在弱闭包下生成？	每个具有可分预对偶的 II₁ 因子都由一个算子生成；等价地，它可由两个自伴算子生成。
+ThomasonModelStructures	ara-maltsiniotis	代数	范畴与同调代数	Ara–Maltsiniotis 高阶 Thomason 模型结构猜想	Dimitri Ara、Georges Maltsiniotis		solved	小的严格高阶范畴能否像单纯集一样承载空间的同伦论？关键在于能否构造适合各个维数的模型结构。	对每个正整数 n 以及 n=ω，小严格球状 n 范畴有适当（proper）的组合型 Thomason 模型结构，且与单纯集的标准模型结构 Quillen 等价。
+TingleySphereIsometry	tingley	分析	泛函分析	Tingley 单位球面等距延拓问题	Daryl Tingley	1987	solved	只掌握单位球面上的距离，有没有足够信息恢复整个实 Banach 空间的线性几何？	两个非零实 Banach 空间单位球面之间的每个满等距映射，都唯一延拓为整个空间之间的满实线性等距映射。
+SurfaceImmersion	isometric-surface-r4	几何	微分与黎曼几何	闭曲面到四维欧氏空间的光滑等距浸入			solved	任意曲面的内在距离能否用四个欧氏坐标光滑实现？允许浸入像自交，保留的是每一点的度量张量。	每个闭光滑黎曼曲面，无论可定向性与曲率符号，均有到欧氏四维空间的光滑等距浸入。
+VlasovMaxwell	relativistic-vlasov-maxwell	数学物理	电磁学／光学／传热	三维相对论 Vlasov–Maxwell 大数据整体正则性			solved	一团带电粒子与自己产生的电磁场互相作用，光滑的初态会不会在有限时间自发形成奇点？	三维单物种相对论 Vlasov–Maxwell 系统对满足约束的光滑初值有唯一整体经典解，粒子初始密度具紧支集，初始场有有限能量且各阶导数有界。
+HotSpots	hot-spots-simply-connected	微分方程与动力系统	偏微分方程	单连通平面区域的热斑问题	Krzysztof Burdzy（此版本）		solved	在隔热边界区域内扩散很久之后，最低非恒定振荡模式的冷热极值是否都出现在边界？	光滑有界单连通平面区域上，第一个正 Neumann 特征值的每个非零特征函数在内部无临界点，因而其全局极值均在边界上。
+
+BallPacking	symplectic-ball-packing	几何	辛与接触几何	高维辛球装填的充要条件	Kyler Siegel、Yuan Yao		solved	在保持辛结构的限制下，把几只球一起装进一只大球，要同时满足哪些条件？这比单纯比较总体积多出几何约束。	n≥3 时，容量 Rᵢ>0 的有限个闭标准 2n 维辛球可两两不交地辛嵌入容量 R 的开球，当且仅当 ∑Rᵢⁿ<Rⁿ 且对所有 i≠j 有 Rᵢ+Rⱼ<R。嵌入在各闭球的邻域定义。
+ElasticityUniqueness	lame-inverse	微分方程与动力系统	反问题	由边界测量确定三维各向同性弹性系数			solved	在物体边界施加位移并测量牵引力，能否反推出内部的两种材料参数？这是弹性成像中的唯一性问题。	对 ℝ³ 内有界连通光滑域，若实光滑 Lamé 系数在闭包上满足 μ>0、3λ+2μ>0，则完整的静态位移到牵引力映射唯一确定 λ 与 μ。
+ElementaryPositivity	chromatic-e-positive	组合数学	代数与枚举组合	自然单位区间图的染色拟对称函数正性	John Shareshian、Michelle Wachs		solved	把图的合适染色汇总成一个带参数的函数，用不同基底展开时，系数是否仍保留计数的正性？	每个带自然标号的自然单位区间图，其染色拟对称函数在初等对称函数基底上的展开系数均属于 ℕ[q]。
+EvenBarker	barker-even	信息与工程数学	编码论	偶长度 Barker 序列的分类			solved	Barker 序列由正负号组成，在非零延迟上与自身的相关都很小。这种信号能有多长？	长度大于 1 的偶长度 ±1 序列若每个非零延迟的非周期自相关绝对值均至多 1，则其长度只能为 2 或 4；这两个长度均可实现。
+RamseyFive	ramsey-five	组合数学	拉姆齐理论	非对角 Ramsey 数 r(5,t) 的对数指数			solved	要在任意图中强迫出现五阶完全子图或 t 个互不相连的点，顶点数的阈值怎样随 t 增长？	当 t→∞ 时，r(5,t)=t⁴/(log t)^(3+o(1))。目标为对数修正指数。
+SiegelZeros	siegel-zeros	数论	解析数论	Landau–Siegel 零点的一致排除			solved	实狄利克雷 L 函数是否可能在 1 的左侧有异常接近 1 的零点？这会影响算术级数中素数的有效估计。	存在绝对常数 c>0，对导子 q≥3 的每个本原非主实狄利克雷特征及其 L 函数的每个实零点 β∈(0,1)，有 (1−β)log q≥c。
+SingleFold	single-fold	数理逻辑与基础	可计算性理论	递归可枚举集合的单重丢番图表示	Yuri Matiyasevich		solved	一个可枚举集合可以由整数方程的可解性描述。能否让每个成员恰好对应一组见证，而非很多不同的见证？	每个自然数元组的递归可枚举集合都存在整系数丢番图多项式表示；对每个成员恰有一组自然数辅助元组作见证，对非成员没有见证。
+DirectCrouzeix	complete-crouzeix	数值分析与科学计算	数值线性代数	完全 Crouzeix 猜想的最优常数			solved	矩阵不必正规，其数值域却能控制多项式作用后的放大。最坏情形只需多大的统一常数？	在有限维复 Hilbert 空间上，对任意矩阵 A 与矩阵值多项式 P，算子范数满足 ‖P(A)‖≤2 max{‖P(z)‖: z∈W(A)}。常数 2 最优。
+StrongThinTree	strong-thin-tree	组合数学	图论	强薄树猜想			solved	图的每个割都很宽时，能否挑出一棵生成树，让它穿过每个割的边只占很小比例？	存在绝对常数 C，使每个至少两点、无自环的 k 边连通有限多重图都有一棵生成树 T，满足每个割 δ(S) 与 T 的公共边数至多为 C|δ(S)|/k。
+EilenbergGanea	eilenberg-ganea	拓扑	代数拓扑与同伦论	Eilenberg–Ganea 维数猜想	Samuel Eilenberg、Tudor Ganea		refuted	群的代数上同调维数与其分类空间的最小维数有怎样的差距？维数二是关键的边界情形。	每个整上同调维数为 2 的离散群是否都有二维分类空间？构造出的有限生成、剩余有限群的整上同调维数为 2，几何维数为 3。
+VertexCover	vertex-cover-two	理论计算机科学	随机与近似算法	顶点覆盖小于二倍的近似难度			solved	覆盖所有边所需的最少顶点数很难精确计算。即使只要求接近最优，与二倍的界限还能不能有一个固定差距？	对每个固定 ε>0（1<2−ε<2），在无权简单图上以 2−ε 为因子近似最小顶点覆盖是 NP 困难的。
+CriticalZ3	percolation-z3	概率与统计	随机几何与渗流	三维立方格临界渗流的无穷簇			solved	三维格子刚达到渗流阈值的瞬间，是否就有一块无限连通的区域？	ℤ³ 最近邻独立 Bernoulli 边渗流和点渗流，在各自的临界参数处几乎必然没有无限连通簇。
+TorsionFreeHyperbolic	hyperbolic-residual	代数	群论	双曲群是否都剩余有限			refuted	群的每个非单位元素能否在某个有限商中仍保持非平凡？双曲性提供了几何约束。	所有字双曲群是否剩余有限？存在一个无挠字双曲群，它有非平凡元素在每个有限商中的像均为单位元。
+BooneHigman	boone-higman	代数	群论	Boone–Higman 猜想	William Boone、Graham Higman		solved	一个算法能否判断群词是否等于单位元，和把群嵌入结构简单的大群有何关系？	有限生成群的字问题可判定，当且仅当该群可嵌入某个有限呈示单群。
+SwitchChain	switch-chain	概率与统计	概率论与随机过程	给定度数序列图的换边链混合时间	Ravi Kannan、Prasad Tetali、Santosh Vempala		solved	在保持每个顶点度数不变的条件下不断交换边，从任意初态出发多久才能近似均匀地抽到一张图？	对每个可图化的带标号度数序列，无向简单图上的惰性四顶点换边链在总变差距离 1/4 意义下混合时间有关于顶点数的统一多项式上界。
+Superstring	superstring-two	理论计算机科学	随机与近似算法	最短公共超串的二倍近似			solved	多条短字符串都要作为连续子串出现，怎样有效地拼成一条尽可能短的长串？	对显式输入的任意有限字符串族，存在确定性多项式时间算法，输出长度至多为最短公共超串两倍的公共超串。这里问的是算法的存在性。
+ShortEgyptianFractions	egyptian-fractions	数论	丢番图方程	埃及分数展开的最短长度	Paul Erdős		solved	把一个真分数写成互不相同的正单位分数之和，最坏情况下要用多少项？	对充分大的分母 b，每个 1≤a<b 的 a/b 都可用 O(log log b) 个互异正单位分数表示，隐含常数绝对；对分子取最坏情形时该阶最优。
+AbhyankarSathaye	abhyankar-sathaye	几何	代数几何	阿比扬卡尔–萨塔耶嵌入猜想	Shreeram Abhyankar、Avinash Sathaye		refuted	同构于仿射空间的超曲面，在环境空间里能否用多项式坐标变换拉直？四个变量便会出现障碍。	若复多项式的零纤维同构于仿射 (n−1) 维空间，它是否一定是多项式坐标？手稿在 n=4 给出非坐标多项式，并将反例推广至 n≥4。
+C1EntropyCounterexample	shub-c1-map	微分方程与动力系统	动力系统与遍历论	Shub 熵猜想的 C¹ 自映射版本	Michael Shub		refuted	拓扑熵测量轨道的复杂性。映射即使在同调上指数增长，也可能具有零拓扑熵。	对紧无边界光滑流形的任意 C¹ 自映射，拓扑熵是否至少为诱导同调映射谱半径的对数？反例是不可逆自映射，在二阶实同调上有特征值 2。
+ChoicelessPolynomialTime	choiceless-capture	理论计算机科学	计算复杂性	带计数的无选择计算能否刻画 P	Andreas Blass、Yuri Gurevich、Saharon Shelah		refuted	在没有顶点编号的结构上，计算能否避免任意选择？一个线性一致性问题区分了两种计算能力。	对无序有限结构，带计数的无选择多项式时间形式系统能否表达全部多项式时间查询？有固定二元词汇表上的三元有限域查询构成反例。
+ContingencyTables	bounded-table-fpras	理论计算机科学	随机与近似算法	给定边际和单元上界的列联表近似计数			solved	已知每行、每列的合计后，仍可能有大量填表方式。目标是在维数和数值都变化时，快速给出有相对误差保证的估计。	对行和、列和与单元上界均以二进制编码的非负整数矩阵，给出全多项式随机近似计数方案。维数可变，上界可为零。
+CoveringDensity	convex-cover-density	几何	凸几何	凸体平移覆盖密度的最坏渐近阶			solved	用同一凸体的平移副本盖住高维空间，要允许多少重叠？构造的下界和 Rogers 型上界确定了最坏阶。	确定维数 n 增大时凸体平移覆盖密度上确界的量级。对充分大的 n，存在中心对称凸体，其平移覆盖密度至少为 c n log n。
+DefocusingNLS	defocusing-nls-t12	微分方程与动力系统	偏微分方程	十二维环面散焦 NLS 的稳定爆破			solved	散焦非线性通常有抑制聚集的作用。超临界情形仍可能从一整个初值开集演化出有限时间奇性。	对十二维环面上充分大的奇数幂散焦非线性薛定谔方程，证明存在高阶 Sobolev 空间中的非空初值开集，所有相应解都出现稳定的自相似有限时间爆破。
+DeligneDrinfeld	deligne-drinfeld	代数	李代数与非结合代数	德利涅–德林费尔德自由生成猜想	Pierre Deligne、Vladimir Drinfeld		solved	控制结合子等结构的对称性可以编码到分次李代数中。自由生成意味着给定生成元之间没有额外的李关系。	有理分次 Grothendieck–Teichmüller 李代数在每个不小于 3 的奇数权上各取一个生成元后为自由李代数；相应同构延拓到按权完备化。
+GaussianPropeller	gaussian-propeller	几何	凸几何	高斯螺旋桨猜想			solved	把高斯空间分块，各块的质量偏向哪个方向？三个相等的扇形已经能达到所有分划中的最优值。	对标准高斯测度下任意有限可测分划，各部分一阶矩向量的模平方之和至多为 9/(8π)。在至少二维时三个夹角 120° 的扇形乘以正交因子达到等号。
+KaplanskyQuasitrace	kaplansky-quasitrace	分析	算子理论与算子代数	Kaplansky 拟迹的可加性	Irving Kaplansky		refuted	拟迹满足若干类似普通迹的性质。一个没有迹态却有归一化 2-拟迹的代数说明，可加性不能自动得到。	复 C* 代数上的归一化 2-拟迹是否都为迹？反例可取为可分、含单位的代数。
+KServer	randomized-k-server	理论计算机科学	数据结构与在线算法	随机 k 服务者问题的最优竞争比			solved	服务者要在度量空间中依次赶往请求地点，未来请求未知。竞争比衡量在线移动距离比预知全部请求的最优调度多多少。	在任意度量空间中对事先固定的请求序列，随机 k 服务者问题的最坏最优竞争比为 Θ(log²(k+1))。
+Naimark	naimark-zfc	分析	算子理论与算子代数	ZFC 中的奈马克问题	Mark Naimark		refuted	不可约表示全都长得一样，会不会已经完全决定这个代数？这里问的是只用通常集合论公理能否得到反例。	若复 C* 代数的非零不可约表示都酉等价，是否必同构于某 Hilbert 空间上的紧算子代数？在 ZFC 中构造无穷维、含单位的单代数反例。
+PeriodicTilingThree	periodic-tiling-z3	几何	离散与计算几何	三维整数格的周期平铺猜想			refuted	一块拼图仅靠平移能铺满三维整数格，是否总能周期地铺？这里考察同一原型的所有平铺。	每个能以平移平铺 ℤ³ 的有限子集，是否至少存在一个具有满秩周期格的平铺？手稿构造了可平铺但无此种平铺的集合。
+PlanarL1	planar-l1	几何	度量几何	平面图度量的 L₁ 嵌入猜想			solved	平面网络的最短路距离，能否在 L₁ 空间中以固定倍数的误差重现？常数必须与网络规模无关。	每个边长为正实数的有限连通平面图，其最短路度量均可用一个普适有界的失真嵌入实 L₁ 空间。
+ReflexiveFixedPoints	reflexive-fixed-point	分析	泛函分析	自反 Banach 空间的非扩张不动点问题			solved	非扩张映射不会拉大两点间距离。这里保留原范数，问自反性本身是否足以保证有不动点。	实自反 Banach 空间任一非空闭有界凸子集上的每个非扩张自映射都存在不动点。
+StableCoordinateFour	stable-coordinate-four	代数	交换代数	四元多项式的稳定坐标猜想			refuted	加入一个额外变量之后可以成为坐标的多项式，在原来的四变量环中仍可能无法拉直。	若复四元多项式加入一个自由变量后可被多项式自同构送到一个坐标，它是否已是原环的坐标？五次多项式提供反例。
+TamingCompatibility	donaldson-taming	几何	辛与接触几何	唐纳森的驯服到相容猜想	Simon Donaldson		solved	辛形式与几乎复结构有强弱两种匹配条件。较弱的驯服条件能保证存在另一个满足强相容条件的辛形式。	闭四维流形上的光滑几乎复结构若被某辛形式驯服，则存在一个与它相容的辛形式。
+TotientAsymptotic	totient-regular-variation	数论	解析数论	欧拉函数不同取值计数的正则变化	Paul Erdős、Richard Hall		solved	欧拉函数可以在不同输入上取同一个值。统计不超过 x 的不同输出后，放大阈值会使这个计数怎样变化？	令 V(x) 为不超过 x 的不同欧拉函数值个数。对每个固定 c>0，证明 V(cx)/V(x) 在 x 趋于无穷时趋于 c。
+LipschitzEquivalence	lipschitz-banach	分析	泛函分析	可分 Banach 空间的双 Lipschitz 分类			refuted	两个空间的距离彼此只差固定倍数，其线性结构仍可能不同。可分情形是此条目的关键条件。	若两个可分实 Banach 空间之间存在全局双 Lipschitz 双射，它们是否必线性同构？手稿给出一对非线性同构的反例。

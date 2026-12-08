@@ -1,0 +1,2843 @@
+{
+  "problems": [
+    {
+      "id": "bsd",
+      "zh": "Birch–Swinnerton-Dyer 猜想",
+      "en": "Birch and Swinnerton-Dyer conjecture",
+      "aliases": [
+        "BSD",
+        "贝赫和斯维讷通-戴尔猜想"
+      ],
+      "field": "数论",
+      "sub": "算术几何",
+      "tags": [],
+      "since": "1965",
+      "proposer": "Bryan Birch、Peter Swinnerton-Dyer",
+      "summary": "把一个个素数下的点数编成函数，它在一点的行为应当揭示整条曲线上有多少独立的有理点。Clay 的秩问题仍有一般情形待解决。",
+      "statement": "对每条有理数域上的椭圆曲线 E，E(ℚ) 的秩等于 L(E,s) 在 s=1 的零点阶数。精细版另要求首个非零系数的算术公式。",
+      "sources": [
+        {
+          "label": "Clay 数学研究所 · 正式题意与说明",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "手稿公开",
+          "title": "低 Selmer 余秩情形公布 BSD 首项公式手稿",
+          "detail": "针对有理数域上的椭圆曲线，并假设存在素数 q 使 q 主 Selmer 群余秩为 0 或 1。手稿给出该范围的完整首项公式。一般 BSD 命题没有据此结案。",
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722",
+          "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md#family-002",
+          "major": true
+        }
+      ],
+      "formula": "\\operatorname{ord}_{s=1}L(E,s)=\\operatorname{rank} E(\\mathbb Q)"
+    },
+    {
+      "id": "hodge",
+      "zh": "霍奇猜想",
+      "en": "Rational Hodge conjecture",
+      "aliases": [
+        "有理霍奇猜想",
+        "Hodge"
+      ],
+      "field": "几何",
+      "sub": "代数几何",
+      "tags": [
+        "复几何",
+        "代数拓扑与同伦论"
+      ],
+      "since": "1950",
+      "proposer": "William V. D. Hodge",
+      "summary": "代数方程切出的子空间会在拓扑上留下痕迹。这个猜想问所有合适类型的有理痕迹是否都这样产生。",
+      "statement": "在光滑复射影簇上，每个次数 2p、Hodge 类型为 (p,p) 的有理上同调类，是否是余维 p 的代数轮换类的有理线性组合？",
+      "sources": [
+        {
+          "label": "Clay 数学研究所 · 正式题意与说明",
+          "url": "https://www.claymath.org/millennium/hodge-conjecture/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-07",
+          "kind": "撤回",
+          "title": "三份相关手稿因符号错误撤回",
+          "detail": "分裂阿贝尔八维簇的 Weil 类论证出现符号错误。Kuga–Satake 对应和 K3 曲面乘积两篇依赖该构造的手稿同时撤回。一般霍奇猜想仍开放。",
+          "source": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/history.md",
+          "major": true,
+          "substantive": false
+        }
+      ]
+    },
+    {
+      "id": "p-np",
+      "zh": "P 与 NP",
+      "en": "P versus NP",
+      "aliases": [
+        "P vs NP",
+        "P=NP",
+        "P≠NP",
+        "P versus NP"
+      ],
+      "field": "理论计算机科学",
+      "sub": "计算复杂性",
+      "tags": [],
+      "since": "1971",
+      "proposer": "Stephen Cook、Leonid Levin（独立发展 NP 完全性理论）",
+      "summary": "给定一条巡游路线，检查它是否经过每座城市一次很容易。是否存在同样高效的通用方法判断这样的路线存在？这是验证与求解的复杂度问题。",
+      "statement": "在确定型与非确定型图灵机模型中，以输入长度计时，判定语言类 P 是否等于 NP？",
+      "sources": [
+        {
+          "label": "Clay 数学研究所 · 正式题意与说明",
+          "url": "https://www.claymath.org/millennium/p-vs-np/"
+        }
+      ],
+      "events": [],
+      "formula": "\\mathsf P\\stackrel{?}{=}\\mathsf{NP}"
+    },
+    {
+      "id": "poincare",
+      "zh": "三维庞加莱猜想",
+      "en": "Three-dimensional Poincaré conjecture",
+      "aliases": [
+        "Poincare",
+        "Poincaré",
+        "庞加莱"
+      ],
+      "field": "拓扑",
+      "sub": "低维拓扑",
+      "tags": [
+        "微分与黎曼几何",
+        "几何拓扑与流形"
+      ],
+      "since": "1904",
+      "proposer": "Henri Poincaré",
+      "summary": "闭三维空间里每一根闭绳都可以缩成一点，这足以认出三维球面。Perelman 利用带手术的 Ricci 流完成证明。",
+      "statement": "若 M 是紧致、无边界、单连通的三维拓扑流形，则 M 与 S³ 同胚。",
+      "sources": [
+        {
+          "label": "Clay 数学研究所 · 正式题意与说明",
+          "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+        },
+        {
+          "label": "Perelman · 有限时间消灭",
+          "url": "https://arxiv.org/abs/math/0307245"
+        }
+      ],
+      "events": [
+        {
+          "date": "2002-11-11",
+          "kind": "进展",
+          "title": "Ricci 流的熵与非坍缩",
+          "detail": "首篇预印本给出熵公式和局部非坍缩定理，为分析奇点提供控制。",
+          "people": [
+            "Grigori Perelman"
+          ],
+          "source": "https://arxiv.org/abs/math/0211159",
+          "major": true
+        },
+        {
+          "date": "2003-03-10",
+          "kind": "进展",
+          "title": "带手术的 Ricci 流",
+          "detail": "第二篇预印本构造延续流的手术过程。",
+          "people": [
+            "Grigori Perelman"
+          ],
+          "source": "https://arxiv.org/abs/math/0303109",
+          "major": true
+        },
+        {
+          "date": "2003-07-17",
+          "kind": "首解",
+          "title": "有限时间消灭给出三维结论",
+          "detail": "闭三维空间里每一根闭绳都可以缩成一点，这足以认出三维球面。Perelman 利用带手术的 Ricci 流完成证明。",
+          "people": [
+            "Grigori Perelman"
+          ],
+          "source": "https://arxiv.org/abs/math/0307245",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "yang-mills",
+      "zh": "杨–米尔斯理论的存在性与质量间隙",
+      "en": "Yang–Mills existence and mass gap",
+      "aliases": [
+        "Yang Mills",
+        "质量隙",
+        "质量间隙"
+      ],
+      "field": "数学物理",
+      "sub": "量子场论与规范理论",
+      "tags": [],
+      "since": "2000-05-24",
+      "proposer": "Arthur Jaffe、Edward Witten（Clay 陈述）",
+      "summary": "经典规范场可以写出方程，但要把量子理论严格构造出来，还要证明从真空产生激发至少需要一份正能量。",
+      "statement": "对任一紧单李群 G，在 ℝ⁴ 上构造非平凡量子 Yang–Mills 理论，满足指定公理并具有严格正的质量间隙 Δ。",
+      "sources": [
+        {
+          "label": "Clay 数学研究所 · 正式题意与说明",
+          "url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "mordell",
+      "zh": "莫德尔猜想（有理点有限性）",
+      "en": "Mordell conjecture / Faltings’s theorem",
+      "aliases": [
+        "Mordell",
+        "莫德尔",
+        "法尔廷斯定理",
+        "Mordell conjecture"
+      ],
+      "field": "数论",
+      "sub": "算术几何",
+      "tags": [
+        "丢番图方程"
+      ],
+      "since": "1922",
+      "proposer": "Louis Mordell",
+      "summary": "定义在数域上的高亏格曲线只有有限多个该数域的有理点。Faltings 的证明解决了有限性，单凭此结论无法列出所有点。",
+      "statement": "对数域 K 上任一光滑射影几何连通曲线 C，若亏格 g≥2，则 C(K) 是有限集。",
+      "sources": [
+        {
+          "label": "Faltings · Endlichkeitssätze für abelsche Varietäten über Zahlkörpern",
+          "url": "https://doi.org/10.1007/BF01388432"
+        }
+      ],
+      "events": [
+        {
+          "date": "1983",
+          "kind": "首解",
+          "title": "Faltings 证明数域上的有限性",
+          "detail": "定义在数域上的高亏格曲线只有有限多个该数域的有理点。Faltings 的证明解决了有限性，单凭此结论无法列出所有点。",
+          "people": [
+            "Gerd Faltings"
+          ],
+          "source": "https://doi.org/10.1007/BF01388432",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "formula": "g(C)\\ge 2\\ \\Longrightarrow\\ \\#C(K)<\\infty"
+    },
+    {
+      "id": "ch-independence",
+      "zh": "连续统假设在 ZFC 中的独立性",
+      "en": "Independence of the continuum hypothesis",
+      "aliases": [
+        "连续统假设",
+        "CH"
+      ],
+      "field": "数理逻辑与基础",
+      "sub": "集合论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "集合论的通常公理容许两类宇宙，在一类宇宙里连续统假设成立，在另一类里不成立。这里解决的是公理能否判定它。",
+      "statement": "若 ZFC 相容，则 ZFC 既不能证明也不能反驳连续统假设。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        },
+        {
+          "label": "Cohen · The independence of the continuum hypothesis",
+          "url": "https://doi.org/10.1073/pnas.50.6.1143"
+        },
+        {
+          "label": "Gödel · 相对相容性",
+          "url": "https://doi.org/10.1073/pnas.24.12.556"
+        }
+      ],
+      "events": [
+        {
+          "date": "1938",
+          "kind": "进展",
+          "title": "可构造宇宙给出相容性一侧",
+          "detail": "Gödel 公布选择公理与广义连续统假设对集合论的相对相容性结果。",
+          "people": [
+            "Kurt Gödel"
+          ],
+          "source": "https://doi.org/10.1073/pnas.24.12.556",
+          "major": true
+        },
+        {
+          "date": "1963",
+          "kind": "首解",
+          "title": "力迫法补齐独立性的另一方向",
+          "detail": "集合论的通常公理容许两类宇宙，在一类宇宙里连续统假设成立，在另一类里不成立。这里解决的是公理能否判定它。",
+          "people": [
+            "Kurt Gödel",
+            "Paul Cohen"
+          ],
+          "source": "https://doi.org/10.1073/pnas.50.6.1143",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "pa-consistency",
+      "zh": "皮亚诺算术能否证明自身一致",
+      "en": "Consistency of Peano arithmetic within PA",
+      "aliases": [],
+      "field": "数理逻辑与基础",
+      "sub": "证明论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "若皮亚诺算术一致，便无法在其自身证明系统内证明通常的自身一致性命题。Gentzen 后来用更强的超限归纳原则给出证明。",
+      "statement": "取 PA 的标准可证性谓词。若 PA 一致，是否有 PA ⊢ Con(PA)？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        },
+        {
+          "label": "Gödel · 不完备性定理",
+          "url": "https://doi.org/10.1007/BF01700692"
+        }
+      ],
+      "events": [
+        {
+          "date": "1931",
+          "kind": "首解",
+          "title": "第二不完备性定理给出否定答案",
+          "detail": "若皮亚诺算术一致，便无法在其自身证明系统内证明通常的自身一致性命题。Gentzen 后来用更强的超限归纳原则给出证明。",
+          "people": [
+            "Kurt Gödel"
+          ],
+          "source": "https://doi.org/10.1007/BF01700692",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "scissors-3d",
+      "zh": "等体积多面体的剪拼",
+      "en": "Scissors congruence of equal-volume polyhedra",
+      "aliases": [],
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "剪开再拼不会改变 Dehn 不变量。有些同体积多面体的该量不同，因此三维里的剪拼比只比较体积更细。",
+      "statement": "任意两个同体积的欧氏三维多面体能否各被有限剖分，使对应部分全等？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1900",
+          "kind": "首解",
+          "title": "Dehn 不变量区分等体积多面体",
+          "detail": "剪开再拼不会改变 Dehn 不变量。有些同体积多面体的该量不同，因此三维里的剪拼比只比较体积更细。",
+          "people": [
+            "Max Dehn"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-five",
+      "zh": "局部欧氏拓扑群的李群结构",
+      "en": "Locally Euclidean topological groups are Lie groups",
+      "aliases": [],
+      "field": "代数",
+      "sub": "李代数与非结合代数",
+      "tags": [
+        "几何拓扑与流形"
+      ],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "连续的群运算配上有限维流形结构，已经足以恢复微分结构。",
+      "statement": "每个作为拓扑空间局部欧氏的 Hausdorff 拓扑群，是否同构于有限维实李群？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        },
+        {
+          "label": "Gleason · Groups without small subgroups",
+          "url": "https://doi.org/10.2307/1969795"
+        }
+      ],
+      "events": [
+        {
+          "date": "1952",
+          "kind": "首解",
+          "title": "Gleason 与 Montgomery–Zippin 的结果合成完整证明",
+          "detail": "连续的群运算配上有限维流形结构，已经足以恢复微分结构。",
+          "people": [
+            "Andrew Gleason",
+            "Deane Montgomery",
+            "Leo Zippin"
+          ],
+          "source": "https://doi.org/10.2307/1969795",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "gelfond-schneider",
+      "zh": "代数无理指数的幂",
+      "en": "Gelfond–Schneider theorem",
+      "aliases": [],
+      "field": "数论",
+      "sub": "超越数论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "即使底数与指数都是代数数，幂也可能超越所有整系数多项式。定理给出了大族必为超越数的情形。",
+      "statement": "设 α 是不等于 0 或 1 的代数数，β 是代数无理数。α 的 β 次幂的每一个取值都是超越数。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1934",
+          "kind": "首解",
+          "title": "Gelfond 与 Schneider 分别给出证明",
+          "detail": "即使底数与指数都是代数数，幂也可能超越所有整系数多项式。定理给出了大族必为超越数的情形。",
+          "people": [
+            "Alexander Gelfond",
+            "Theodor Schneider"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "goldbach",
+      "zh": "强哥德巴赫猜想",
+      "en": "Binary Goldbach conjecture",
+      "aliases": [
+        "哥德巴赫",
+        "Goldbach",
+        "二元哥德巴赫猜想"
+      ],
+      "field": "数论",
+      "sub": "解析数论",
+      "tags": [
+        "加法组合"
+      ],
+      "since": "1742",
+      "proposer": "Christian Goldbach、Leonhard Euler",
+      "summary": "每个足够大的偶数看似都可以拆成两个素数；猜想要求从 4 开始逐一成立。三素数表示的弱形式是另一道题。",
+      "statement": "每个大于 2 的偶数是否都等于两个素数之和？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "artin-reciprocity",
+      "zh": "数域有限阿贝尔扩张的互反律",
+      "en": "Artin reciprocity law",
+      "aliases": [],
+      "field": "数论",
+      "sub": "代数数论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "在阿贝尔扩张中，素理想的分裂规律可以由底域的算术类群读出。Artin 的互反映射把这些信息联系起来。",
+      "statement": "有限阿贝尔扩张 L/K 的 Artin 映射给出 K 的伊代尔类群模去范数子群到 Gal(L/K) 的同构。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1927",
+          "kind": "首解",
+          "title": "Artin 建立一般阿贝尔互反律",
+          "detail": "在阿贝尔扩张中，素理想的分裂规律可以由底域的算术类群读出。Artin 的互反映射把这些信息联系起来。",
+          "people": [
+            "Emil Artin"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-ten-z",
+      "zh": "整数多项式方程的可判定性",
+      "en": "Hilbert’s tenth problem over the integers",
+      "aliases": [
+        "希尔伯特第十问题",
+        "H10",
+        "DPRM"
+      ],
+      "field": "数理逻辑与基础",
+      "sub": "可计算性理论",
+      "tags": [
+        "丢番图方程"
+      ],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "能否编写一个对每个整数多项式都停机、并正确判断其有无整数零点的程序？Davis、Putnam、Robinson 和 Matiyasevich 的工作排除了这种算法。",
+      "statement": "是否存在对任意变量个数及任意整系数多项式 P 判定 ∃x∈ℤⁿ，P(x)=0 的算法？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1970",
+          "kind": "首解",
+          "title": "丢番图集刻画排除通用判定算法",
+          "detail": "能否编写一个对每个整数多项式都停机、并正确判断其有无整数零点的程序？Davis、Putnam、Robinson 和 Matiyasevich 的工作排除了这种算法。",
+          "people": [
+            "Yuri Matiyasevich",
+            "Julia Robinson",
+            "Martin Davis",
+            "Hilary Putnam"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hasse-minkowski",
+      "zh": "二次型的局部整体原理",
+      "en": "Hasse–Minkowski theorem",
+      "aliases": [],
+      "field": "数论",
+      "sub": "代数数论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "一个数域二次型是否非平凡地表示零，可以在该数域所有完备化上逐一检测。更一般的整解问题需要额外条件。",
+      "statement": "数域上的非退化二次型有非平凡零点，当且仅当它在每个完备化上都有非平凡零点。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1924",
+          "kind": "首解",
+          "title": "Hasse 将有理数域上的结果推广到数域",
+          "detail": "一个数域二次型是否非平凡地表示零，可以在该数域所有完备化上逐一检测。更一般的整解问题需要额外条件。",
+          "people": [
+            "Helmut Hasse",
+            "Hermann Minkowski"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kolmogorov-superposition",
+      "zh": "连续函数的低元叠加表示",
+      "en": "Kolmogorov–Arnold superposition theorem",
+      "aliases": [],
+      "field": "分析",
+      "sub": "实分析与测度论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "若只要求连续，即使多元依赖也能叠加一元函数和加法来表示。代数函数的根式维数版本另有要求。",
+      "statement": "任意单位立方体上的实值连续函数都可表示为有限次一元连续函数与二元加法的复合和叠加。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1957",
+          "kind": "首解",
+          "title": "Kolmogorov 给出连续叠加表示",
+          "detail": "若只要求连续，即使多元依赖也能叠加一元函数和加法来表示。代数函数的根式维数版本另有要求。",
+          "people": [
+            "Andrey Kolmogorov",
+            "Vladimir Arnold"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-fourteen",
+      "zh": "希尔伯特第十四问的有限生成性",
+      "en": "Hilbert’s fourteenth problem",
+      "aliases": [],
+      "field": "代数",
+      "sub": "交换代数",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "一个多项式环与其分式域内子域的交可能极其庞大。Nagata 给出无法用有限个元素生成的例子。",
+      "statement": "给定域 k 和中间域 k⊆L⊆k(x₁,…,xₙ)，交 L∩k[x₁,…,xₙ] 是否必为有限生成 k 代数？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1958",
+          "kind": "首解",
+          "title": "Nagata 公布有限生成性的反例",
+          "detail": "一个多项式环与其分式域内子域的交可能极其庞大。Nagata 给出无法用有限个元素生成的例子。",
+          "people": [
+            "Masayoshi Nagata"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-seventeen",
+      "zh": "半正定多项式的有理平方和表示",
+      "en": "Hilbert’s seventeenth problem",
+      "aliases": [],
+      "field": "代数",
+      "sub": "域论与伽罗瓦理论",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "处处非负的多项式未必是多项式的平方和。允许分母后，Artin 证明每个这样的多项式都有表示。",
+      "statement": "在 ℝⁿ 上处处非负的实系数多项式是否能写为有限个实有理函数的平方和？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1927",
+          "kind": "首解",
+          "title": "Artin 证明有理函数平方和表示",
+          "detail": "处处非负的多项式未必是多项式的平方和。允许分母后，Artin 证明每个这样的多项式都有表示。",
+          "people": [
+            "Emil Artin"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kepler",
+      "zh": "开普勒堆球猜想",
+      "en": "Kepler sphere-packing conjecture",
+      "aliases": [
+        "Kepler",
+        "球堆积"
+      ],
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "tags": [],
+      "since": "1611",
+      "proposer": "Johannes Kepler",
+      "summary": "水果摊常见的分层堆法已经达到三维等球堆积的最大密度。证明把几何最优化化为一批可检验的局部构型。",
+      "statement": "欧氏三维空间中任意全等等球堆积的上密度不超过 π/√18。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        },
+        {
+          "label": "Hales · A proof of the Kepler conjecture",
+          "url": "https://doi.org/10.4007/annals.2005.162.1065"
+        }
+      ],
+      "events": [
+        {
+          "date": "1998",
+          "kind": "首解",
+          "title": "Hales 与 Ferguson 公布证明",
+          "detail": "水果摊常见的分层堆法已经达到三维等球堆积的最大密度。证明把几何最优化化为一批可检验的局部构型。",
+          "people": [
+            "Thomas Hales",
+            "Samuel Ferguson"
+          ],
+          "source": "https://doi.org/10.4007/annals.2005.162.1065",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        },
+        {
+          "date": "2015-01-09",
+          "kind": "验证",
+          "title": "Flyspeck 形式化论文公开",
+          "detail": "HOL Light 与 Isabelle 检验整个三维密度结论；这次验证沿用人类首解归属。",
+          "people": [
+            "Thomas Hales 等"
+          ],
+          "source": "https://arxiv.org/abs/1501.02155",
+          "major": true
+        }
+      ],
+      "formula": "\\delta_3=\\pi/\\sqrt{18}"
+    },
+    {
+      "id": "riemann-hilbert",
+      "zh": "预指定奇点的 Fuchs 系统单值化问题",
+      "en": "Strong Riemann–Hilbert problem",
+      "aliases": [],
+      "field": "微分方程与动力系统",
+      "sub": "常微分方程",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "绕过奇点继续解析后，解会发生给定的线性变换。强版本要求系统定义在平凡向量丛上，且不能额外引入奇点；此时存在反例。",
+      "statement": "对黎曼球面去掉有限指定点后的任意单值表示，能否在平凡向量丛上用仅在指定点有至多一阶极点的线性微分系统实现？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1989",
+          "kind": "首解",
+          "title": "Bolibrukh 给出强版本的反例",
+          "detail": "绕过奇点继续解析后，解会发生给定的线性变换。强版本要求系统定义在平凡向量丛上，且不能额外引入奇点；此时存在反例。",
+          "people": [
+            "Andrey Bolibrukh"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "uniformization",
+      "zh": "单连通黎曼曲面的单值化",
+      "en": "Uniformization theorem",
+      "aliases": [],
+      "field": "分析",
+      "sub": "复分析与多复变",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "复杂曲面的万能覆盖在共形意义下只有三种标准模型。这个分类把代数函数的多值性改写成群作用。",
+      "statement": "每个连通、单连通黎曼曲面都双全纯等价于黎曼球面、复平面或单位圆盘三者之一。",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "1907",
+          "kind": "首解",
+          "title": "Koebe 与 Poincaré 完成单值化定理",
+          "detail": "复杂曲面的万能覆盖在共形意义下只有三种标准模型。这个分类把代数函数的多值性改写成群作用。",
+          "people": [
+            "Paul Koebe",
+            "Henri Poincaré"
+          ],
+          "source": "https://encyclopediaofmath.org/wiki/Hilbert_problems",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hilbert16-bound",
+      "zh": "平面多项式向量场的极限环一致上界",
+      "en": "Uniform bound for planar polynomial limit cycles",
+      "aliases": [
+        "Hilbert 16",
+        "Hilbert number",
+        "极限环"
+      ],
+      "field": "微分方程与动力系统",
+      "sub": "常微分方程",
+      "tags": [
+        "动力系统与遍历论"
+      ],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "一个固定方程组只能产生有限多个孤立周期轨道，与对所有同次数系统给出同一个上界是两个问题。OpenAI 首发手稿声称后者成立。",
+      "statement": "给定次数 n，是否存在有限 H(n)，使每个次数不超过 n 的实平面多项式向量场的孤立周期轨道数至多为 H(n)？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        },
+        {
+          "label": "OpenAI · Uniform bounds for planar polynomial limit cycles",
+          "url": "https://github.com/openai/math/tree/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "公告",
+          "title": "手稿提出固定次数的统一有限上界",
+          "detail": "该手稿主张存在上界，未给出每个次数的最优 H(n)。此记录的材料为论文及目录，尚待核对全命题验证。",
+          "model": "OpenAI 内部模型",
+          "people": [],
+          "source": "https://github.com/openai/math/tree/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026",
+          "major": true,
+          "batch": "openai-722"
+        }
+      ]
+    },
+    {
+      "id": "hard-sphere-fluid",
+      "zh": "从硬球动力学导出流体方程",
+      "en": "Hard-sphere derivation of fluid equations",
+      "aliases": [],
+      "field": "数学物理",
+      "sub": "统计力学",
+      "tags": [
+        "偏微分方程",
+        "流体力学与湍流"
+      ],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "从弹性碰撞的粒子出发，利用 Boltzmann 方程过渡到宏观流体，是第六问的一条具体路线。",
+      "statement": "在论文给定的环面初态、稀薄气体与流体缩放条件及相应时间区间内，从硬球系统导出可压 Euler 及不可压 Navier–Stokes–Fourier 方程。",
+      "sources": [
+        {
+          "label": "Deng、Hani、Ma · 原论文",
+          "url": "https://arxiv.org/abs/2503.01800"
+        }
+      ],
+      "events": [
+        {
+          "date": "2025-03-03",
+          "kind": "进展",
+          "title": "从弹性硬球得到两类流体极限",
+          "detail": "作者给出指定尺度下的严格推导。这是物理公理化纲领中的具体极限问题。",
+          "people": [
+            "Yu Deng",
+            "Zaher Hani",
+            "Xiao Ma"
+          ],
+          "source": "https://arxiv.org/abs/2503.01800",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "twin-prime",
+      "zh": "孪生素数猜想",
+      "en": "Twin prime conjecture",
+      "aliases": [
+        "孪生素数",
+        "twin primes"
+      ],
+      "field": "数论",
+      "sub": "解析数论",
+      "tags": [],
+      "since": "1849",
+      "proposer": "Alphonse de Polignac（更一般的间隙猜想）",
+      "summary": "是否总能在数轴更远处找到一对相差 2 的素数？有界间隙定理已经证明素数会无穷多次靠得很近。",
+      "statement": "是否存在无穷多素数 p，使 p+2 也是素数？",
+      "sources": [
+        {
+          "label": "Hilbert 原讲稿（英译）",
+          "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html"
+        },
+        {
+          "label": "《数学百科全书》逐题研究回顾",
+          "url": "https://encyclopediaofmath.org/wiki/Hilbert_problems"
+        }
+      ],
+      "events": [
+        {
+          "date": "2013",
+          "kind": "进展",
+          "title": "首次证明素数间隙有界",
+          "detail": "Zhang 证明无穷多个相邻素数之差小于 7000 万。距离固定为 2 的命题仍需额外论证。",
+          "people": [
+            "Yitang Zhang"
+          ],
+          "source": "https://doi.org/10.4007/annals.2014.179.3.7",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "plateau",
+      "zh": "Plateau 问题（圆盘型）",
+      "en": "Plateau problem for a contour",
+      "aliases": [],
+      "field": "微分方程与动力系统",
+      "sub": "变分法与几何分析",
+      "tags": [
+        "微分与黎曼几何",
+        "几何测度论"
+      ],
+      "since": "1873",
+      "proposer": "Joseph Plateau",
+      "summary": "给定一根闭合铁丝，数学模型中能否张起一张面积最小的圆盘状薄膜？Douglas 和 Radó 独立建立存在性。",
+      "statement": "在 ℝ³ 中，对每条可求长 Jordan 曲线，存在一张张成该边界、在圆盘型参数曲面中面积最小的曲面。",
+      "sources": [
+        {
+          "label": "Radó · On Plateau’s Problem",
+          "url": "https://doi.org/10.2307/1968237"
+        }
+      ],
+      "events": [
+        {
+          "date": "1930",
+          "kind": "首解",
+          "title": "圆盘型极小曲面存在性得到证明",
+          "detail": "给定一根闭合铁丝，数学模型中能否张起一张面积最小的圆盘状薄膜？Douglas 和 Radó 独立建立存在性。",
+          "people": [
+            "Jesse Douglas",
+            "Tibor Radó"
+          ],
+          "source": "https://doi.org/10.2307/1968237",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "fermat",
+      "zh": "费马大定理",
+      "en": "Fermat’s last theorem",
+      "aliases": [
+        "FLT",
+        "费马最后定理"
+      ],
+      "field": "数论",
+      "sub": "丢番图方程",
+      "tags": [
+        "模形式与自守形式",
+        "算术几何"
+      ],
+      "since": "1637",
+      "proposer": "Pierre de Fermat",
+      "summary": "平方数有勾股数组；指数一旦超过 2，三个正整数就无法满足同样的等式。Wiles 通过椭圆曲线与模形式之间的联系完成证明。",
+      "statement": "当整数 n>2 时，方程 aⁿ+bⁿ=cⁿ 没有正整数解。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.2307/2118559"
+        },
+        {
+          "label": "Anthropic · 形式化公告",
+          "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+        },
+        {
+          "label": "完整 Lean 工程与定理",
+          "url": "https://github.com/anthropics/fermats-last-theorem"
+        }
+      ],
+      "events": [
+        {
+          "date": "1994-10",
+          "kind": "首解",
+          "title": "修复模性证明中的缺口",
+          "detail": "平方数有勾股数组；指数一旦超过 2，三个正整数就无法满足同样的等式。Wiles 通过椭圆曲线与模形式之间的联系完成证明。",
+          "people": [
+            "Andrew Wiles",
+            "Richard Taylor"
+          ],
+          "source": "https://doi.org/10.2307/2118559",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        },
+        {
+          "date": "2026-09-04",
+          "kind": "形式化",
+          "title": "Claude 完成全定理 Lean 形式化",
+          "detail": "Anthropic 内部 Claude 研究模型沿既有模性路线写出 Lean 证明。Tianyi Peng 提供高层指导，Kevin Buzzard 审阅；比较器对齐 Mathlib 的 FLT 命题。",
+          "people": [
+            "Tianyi Peng",
+            "Kevin Buzzard"
+          ],
+          "model": "Anthropic Claude 内部模型",
+          "source": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "green-tao",
+      "zh": "素数中的任意长等差数列",
+      "en": "Green–Tao theorem",
+      "aliases": [],
+      "field": "组合数学",
+      "sub": "加法组合",
+      "tags": [
+        "解析数论"
+      ],
+      "since": "1939",
+      "proposer": "早期文献归属未定；van der Corput 于 1939 年证明三项情形",
+      "summary": "素数越往后越稀，却能在其中找到任意给定长度的等差数列。",
+      "statement": "对每个正整数 k，存在正整数 a,d，使 a,a+d,…,a+(k−1)d 全为素数。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/math/0404188"
+        }
+      ],
+      "events": [
+        {
+          "date": "1939",
+          "kind": "进展",
+          "title": "三个素数成等差数列的情形",
+          "detail": "van der Corput 证明素数中存在无穷多个三项等差数列。",
+          "people": [
+            "Johannes van der Corput"
+          ],
+          "source": "https://www.numdam.org/item/AST_2013__352__389_0/",
+          "major": true
+        },
+        {
+          "date": "2004-04-08",
+          "kind": "首解",
+          "title": "相对 Szemerédi 定理给出素数列",
+          "detail": "素数越往后越稀，却能在其中找到任意给定长度的等差数列。",
+          "people": [
+            "Ben Green",
+            "Terence Tao"
+          ],
+          "source": "https://arxiv.org/abs/math/0404188",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "four-colour",
+      "zh": "四色问题",
+      "en": "Four colour theorem",
+      "aliases": [
+        "四色定理",
+        "four color"
+      ],
+      "field": "组合数学",
+      "sub": "图论",
+      "tags": [],
+      "since": "1852",
+      "proposer": "Francis Guthrie",
+      "summary": "给平面地图着色，相邻区域不能同色。四种颜色足以处理任意地图，证明中计算机检验了有限多种局部构型。",
+      "statement": "每个有限无环简单平面图的顶点均能用至多四种颜色正常着色，即每条边的两端异色。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1090/S0002-9904-1976-14122-5"
+        }
+      ],
+      "events": [
+        {
+          "date": "1976",
+          "kind": "首解",
+          "title": "Appel 与 Haken 公布四色证明",
+          "detail": "给平面地图着色，相邻区域不能同色。四种颜色足以处理任意地图，证明中计算机检验了有限多种局部构型。",
+          "people": [
+            "Kenneth Appel",
+            "Wolfgang Haken"
+          ],
+          "source": "https://doi.org/10.1090/S0002-9904-1976-14122-5",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kadison-singer",
+      "zh": "Kadison–Singer 纯态延拓问题",
+      "en": "Kadison–Singer problem",
+      "aliases": [],
+      "field": "分析",
+      "sub": "算子理论与算子代数",
+      "tags": [
+        "线性与多重线性代数",
+        "泛函分析"
+      ],
+      "since": "1959",
+      "proposer": "Richard Kadison、Isadore Singer",
+      "summary": "已知在固定正交基的全部对角可观测量上的纯态，能否唯一确定它在所有有界算子上的状态？交错多项式给出了肯定答案。",
+      "statement": "ℓ²(ℕ) 上对角算子代数的每个纯态是否唯一延拓成全部有界算子代数 B(ℓ²) 上的纯态？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/1306.3969"
+        }
+      ],
+      "events": [
+        {
+          "date": "2013-06-17",
+          "kind": "首解",
+          "title": "交错多项式解决唯一延拓问题",
+          "detail": "已知在固定正交基的全部对角可观测量上的纯态，能否唯一确定它在所有有界算子上的状态？交错多项式给出了肯定答案。",
+          "people": [
+            "Adam Marcus",
+            "Daniel Spielman",
+            "Nikhil Srivastava"
+          ],
+          "source": "https://arxiv.org/abs/1306.3969",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "sphere-packing-8",
+      "zh": "八维等球最密堆积",
+      "en": "Sphere packing in dimension eight",
+      "aliases": [],
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "tags": [
+        "编码论",
+        "调和与傅里叶分析"
+      ],
+      "since": "2001-10-01",
+      "proposer": "经典球堆积问题；Maryna Viazovska 给出八维解答",
+      "summary": "在八维空间，E₈ 格点上的等球达到了所有堆积都不能超过的密度。结论覆盖任意堆积，而不限于格堆积。",
+      "statement": "ℝ⁸ 中任意等球堆积的密度不超过 E₈ 格堆积的密度 π⁴/384。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/1603.04246"
+        }
+      ],
+      "events": [
+        {
+          "date": "2001-10-01",
+          "kind": "进展",
+          "title": "线性规划逼近八维最佳上界",
+          "detail": "Cohn 与 Elkies 给出新的球堆积上界并猜测其方法在八维可达最优。",
+          "people": [
+            "Henry Cohn",
+            "Noam Elkies"
+          ],
+          "source": "https://arxiv.org/abs/math/0110009",
+          "major": true
+        },
+        {
+          "date": "2016-03-14",
+          "kind": "首解",
+          "title": "Viazovska 找到达到上界的辅助函数",
+          "detail": "在八维空间，E₈ 格点上的等球达到了所有堆积都不能超过的密度。结论覆盖任意堆积，而不限于格堆积。",
+          "people": [
+            "Maryna Viazovska"
+          ],
+          "source": "https://arxiv.org/abs/1603.04246",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kahn-kalai",
+      "zh": "Kahn–Kalai 期望阈值猜想",
+      "en": "Expectation-threshold conjecture",
+      "aliases": [],
+      "field": "组合数学",
+      "sub": "概率组合",
+      "tags": [
+        "概率论与随机过程"
+      ],
+      "since": "2006",
+      "proposer": "Jeff Kahn、Gil Kalai",
+      "summary": "随机子集何时第一次很可能拥有某种向上封闭的性质？简单计数的期望阈值与真正临界点最多相差一个对数因子。",
+      "statement": "对有限集合上的非平凡递增族 F，临界概率 p_c(F) 至多为常数乘以 q(F)·log(2ℓ(F))，其中 q 是期望阈值，ℓ 是极小元素的最大大小。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/2203.17207"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-03-31",
+          "kind": "首解",
+          "title": "Park 与 Pham 证明对数因子上界",
+          "detail": "随机子集何时第一次很可能拥有某种向上封闭的性质？简单计数的期望阈值与真正临界点最多相差一个对数因子。",
+          "people": [
+            "Jinyoung Park",
+            "Huy Tuan Pham"
+          ],
+          "source": "https://arxiv.org/abs/2203.17207",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "aks",
+      "zh": "素性判定在 P 中",
+      "en": "PRIMES is in P",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "算法设计与分析",
+      "tags": [
+        "计算数论",
+        "计算复杂性"
+      ],
+      "since": "2002-08-06",
+      "proposer": "Manindra Agrawal、Neeraj Kayal、Nitin Saxena（证明者）",
+      "summary": "验证一个大整数是否为素数，可以既不用随机数也不用未经证明的数论假设，在输入位数的多项式时间内完成。",
+      "statement": "是否存在无条件的确定性算法，在关于 log n 的多项式时间内判定输入整数 n 是否为素数？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://cse.iitk.ac.in/users/manindra/algebra/primality_original.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2002-08-06",
+          "kind": "首解",
+          "title": "AKS 给出确定性多项式算法",
+          "detail": "验证一个大整数是否为素数，可以既不用随机数也不用未经证明的数论假设，在输入位数的多项式时间内完成。",
+          "people": [
+            "Manindra Agrawal",
+            "Neeraj Kayal",
+            "Nitin Saxena"
+          ],
+          "source": "https://cse.iitk.ac.in/users/manindra/algebra/primality_original.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "permanent-fpras",
+      "zh": "非负矩阵积和式的随机相对近似",
+      "en": "FPRAS for the nonnegative permanent",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "随机与近似算法",
+      "tags": [
+        "代数复杂性"
+      ],
+      "since": "2001",
+      "proposer": "Mark Jerrum、Alistair Sinclair、Eric Vigoda（证明者）",
+      "summary": "积和式逐项相加而不使用行列式的交错符号。精确计数非常困难，但对非负输入可以高概率获得相对误差保证。",
+      "statement": "对非负有理矩阵 A 和 ε>0，存在运行时间关于输入长度与 1/ε 为多项式的随机算法，以至少 3/4 的概率给出 (1±ε)per(A) 范围内的值。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1145/380752.380877"
+        }
+      ],
+      "events": [
+        {
+          "date": "2001",
+          "kind": "首解",
+          "title": "马尔可夫链给出完全多项式随机近似方案",
+          "detail": "积和式逐项相加而不使用行列式的交错符号。精确计数非常困难，但对非负输入可以高概率获得相对误差保证。",
+          "people": [
+            "Mark Jerrum",
+            "Alistair Sinclair",
+            "Eric Vigoda"
+          ],
+          "source": "https://doi.org/10.1145/380752.380877",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "splay-dynamic",
+      "zh": "伸展树的动态最优性",
+      "en": "Dynamic optimality of splay trees",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "数据结构与在线算法",
+      "tags": [],
+      "since": "1985",
+      "proposer": "Daniel Sleator、Robert Tarjan",
+      "summary": "伸展树在每次查找后旋转树结构。能否对每个访问序列都与预知未来的最优二叉搜索树只差一个常数倍？",
+      "statement": "在标准动态二叉搜索树模型及约定初始树下，伸展树处理任意访问序列的成本是否为最优离线成本的 O(1) 倍（允许初始项）？",
+      "sources": [
+        {
+          "label": "Sleator–Tarjan · Self-adjusting binary search trees",
+          "url": "https://doi.org/10.1145/3828.3835"
+        },
+        {
+          "label": "2026 年竞争比预印本",
+          "url": "https://arxiv.org/abs/2607.18498"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-07-20",
+          "kind": "进展",
+          "title": "伸展树的竞争比获得次对数上界",
+          "detail": "论文给出关于键数 n 的 O(log log n · (log log log n)²) 竞争比。常数竞争比仍强于此结论。",
+          "people": [
+            "Petr Chmel",
+            "Bernhard Haeupler",
+            "Richard Hladík",
+            "Michal Koucký",
+            "Antti Roeyskoe",
+            "Václav Rozhoň",
+            "Ondřej Sladký",
+            "Robert Tarjan"
+          ],
+          "source": "https://arxiv.org/abs/2607.18498",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "dpda-equivalence",
+      "zh": "确定性下推自动机等价性",
+      "en": "Equivalence of deterministic pushdown automata",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "自动机与形式语言",
+      "tags": [],
+      "since": "1997",
+      "proposer": "Géraud Sénizergues（证明者）",
+      "summary": "两台带栈的确定性机器看上去完全不同，仍然有算法能判定它们是否接受完全相同的字符串。",
+      "statement": "能否对任意两台确定性下推自动机，在有限时间内判定它们接受的语言相等？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1016/S0304-3975(00)00285-1"
+        }
+      ],
+      "events": [
+        {
+          "date": "1997",
+          "kind": "首解",
+          "title": "Sénizergues 建立可判定性",
+          "detail": "两台带栈的确定性机器看上去完全不同，仍然有算法能判定它们是否接受完全相同的字符串。",
+          "people": [
+            "Géraud Sénizergues"
+          ],
+          "source": "https://doi.org/10.1016/S0304-3975(00)00285-1",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "owf-prg",
+      "zh": "由任意单向函数构造伪随机发生器",
+      "en": "Pseudorandom generators from any one-way function",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "密码学",
+      "tags": [],
+      "since": "1989",
+      "proposer": "Russell Impagliazzo、Leonid Levin、Michael Luby、Johan Håstad",
+      "summary": "从任意容易计算、随机输入下却难以逆转的函数出发，可以生成能骗过一切多项式时间统计检验的长比特串。",
+      "statement": "若存在单向函数，是否必存在具有多项式时间计算、长度扩张和计算不可区分性质的伪随机发生器？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1137/S0097539793244708"
+        }
+      ],
+      "events": [
+        {
+          "date": "1989",
+          "kind": "首解",
+          "title": "一般单向函数足以得到伪随机性",
+          "detail": "从任意容易计算、随机输入下却难以逆转的函数出发，可以生成能骗过一切多项式时间统计检验的长比特串。",
+          "people": [
+            "Russell Impagliazzo",
+            "Leonid Levin",
+            "Michael Luby",
+            "Johan Håstad"
+          ],
+          "source": "https://doi.org/10.1137/S0097539793244708",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "quantum-factoring",
+      "zh": "整数分解的量子多项式算法",
+      "en": "Quantum polynomial-time factoring",
+      "aliases": [
+        "Shor 算法"
+      ],
+      "field": "理论计算机科学",
+      "sub": "量子计算",
+      "tags": [
+        "计算数论"
+      ],
+      "since": "1994",
+      "proposer": "Peter Shor",
+      "summary": "经典整数分解没有已知的通用确定性多项式算法。理想量子计算机可以用周期寻找把该问题降至多项式规模。",
+      "statement": "给定二进制整数 N，在标准容错理想化量子计算模型中，能否以有界错误概率、用关于 log N 的多项式数量子门求其质因子分解？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1109/SFCS.1994.365700"
+        }
+      ],
+      "events": [
+        {
+          "date": "1994",
+          "kind": "首解",
+          "title": "Shor 给出量子分解算法",
+          "detail": "经典整数分解没有已知的通用确定性多项式算法。理想量子计算机可以用周期寻找把该问题降至多项式规模。",
+          "people": [
+            "Peter Shor"
+          ],
+          "source": "https://doi.org/10.1109/SFCS.1994.365700",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "dfa-exact-learning",
+      "zh": "用查询精确学习正则语言",
+      "en": "Exact learning of regular languages with queries",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "计算学习理论",
+      "tags": [
+        "自动机与形式语言"
+      ],
+      "since": "1987",
+      "proposer": "Dana Angluin",
+      "summary": "学习者既能询问一个串是否属于目标语言，也能提出猜测并得到反例。两类查询足以高效重建最小自动机。",
+      "statement": "在成员查询与等价查询模型中，任意正则语言能否在目标最小 DFA 状态数、字母表大小及最长反例长度的多项式时间内被精确学习？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1016/0890-5401(87)90052-6"
+        }
+      ],
+      "events": [
+        {
+          "date": "1987",
+          "kind": "首解",
+          "title": "L* 算法精确恢复正则语言",
+          "detail": "学习者既能询问一个串是否属于目标语言，也能提出猜测并得到反例。两类查询足以高效重建最小自动机。",
+          "people": [
+            "Dana Angluin"
+          ],
+          "source": "https://doi.org/10.1016/0890-5401(87)90052-6",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "flp",
+      "zh": "纯异步确定性共识的可实现性",
+      "en": "Deterministic consensus in an asynchronous network",
+      "aliases": [],
+      "field": "理论计算机科学",
+      "sub": "分布式与并行计算",
+      "tags": [],
+      "since": "1982-09",
+      "proposer": "Michael Fischer、Nancy Lynch、Michael Paterson",
+      "summary": "消息可以延迟任意长时间时，系统无法区分慢节点和已经停机的节点。即使最多只有一个进程崩溃，也无法保证每次运行都完成共识。",
+      "statement": "在可靠消息传递、完全异步且允许一次崩溃故障的模型中，是否存在同时保证一致性、有效性与每个合规执行终止的确定性二元共识协议？",
+      "sources": [
+        {
+          "label": "MIT · 最早技术报告",
+          "url": "https://dspace.mit.edu/entities/publication/287e7d14-a6f3-4ab4-b21a-a98ea86c1212"
+        }
+      ],
+      "events": [
+        {
+          "date": "1982-09",
+          "kind": "首解",
+          "title": "FLP 不可能性证明公开",
+          "detail": "消息可以延迟任意长时间时，系统无法区分慢节点和已经停机的节点。即使最多只有一个进程崩溃，也无法保证每次运行都完成共识。",
+          "people": [
+            "Michael Fischer",
+            "Nancy Lynch",
+            "Michael Paterson"
+          ],
+          "source": "https://dspace.mit.edu/entities/publication/287e7d14-a6f3-4ab4-b21a-a98ea86c1212",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "smale-17",
+      "zh": "多项式方程组的平均多项式时间近似求根",
+      "en": "Smale’s seventeenth problem",
+      "aliases": [],
+      "field": "数值分析与科学计算",
+      "sub": "符号计算",
+      "tags": [
+        "数值逼近与积分",
+        "计算复杂性"
+      ],
+      "since": "1998",
+      "proposer": "Stephen Smale",
+      "summary": "多项式系统可能病态，但在指定随机输入模型下，确定性同伦跟踪可以高效找到一个可由 Newton 迭代收敛的起点。",
+      "statement": "在带平方根的 BSS 模型和论文的标准齐次复多项式系统输入分布下，确定性算法可否以关于稠密输入规模的平均多项式代价计算近似零点？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/1507.05485"
+        }
+      ],
+      "events": [
+        {
+          "date": "2015-07-20",
+          "kind": "首解",
+          "title": "Lairez 给出确定性平均多项式算法",
+          "detail": "多项式系统可能病态，但在指定随机输入模型下，确定性同伦跟踪可以高效找到一个可由 Newton 迭代收敛的起点。",
+          "people": [
+            "Pierre Lairez"
+          ],
+          "source": "https://arxiv.org/abs/1507.05485",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "nash-equilibrium",
+      "zh": "有限博弈的混合策略均衡存在性",
+      "en": "Existence of mixed Nash equilibrium",
+      "aliases": [],
+      "field": "最优化与运筹",
+      "sub": "博弈与社会选择",
+      "tags": [
+        "数理经济学"
+      ],
+      "since": "1950",
+      "proposer": "John Nash",
+      "summary": "多方参与竞争时，即使没有纯策略均衡，也可以通过随机混合得到无人有理由单方面改变策略的局面。",
+      "statement": "每个有限人数、每人有限个纯策略的标准型非合作博弈至少存在一个混合策略 Nash 均衡。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1073/pnas.36.1.48"
+        }
+      ],
+      "events": [
+        {
+          "date": "1950-01-15",
+          "kind": "首解",
+          "title": "不动点论给出有限博弈均衡",
+          "detail": "多方参与竞争时，即使没有纯策略均衡，也可以通过随机混合得到无人有理由单方面改变策略的局面。",
+          "people": [
+            "John Nash"
+          ],
+          "source": "https://doi.org/10.1073/pnas.36.1.48",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "shannon-capacity",
+      "zh": "离散无记忆信道的可靠传输极限",
+      "en": "Noisy-channel coding theorem",
+      "aliases": [],
+      "field": "信息与工程数学",
+      "sub": "信息论",
+      "tags": [
+        "编码论",
+        "网络与通信数学"
+      ],
+      "since": "1948",
+      "proposer": "Claude Shannon",
+      "summary": "随机噪声会吞掉消息，但只要速率低于容量，就能用增长的码长让误码概率趋零。超过容量则无法做到。",
+      "statement": "有限字母表离散无记忆信道可达到的可靠通信速率上确界等于输入分布上取最大的互信息。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+        }
+      ],
+      "events": [
+        {
+          "date": "1948",
+          "kind": "首解",
+          "title": "Shannon 给出信道编码极限",
+          "detail": "随机噪声会吞掉消息，但只要速率低于容量，就能用增长的码长让误码概率趋零。超过容量则无法做到。",
+          "people": [
+            "Claude Shannon"
+          ],
+          "source": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ],
+      "formula": "C=\\max_{P_X} I(X;Y)"
+    },
+    {
+      "id": "arrow-debreu",
+      "zh": "竞争经济的一般均衡存在性",
+      "en": "Existence of competitive equilibrium",
+      "aliases": [],
+      "field": "交叉与应用数学",
+      "sub": "数理经济学",
+      "tags": [
+        "博弈与社会选择"
+      ],
+      "since": "1874",
+      "proposer": "Léon Walras（均衡体系）；Arrow 与 Debreu（存在性定理）",
+      "summary": "价格能否同时使消费者与企业作出最优选择并使市场出清？有限商品经济在论文列明的凸性、连续性和可行性等条件下有均衡。",
+      "statement": "在 Arrow–Debreu 论文的有限维竞争经济模型中，满足其消费、偏好、生产和初始资源假设时，存在非零价格与可行配置组成竞争均衡。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://web.stanford.edu/class/msande311/arrow-debreu.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1954-07",
+          "kind": "首解",
+          "title": "Arrow 与 Debreu 证明均衡存在",
+          "detail": "价格能否同时使消费者与企业作出最优选择并使市场出清？有限商品经济在论文列明的凸性、连续性和可行性等条件下有均衡。",
+          "people": [
+            "Kenneth Arrow",
+            "Gérard Debreu"
+          ],
+          "source": "https://web.stanford.edu/class/msande311/arrow-debreu.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "turing-instability",
+      "zh": "扩散驱动的图案失稳",
+      "en": "Diffusion-driven instability in reaction–diffusion systems",
+      "aliases": [],
+      "field": "交叉与应用数学",
+      "sub": "数学生物学",
+      "tags": [
+        "偏微分方程",
+        "动力系统与遍历论"
+      ],
+      "since": "1952",
+      "proposer": "Alan Turing",
+      "summary": "单个位置的反应会回到平衡，但把许多位置用不同速度的扩散连接起来，均匀状态可能失稳并长出空间图案。",
+      "statement": "是否存在两组分反应–扩散体系，其无扩散均匀反应平衡在线性意义下渐近稳定，而加入不等的正扩散系数后某个非零空间模态线性不稳定？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1098/rstb.1952.0012"
+        }
+      ],
+      "events": [
+        {
+          "date": "1952",
+          "kind": "首解",
+          "title": "Turing 给出扩散诱导失稳条件",
+          "detail": "单个位置的反应会回到平衡，但把许多位置用不同速度的扩散连接起来，均匀状态可能失稳并长出空间图案。",
+          "people": [
+            "Alan Turing"
+          ],
+          "source": "https://doi.org/10.1098/rstb.1952.0012",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "hamel-projective",
+      "zh": "直线测地线的 Hamel 判据",
+      "en": "Hamel’s equations for projective Finsler metrics",
+      "aliases": [],
+      "field": "几何",
+      "sub": "度量几何",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert",
+      "summary": "通过局部微分方程识别以直线为测地线的光滑长度结构，是第四问的一个精确版本。",
+      "statement": "在欧氏开集的给定坐标中，光滑强凸 Finsler 度量 F 的无参数测地线为直线段，当且仅当满足 Hamel 方程 Fₓᵏᵧˡ yᵏ=Fₓˡ（重复指标求和）。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://library.slmath.org/books/Book50/files/08Sh.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1903",
+          "kind": "首解",
+          "title": "Hamel 给出光滑射影平直性的微分判据",
+          "detail": "通过局部微分方程识别以直线为测地线的光滑长度结构，是第四问的一个精确版本。",
+          "people": [
+            "Georg Hamel"
+          ],
+          "source": "https://library.slmath.org/books/Book50/files/08Sh.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kronecker-weber",
+      "zh": "有理数域阿贝尔扩张的分圆构造",
+      "en": "Kronecker–Weber theorem",
+      "aliases": [],
+      "field": "数论",
+      "sub": "代数数论",
+      "tags": [],
+      "since": "1853",
+      "proposer": "Leopold Kronecker",
+      "summary": "只要往有理数里加入适当的单位根，就包含了任何指定的有限阿贝尔扩张。这是希尔伯特第十二问要推广的出发点。",
+      "statement": "每个有限阿贝尔扩张 K/ℚ 都包含于某个分圆域 ℚ(ζₙ)。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://websites.math.leidenuniv.nl/algebra/localfields.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1896",
+          "kind": "首解",
+          "title": "Hilbert 给出完整证明",
+          "detail": "只要往有理数里加入适当的单位根，就包含了任何指定的有限阿贝尔扩张。这是希尔伯特第十二问要推广的出发点。",
+          "people": [
+            "David Hilbert"
+          ],
+          "source": "https://websites.math.leidenuniv.nl/algebra/localfields.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kleiman-transversality",
+      "zh": "齐性空间上一般平移的横截性",
+      "en": "Kleiman transversality theorem",
+      "aliases": [],
+      "field": "几何",
+      "sub": "代数几何",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert（枚举基础纲领）",
+      "summary": "枚举交点时，若交集退化，直接数点可能出错。对齐性空间中的光滑子簇作一般平移，横截性给出严格计数依据。",
+      "statement": "在特征零代数闭域上，若连通代数群在光滑簇 X 上传递作用，Y、Z 是 X 的光滑子簇，则一般群元素 g 使 gY 与 Z 横截（或不交）。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://www.numdam.org/item/CM_1974__28_3_287_0/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1974",
+          "kind": "首解",
+          "title": "Kleiman 建立一般平移横截定理",
+          "detail": "枚举交点时，若交集退化，直接数点可能出错。对齐性空间中的光滑子簇作一般平移，横截性给出严格计数依据。",
+          "people": [
+            "Steven Kleiman"
+          ],
+          "source": "https://www.numdam.org/item/CM_1974__28_3_287_0/",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "de-giorgi-regularity",
+      "zh": "有界可测系数椭圆方程的内部正则性",
+      "en": "De Giorgi elliptic regularity",
+      "aliases": [],
+      "field": "微分方程与动力系统",
+      "sub": "偏微分方程",
+      "tags": [],
+      "since": "1900",
+      "proposer": "David Hilbert（第十九问的正则性方向）",
+      "summary": "材料系数可以突然跳变，温度一类的标量解却仍保持一定连续性。这个结果是解决变分极小解解析性的关键。",
+      "statement": "对一致椭圆、有界可测实系数矩阵 A，标量散度型方程 div(A∇u)=0 的局部弱解有局部 Hölder 连续代表。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://www.mathnet.ru/eng/mat161"
+        }
+      ],
+      "events": [
+        {
+          "date": "1957",
+          "kind": "首解",
+          "title": "De Giorgi 证明局部 Hölder 正则性",
+          "detail": "材料系数可以突然跳变，温度一类的标量解却仍保持一定连续性。这个结果是解决变分极小解解析性的关键。",
+          "people": [
+            "Ennio De Giorgi"
+          ],
+          "source": "https://www.mathnet.ru/eng/mat161",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "wiener-test",
+      "zh": "Dirichlet 问题的边界正则性判据",
+      "en": "Wiener criterion for boundary regularity",
+      "aliases": [],
+      "field": "分析",
+      "sub": "势论",
+      "tags": [],
+      "since": "1924",
+      "proposer": "Norbert Wiener",
+      "summary": "在不规则区域上，调和解未必能取到每个给定边界值。Wiener 证明局部补集的容量精确决定这个边界点是否正常。",
+      "statement": "在三维有界区域 Ω，边界点 x 对拉普拉斯 Dirichlet 问题正则，当且仅当 ∑ₖ 2ᵏ cap(B(x,2⁻ᵏ)∖Ω) 发散，cap 为牛顿容量。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://bomongiaitich.wordpress.com/wp-content/uploads/2020/12/wiener1924.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1924",
+          "kind": "首解",
+          "title": "Wiener 建立边界正则性的充要准则",
+          "detail": "在不规则区域上，调和解未必能取到每个给定边界值。Wiener 证明局部补集的容量精确决定这个边界点是否正常。",
+          "people": [
+            "Norbert Wiener"
+          ],
+          "source": "https://bomongiaitich.wordpress.com/wp-content/uploads/2020/12/wiener1924.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "percolation-square",
+      "zh": "正方格边渗流的临界概率",
+      "en": "Bond percolation threshold on the square lattice",
+      "aliases": [],
+      "field": "概率与统计",
+      "sub": "随机几何与渗流",
+      "tags": [],
+      "since": "1960",
+      "proposer": "Theodore Harris（临界点的下界）；Harry Kesten",
+      "summary": "正方形格点的边各自独立地打开。无限连通团从无到有的分界点恰好是二分之一。",
+      "statement": "最近邻无限正方格 ℤ² 上的独立 Bernoulli 边渗流满足 p_c=1/2。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://sites.math.northwestern.edu/~auffing/papers/K12.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1980",
+          "kind": "首解",
+          "title": "Kesten 证明临界值等于二分之一",
+          "detail": "正方形格点的边各自独立地打开。无限连通团从无到有的分界点恰好是二分之一。",
+          "people": [
+            "Harry Kesten"
+          ],
+          "source": "https://sites.math.northwestern.edu/~auffing/papers/K12.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "stein-inadmissibility",
+      "zh": "高维正态均值估计的 Stein 现象",
+      "en": "Inadmissibility of the usual normal mean estimator",
+      "aliases": [],
+      "field": "概率与统计",
+      "sub": "数理统计",
+      "tags": [],
+      "since": "1956",
+      "proposer": "Charles Stein",
+      "summary": "同时估计三个或更多坐标，适当收缩反而能让总体平方误差在所有参数点上都不变坏。这改变了对逐坐标最优估计的直觉。",
+      "statement": "若 X∼Nₚ(θ,I)，p≥3，则在平方欧氏损失下估计量 δ(X)=X 不可容许，即有其他估计在所有 θ 风险不大，且在某些 θ 更小。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://www.stat.yale.edu/~hz68/619/Stein-1956.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1956",
+          "kind": "首解",
+          "title": "Stein 证明通常均值估计量不可容许",
+          "detail": "同时估计三个或更多坐标，适当收缩反而能让总体平方误差在所有参数点上都不变坏。这改变了对逐坐标最优估计的直觉。",
+          "people": [
+            "Charles Stein"
+          ],
+          "source": "https://www.stat.yale.edu/~hz68/619/Stein-1956.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "cardy-triangular",
+      "zh": "临界三角格渗流的 Cardy 公式",
+      "en": "Cardy formula for triangular-lattice percolation",
+      "aliases": [],
+      "field": "概率与统计",
+      "sub": "随机几何与渗流",
+      "tags": [],
+      "since": "1992",
+      "proposer": "John Cardy",
+      "summary": "网格不断变细时，随机连通路径横穿区域的概率具有共形不变极限。Smirnov 在三角格点渗流模型上证明了这个预测。",
+      "statement": "在有四个按顺序标记边界点的 Jordan 域，用格距趋零的三角格做 p=1/2 独立点渗流。指定对边的穿越概率收敛到 Cardy 共形不变公式。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1016/S0764-4442(01)01991-7"
+        }
+      ],
+      "events": [
+        {
+          "date": "2001",
+          "kind": "首解",
+          "title": "Smirnov 证明三角格的穿越概率极限",
+          "detail": "网格不断变细时，随机连通路径横穿区域的概率具有共形不变极限。Smirnov 在三角格点渗流模型上证明了这个预测。",
+          "people": [
+            "Stanislav Smirnov"
+          ],
+          "source": "https://doi.org/10.1016/S0764-4442(01)01991-7",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "direct-summand",
+      "zh": "直接和因子猜想",
+      "en": "Direct summand conjecture",
+      "aliases": [],
+      "field": "代数",
+      "sub": "交换代数",
+      "tags": [],
+      "since": "1969",
+      "proposer": "Melvin Hochster",
+      "summary": "环的有限扩张可能引入复杂的整性关系，但正则环作为模仍可以从扩张里拆出。混合特征是最后的障碍。",
+      "statement": "若 R 是 Noether 正则环，R→S 是模有限的单射环同态，则存在 R 线性收缩 S→R。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/1609.00345"
+        }
+      ],
+      "events": [
+        {
+          "date": "2016-09-01",
+          "kind": "首解",
+          "title": "André 以 perfectoid 方法解决混合特征",
+          "detail": "环的有限扩张可能引入复杂的整性关系，但正则环作为模仍可以从扩张里拆出。混合特征是最后的障碍。",
+          "people": [
+            "Yves André"
+          ],
+          "source": "https://arxiv.org/abs/1609.00345",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "resolution-char-zero",
+      "zh": "特征零的代数奇点消解",
+      "en": "Resolution of singularities in characteristic zero",
+      "aliases": [],
+      "field": "几何",
+      "sub": "双有理几何",
+      "tags": [],
+      "since": "1964",
+      "proposer": "Heisuke Hironaka（一般情形证明者）",
+      "summary": "有尖点或自交的代数空间，能用平滑空间作双有理替代。特征零下可以通过一连串吹起来完成。",
+      "statement": "对特征零域上约化代数簇，存在从光滑簇到它的真双有理态射，在原簇的光滑处为同构。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.2307/1970486"
+        }
+      ],
+      "events": [
+        {
+          "date": "1964",
+          "kind": "首解",
+          "title": "Hironaka 建立特征零消解定理",
+          "detail": "有尖点或自交的代数空间，能用平滑空间作双有理替代。特征零下可以通过一连串吹起来完成。",
+          "people": [
+            "Heisuke Hironaka"
+          ],
+          "source": "https://doi.org/10.2307/1970486",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "slicing",
+      "zh": "Bourgain 超平面切片猜想",
+      "en": "Bourgain’s slicing problem",
+      "aliases": [],
+      "field": "几何",
+      "sub": "凸几何",
+      "tags": [],
+      "since": "1986",
+      "proposer": "Jean Bourgain",
+      "summary": "高维凸体如果体积为一，是否总能切出一片足够大的截面？关键在于面积下限完全不依赖维数。",
+      "statement": "存在与 n 无关的 c>0，使每个体积为 1 的 ℝⁿ 中凸体 K 都有一个仿射超平面 H 满足 volₙ₋₁(K∩H)>c。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/2412.15044"
+        }
+      ],
+      "events": [
+        {
+          "date": "2024-12-19",
+          "kind": "首解",
+          "title": "Klartag 与 Lehec 完成维数无关估计",
+          "detail": "高维凸体如果体积为一，是否总能切出一片足够大的截面？关键在于面积下限完全不依赖维数。",
+          "people": [
+            "Boaz Klartag",
+            "Joseph Lehec"
+          ],
+          "source": "https://arxiv.org/abs/2412.15044",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "shannon-pentagon",
+      "zh": "五圈图的零错误容量",
+      "en": "Shannon capacity of the pentagon",
+      "aliases": [],
+      "field": "信息与工程数学",
+      "sub": "编码论",
+      "tags": [],
+      "since": "1956",
+      "proposer": "Claude Shannon",
+      "summary": "有五种输入的环状混淆结构看似简单，多次使用信道却可能带来意外收益。Lovász 用半定规划型上界得到精确容量。",
+      "statement": "对混淆图 C₅，强图积幂上独立数的指数增长率 Θ(C₅)=limₙ α(C₅⊠ⁿ)¹⁄ⁿ 恰为 √5。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://people.orie.cornell.edu/miketodd/orie6327/lovshannon.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1979-01",
+          "kind": "首解",
+          "title": "Lovász 计算五圈图容量",
+          "detail": "有五种输入的环状混淆结构看似简单，多次使用信道却可能带来意外收益。Lovász 用半定规划型上界得到精确容量。",
+          "people": [
+            "László Lovász"
+          ],
+          "source": "https://people.orie.cornell.edu/miketodd/orie6327/lovshannon.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "radon-inversion",
+      "zh": "由直线积分重建平面密度",
+      "en": "Planar Radon inversion",
+      "aliases": [],
+      "field": "交叉与应用数学",
+      "sub": "数学医学",
+      "tags": [],
+      "since": "1917",
+      "proposer": "Johann Radon",
+      "summary": "从不同角度穿过物体，只记录沿整条线的总和，也足以重建截面密度。这是理想化断层成像的数学基础。",
+      "statement": "紧支撑光滑函数 f:ℝ²→ℝ 由它在所有仿射直线上的弧长积分唯一决定，并可由反演公式恢复。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://people.csail.mit.edu/bkph/other/Radon_English_1917.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1917",
+          "kind": "首解",
+          "title": "Radon 给出积分反演公式",
+          "detail": "从不同角度穿过物体，只记录沿整条线的总和，也足以重建截面密度。这是理想化断层成像的数学基础。",
+          "people": [
+            "Johann Radon"
+          ],
+          "source": "https://people.csail.mit.edu/bkph/other/Radon_English_1917.pdf",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "ftap-semimartingale",
+      "zh": "局部有界市场中的资产定价基本定理",
+      "en": "Fundamental theorem of asset pricing for locally bounded semimartingales",
+      "aliases": [],
+      "field": "交叉与应用数学",
+      "sub": "金融与保险数学",
+      "tags": [],
+      "since": "1994",
+      "proposer": "Freddy Delbaen、Walter Schachermayer",
+      "summary": "把价格过程换到合适的概率测度下，无套利可以表述为一个鞅性质。连续时间里还需排除风险趋零的免费午餐。",
+      "statement": "在论文设定的有限时限市场中，局部有界贴现半鞅价格对可容许策略满足 NFLVR，当且仅当存在与原测度等价的局部鞅测度。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1007/BF01450498"
+        }
+      ],
+      "events": [
+        {
+          "date": "1994",
+          "kind": "首解",
+          "title": "Delbaen 与 Schachermayer 建立 NFLVR 等价条件",
+          "detail": "把价格过程换到合适的概率测度下，无套利可以表述为一个鞅性质。连续时间里还需排除风险趋零的免费午餐。",
+          "people": [
+            "Freddy Delbaen",
+            "Walter Schachermayer"
+          ],
+          "source": "https://doi.org/10.1007/BF01450498",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "oseledets",
+      "zh": "线性随机演化中的李雅普诺夫谱",
+      "en": "Multiplicative ergodic theorem",
+      "aliases": [],
+      "field": "微分方程与动力系统",
+      "sub": "动力系统与遍历论",
+      "tags": [],
+      "since": "1968",
+      "proposer": "Valery Oseledets",
+      "summary": "连续相乘的大量矩阵能让微小扰动沿某些方向被指数放大。在可积条件下，长期增长率几乎处处存在。",
+      "statement": "在可逆保测遍历系统上，有限维可逆线性余循环若满足 log⁺‖A‖ 与 log⁺‖A⁻¹‖ 可积，则几乎处处存在不变分裂，非零向量在对应子空间上有确定的渐近指数增长率。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://www.mathnet.ru/eng/mmo214"
+        }
+      ],
+      "events": [
+        {
+          "date": "1968",
+          "kind": "首解",
+          "title": "乘法遍历定理建立渐近增长谱",
+          "detail": "连续相乘的大量矩阵能让微小扰动沿某些方向被指数放大。在可积条件下，长期增长率几乎处处存在。",
+          "people": [
+            "Valery Oseledets"
+          ],
+          "source": "https://www.mathnet.ru/eng/mmo214",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "compact-wavelets",
+      "zh": "任意高正则性的紧支撑正交小波",
+      "en": "Compactly supported orthonormal wavelets",
+      "aliases": [],
+      "field": "信息与工程数学",
+      "sub": "信号与图像处理",
+      "tags": [],
+      "since": "1988",
+      "proposer": "Ingrid Daubechies",
+      "summary": "局部支撑使信号处理更省力，光滑性则改善逼近质量。Daubechies 构造能同时满足两者的正交小波族。",
+      "statement": "任给有限正则阶数 r，存在具有至少 r 阶光滑性、紧支撑的小波，其平移和二进伸缩给出 L²(ℝ) 的正交归一基。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.1002/cpa.3160410705"
+        }
+      ],
+      "events": [
+        {
+          "date": "1988-10",
+          "kind": "首解",
+          "title": "Daubechies 构造紧支撑正交小波族",
+          "detail": "局部支撑使信号处理更省力，光滑性则改善逼近质量。Daubechies 构造能同时满足两者的正交小波族。",
+          "people": [
+            "Ingrid Daubechies"
+          ],
+          "source": "https://doi.org/10.1002/cpa.3160410705",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "control-rank",
+      "zh": "线性时不变系统的可控性判据",
+      "en": "Kalman controllability rank condition",
+      "aliases": [],
+      "field": "信息与工程数学",
+      "sub": "控制与系统理论",
+      "tags": [],
+      "since": "1960",
+      "proposer": "Rudolf Kalman",
+      "summary": "能否把系统从任意初态驱动到指定终态，可以压缩为一个有限矩阵的秩检验。",
+      "statement": "有限维常系数连续时间系统 x′=Ax+Bu 在任意正时间区间完全可控，当且仅当 [B,AB,…,Aⁿ⁻¹B] 的秩为 n。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1474667017700948"
+        }
+      ],
+      "events": [
+        {
+          "date": "1960",
+          "kind": "首解",
+          "title": "Kalman 给出代数秩条件",
+          "detail": "能否把系统从任意初态驱动到指定终态，可以压缩为一个有限矩阵的秩检验。",
+          "people": [
+            "Rudolf Kalman"
+          ],
+          "source": "https://www.sciencedirect.com/science/article/abs/pii/S1474667017700948",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "compressed-fourier",
+      "zh": "稀疏信号的随机傅里叶采样恢复",
+      "en": "Exact sparse recovery from random Fourier samples",
+      "aliases": [],
+      "field": "信息与工程数学",
+      "sub": "信号与图像处理",
+      "tags": [],
+      "since": "2004",
+      "proposer": "Emmanuel Candès、Justin Romberg、Terence Tao",
+      "summary": "当信号只在少数位置非零时，不必测量所有频率。随机选取足够多的频率后，凸优化能精确还原固定信号。",
+      "statement": "对长度 N 的固定 s 稀疏信号，按原论文的随机频率采样模型，取常数倍 s log N 个频率观测，在论文概率保证下，ℓ¹ 极小化可唯一恢复该信号。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/math/0409186"
+        }
+      ],
+      "events": [
+        {
+          "date": "2004-09-10",
+          "kind": "首解",
+          "title": "随机频率采样与 ℓ¹ 恢复定理",
+          "detail": "当信号只在少数位置非零时，不必测量所有频率。随机选取足够多的频率后，凸优化能精确还原固定信号。",
+          "people": [
+            "Emmanuel Candès",
+            "Justin Romberg",
+            "Terence Tao"
+          ],
+          "source": "https://arxiv.org/abs/math/0409186",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kervaire126",
+      "zh": "126 维 Kervaire 不变量一问题",
+      "en": "Kervaire invariant one in dimension 126",
+      "aliases": [],
+      "field": "拓扑",
+      "sub": "代数拓扑与同伦论",
+      "tags": [],
+      "since": "2009",
+      "proposer": "Michel Kervaire；末个可能维数由 Hill、Hopkins、Ravenel 隔离",
+      "summary": "哪些维数能有带标架且 Kervaire 不变量为一的闭流形？126 是最后的悬案，稳定同伦群的计算给出肯定答案。",
+      "statement": "是否存在一个 126 维光滑闭标架流形，其 Kervaire 不变量等于 1？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://arxiv.org/abs/2412.10879"
+        }
+      ],
+      "events": [
+        {
+          "date": "2024-12-14",
+          "kind": "首解",
+          "title": "Lin、Wang 与 Xu 解决最后维数",
+          "detail": "哪些维数能有带标架且 Kervaire 不变量为一的闭流形？126 是最后的悬案，稳定同伦群的计算给出肯定答案。",
+          "people": [
+            "Weinan Lin",
+            "Guozhen Wang",
+            "Zhouli Xu"
+          ],
+          "source": "https://arxiv.org/abs/2412.10879",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "sparse-21",
+      "zh": "全选主元消去的增长因子能否超过矩阵阶数",
+      "en": "Growth exceeding the dimension under complete pivoting",
+      "aliases": [],
+      "field": "数值分析与科学计算",
+      "sub": "数值线性代数",
+      "tags": [],
+      "since": "1961",
+      "proposer": "James Wilkinson（全选主元增长界）",
+      "summary": "消去过程中间元素放大，可能影响数值精度。即使每步选择最大的主元，最大元素的放大倍数仍可能超过矩阵阶数。",
+      "statement": "对实矩阵的精确算术高斯消去，使用全选主元时，是否存在某个 n 阶矩阵使增长因子 ρₙ>n？",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://escholarship.org/uc/item/9kd8c36w"
+        },
+        {
+          "label": "Gould 的数值构造",
+          "url": "https://www.numerical.rl.ac.uk/media/people/nick-gould/Goul91_simax.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1991",
+          "kind": "部分进展",
+          "title": "Gould 得到数值反例",
+          "detail": "在浮点运算中构造出候选矩阵，次年的严格误差界确认了反例。",
+          "people": [
+            "Nicholas Gould"
+          ],
+          "source": "https://www.numerical.rl.ac.uk/media/people/nick-gould/Goul91_simax.pdf",
+          "major": true
+        },
+        {
+          "date": "1992-03",
+          "kind": "首解",
+          "title": "Edelman 用严格界验证增长因子可超过阶数",
+          "detail": "消去过程中间元素放大，可能影响数值精度。即使每步选择最大的主元，最大元素的放大倍数仍可能超过矩阵阶数。",
+          "people": [
+            "Nicholas Gould",
+            "Alan Edelman"
+          ],
+          "source": "https://escholarship.org/uc/item/9kd8c36w",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "semistable-modularity",
+      "zh": "有理数域半稳定椭圆曲线的模性",
+      "en": "Modularity of semistable elliptic curves over the rationals",
+      "aliases": [],
+      "field": "数论",
+      "sub": "模形式与自守形式",
+      "tags": [],
+      "since": "1955",
+      "proposer": "Yutaka Taniyama、Goro Shimura（模性猜想）",
+      "summary": "椭圆曲线上的算术信息可由模形式编码。半稳定情形已足以排除费马方程反例。",
+      "statement": "每条定义在 ℚ 上且处处半稳定的椭圆曲线 E，都对应一个权为 2 的新形式，二者的 L 函数相同。",
+      "sources": [
+        {
+          "label": "作者论文或正式出版记录",
+          "url": "https://doi.org/10.2307/2118559"
+        }
+      ],
+      "events": [
+        {
+          "date": "1994-10",
+          "kind": "首解",
+          "title": "模性提升证明覆盖全部半稳定曲线",
+          "detail": "椭圆曲线上的算术信息可由模形式编码。半稳定情形已足以排除费马方程反例。",
+          "people": [
+            "Andrew Wiles",
+            "Richard Taylor"
+          ],
+          "source": "https://doi.org/10.2307/2118559",
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "borsuk",
+      "zh": "Borsuk 直径分割猜想",
+      "en": "Borsuk’s partition conjecture",
+      "aliases": [],
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "tags": [],
+      "since": "1933",
+      "proposer": "Karol Borsuk",
+      "summary": "平面图形可以分成三片，每片直径更小。高维并不遵循同一条“维数加一”规律，组合构形给出反例。",
+      "statement": "任意直径为 1 的 ℝᵈ 有界集合能否划分为至多 d+1 个直径严格小于 1 的子集？",
+      "sources": [
+        {
+          "label": "Kahn–Kalai · 反例",
+          "url": "https://doi.org/10.1090/S0273-0979-1993-00398-7"
+        }
+      ],
+      "events": [
+        {
+          "date": "1993",
+          "kind": "首解",
+          "title": "Kahn 与 Kalai 否定一般维数猜想",
+          "detail": "平面图形可以分成三片，每片直径更小。高维并不遵循同一条“维数加一”规律，组合构形给出反例。",
+          "people": [
+            "Jeff Kahn",
+            "Gil Kalai"
+          ],
+          "source": "https://doi.org/10.1090/S0273-0979-1993-00398-7",
+          "major": true,
+          "state": "refuted",
+          "lead": "human"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "semistable-modularity",
+      "to": "fermat",
+      "type": "蕴含（经 Frey 曲线与 Ribet 降层定理）",
+      "source": "https://doi.org/10.2307/2118559"
+    }
+  ],
+  "collections": {
+    "millennium": [
+      {
+        "number": 1,
+        "title": "Birch–Swinnerton-Dyer 猜想",
+        "summary": "用椭圆曲线 L 函数在 1 处零点的阶数读出有理点群的秩。",
+        "ids": [
+          "bsd"
+        ],
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+      },
+      {
+        "number": 2,
+        "title": "霍奇猜想",
+        "summary": "光滑复射影簇上的有理霍奇类能否由代数闭子簇给出？",
+        "ids": [
+          "hodge"
+        ],
+        "url": "https://www.claymath.org/millennium/hodge-conjecture/"
+      },
+      {
+        "number": 3,
+        "title": "Navier–Stokes 存在性与光滑性",
+        "summary": "三维不可压缩流体的全局光滑解或破裂，按 Clay 指定的定义域和外力区分。",
+        "ids": [
+          "navier-stokes",
+          "ns-unforced"
+        ],
+        "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+      },
+      {
+        "number": 4,
+        "title": "P 与 NP",
+        "summary": "多项式时间可以核验肯定回答的判定问题，是否都能在多项式时间求解？",
+        "ids": [
+          "p-np"
+        ],
+        "url": "https://www.claymath.org/millennium/p-vs-np/"
+      },
+      {
+        "number": 5,
+        "title": "庞加莱猜想",
+        "summary": "每个闭的单连通三维流形都与三维球面同胚。",
+        "ids": [
+          "poincare"
+        ],
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+      },
+      {
+        "number": 6,
+        "title": "黎曼假设",
+        "summary": "黎曼 ζ 函数非平凡零点的实部是否全部为二分之一？",
+        "ids": [
+          "rh"
+        ],
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      },
+      {
+        "number": 7,
+        "title": "杨–米尔斯理论的存在性与质量间隙",
+        "summary": "在四维欧氏空间严格构造量子杨–米尔斯理论并证明其具有正质量间隙。",
+        "ids": [
+          "yang-mills"
+        ],
+        "url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+      }
+    ],
+    "hilbert": [
+      {
+        "number": 1,
+        "title": "连续统的势与良序化",
+        "summary": "连续统假设在 ZFC 中独立。Zermelo 在选择公理下证明每个集合可良序。",
+        "ids": [
+          "ch-independence"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob1"
+      },
+      {
+        "number": 2,
+        "title": "算术公理的一致性",
+        "summary": "Gödel 排除 PA 在通常意义下自证一致性。Gentzen 借助到 ε₀ 的超限归纳给出相对一致性证明。",
+        "ids": [
+          "pa-consistency"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob2"
+      },
+      {
+        "number": 3,
+        "title": "等底等高四面体的体积",
+        "summary": "Dehn 用剪拼不变量给出等体积却不能有限剪拼全等的多面体。",
+        "ids": [
+          "scissors-3d"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob3"
+      },
+      {
+        "number": 4,
+        "title": "直线作为最短路的几何",
+        "summary": "求直线段为测地线的度量几何。Pogorelov 于 1973 年处理射影度量的特定公理化形式。",
+        "ids": [
+          "hamel-projective"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob4"
+      },
+      {
+        "number": 5,
+        "title": "连续变换群的可微性",
+        "summary": "局部欧氏拓扑群具有李群结构；对一般群作用还要另给条件。",
+        "ids": [
+          "hilbert-five"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob5"
+      },
+      {
+        "number": 6,
+        "title": "物理公理化",
+        "summary": "Kolmogorov 的测度公理化奠定概率基础。Deng、Hani、Ma 在硬球的缩放极限下推出流体方程。",
+        "ids": [
+          "hard-sphere-fluid"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob6"
+      },
+      {
+        "number": 7,
+        "title": "某些数的无理性与超越性",
+        "summary": "Gelfond 和 Schneider 独立证明了代数无理指数版本。",
+        "ids": [
+          "gelfond-schneider"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob7"
+      },
+      {
+        "number": 8,
+        "title": "素数问题",
+        "summary": "包含黎曼假设、哥德巴赫问题与孪生素数问题，三个问题各有自己的结论。",
+        "ids": [
+          "rh",
+          "goldbach",
+          "twin-prime"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob8"
+      },
+      {
+        "number": 9,
+        "title": "任意数域的互反律",
+        "summary": "阿贝尔情形由类域论和 Artin 互反律刻画，更广的非阿贝尔推广延伸到 Langlands 纲领。",
+        "ids": [
+          "artin-reciprocity"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob9"
+      },
+      {
+        "number": 10,
+        "title": "丢番图方程可解性的判定",
+        "summary": "整数情形不存在通用算法；把解域改为有理数会得到另一命题。",
+        "ids": [
+          "hilbert-ten-z"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob10"
+      },
+      {
+        "number": 11,
+        "title": "代数数域上的二次型",
+        "summary": "二次型在域上表示零有 Hasse–Minkowski 局部整体准则；整二次型的表示另有障碍。",
+        "ids": [
+          "hasse-minkowski"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob11"
+      },
+      {
+        "number": 12,
+        "title": "用特殊值显式构造阿贝尔扩张",
+        "summary": "有理数域有分圆扩张，虚二次数域有复乘理论。任意给定数域的显式类域论仍按基域分别研究。",
+        "ids": [
+          "kronecker-weber"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob12"
+      },
+      {
+        "number": 13,
+        "title": "一般七次方程的二元函数表示",
+        "summary": "Kolmogorov–Arnold 定理解决连续函数叠加版本；代数函数的 resolvent degree 有不同限制。",
+        "ids": [
+          "kolmogorov-superposition"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob13"
+      },
+      {
+        "number": 14,
+        "title": "相对整函数环的有限生成性",
+        "summary": "Nagata 给出一般情形不有限生成的反例。",
+        "ids": [
+          "hilbert-fourteen"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob14"
+      },
+      {
+        "number": 15,
+        "title": "Schubert 计数法的严格基础",
+        "summary": "交叉理论、Chow 群和 Schubert 类提供严格工具；原题是一项纲领，每种枚举公式须检验交叉重数与退化。",
+        "ids": [
+          "kleiman-transversality"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob15"
+      },
+      {
+        "number": 16,
+        "title": "实代数曲线的拓扑与极限环",
+        "summary": "上半问讨论卵形线排布，下半问讨论平面多项式向量场的极限环数量与位置。一致有限上界只对应下半问的一部分。",
+        "ids": [
+          "hilbert16-bound"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob16"
+      },
+      {
+        "number": 17,
+        "title": "半正定有理函数的平方和表示",
+        "summary": "Artin 对实数域给出肯定答案，有理分母在一般情形下不可省略。",
+        "ids": [
+          "hilbert-seventeen"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob17"
+      },
+      {
+        "number": 18,
+        "title": "全等多面体与空间堆积",
+        "summary": "Bieberbach 建立晶体群有限性，Reinhardt 构造非基本域型的铺砌，Hales 与 Ferguson 解决三维等球最密堆积。",
+        "ids": [
+          "kepler"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob18"
+      },
+      {
+        "number": 19,
+        "title": "变分问题解的解析性",
+        "summary": "在标量一致椭圆及适当解析性条件下，可由正则性理论得到解析解；向量值问题可能有奇点。",
+        "ids": [
+          "de-giorgi-regularity"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob19"
+      },
+      {
+        "number": 20,
+        "title": "边值问题解的存在性",
+        "summary": "须指定区域、边界数据及允许的解空间。Dirichlet 原理、弱解与直接法分别解决适用的类别。",
+        "ids": [
+          "plateau",
+          "wiener-test"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob20"
+      },
+      {
+        "number": 21,
+        "title": "由指定单值群实现线性微分方程",
+        "summary": "允许正则奇点或非平凡丛与要求平凡丛上 Fuchs 系统有区别。Bolibrukh 反驳最强表述。",
+        "ids": [
+          "riemann-hilbert"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob21"
+      },
+      {
+        "number": 22,
+        "title": "自守函数与单值化",
+        "summary": "Koebe 和 Poincaré 在 1907 年完成黎曼曲面的单值化理论。",
+        "ids": [
+          "uniformization"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob22"
+      },
+      {
+        "number": 23,
+        "title": "变分法的发展",
+        "summary": "包含极小曲面和变分解存在性的研究方向。Plateau 问题是这一纲领的独立成果。",
+        "ids": [
+          "plateau"
+        ],
+        "url": "https://math.clarku.edu/~djoyce/hilbert/problems.html#prob23"
+      }
+    ]
+  }
+}

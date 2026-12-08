@@ -1,0 +1,896 @@
+{
+  "problems": [
+    {
+      "id": "vaught-first-order",
+      "zh": "Vaught 猜想（一阶理论）",
+      "en": "Vaught’s conjecture for first-order theories",
+      "field": "数理逻辑与基础",
+      "sub": "模型论",
+      "proposer": "Robert Vaught",
+      "summary": "给一份一阶公理，问它能描述多少种本质不同的可数结构。2026 年带 Lean 证明的反例使用了可以作可数无穷合取的语言；一阶版本仍单独研究。",
+      "statement": "在可数语言中，若完全一阶理论 T 拥有不可数多个两两不同构的可数模型，其可数模型的编码空间是否含有一个非空完美集，其中模型两两不同构？（绝对形式。）",
+      "aliases": [
+        "沃特猜想",
+        "Vaught conjecture"
+      ],
+      "tags": [
+        "集合论"
+      ],
+      "sources": [
+        {
+          "label": "Montalbán · 可计算结构理论，第十二章",
+          "url": "https://math.berkeley.edu/~antonio/CSTpart2.pdf"
+        },
+        {
+          "label": "无限逻辑版本的反例",
+          "url": "https://arxiv.org/abs/2610.15217"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-10",
+          "kind": "相关版本",
+          "title": "无限逻辑 Lω₁,ω 出现反例",
+          "detail": "Ackerman、Freer、Knight 构造一个有 ℵ₁ 个可数模型、却没有完美集个两两不同构模型的无限逻辑句子。此结论没有给出反驳本条的完全一阶理论。",
+          "people": [
+            "Nathanael Ackerman",
+            "Cameron Freer",
+            "Robin Knight"
+          ],
+          "source": "https://arxiv.org/abs/2610.15217",
+          "major": true,
+          "substantive": false
+        }
+      ],
+      "since": "1961"
+    },
+    {
+      "id": "martin-borel-i",
+      "zh": "Martin 猜想第一部分（Borel 版本）",
+      "en": "Part I of Martin’s conjecture for Borel functions",
+      "field": "数理逻辑与基础",
+      "sub": "可计算性理论",
+      "proposer": "Donald A. Martin",
+      "summary": "一个由实数编码且不改变图灵等价关系的函数，看起来可以产生复杂的新可计算性等级。猜想认为，在一个图灵锥上，它要么给出同一等级，要么至少保留输入的计算能力。",
+      "statement": "设 f:2^ℕ→2^ℕ 是 Borel 且 x≡ₜy 蕴含 f(x)≡ₜf(y)。是否存在图灵锥 {x:x≥ₜa}，使 f 在锥上模图灵等价为常数，或对锥上所有 x 有 x≤ₜf(x)？",
+      "aliases": [],
+      "tags": [
+        "集合论"
+      ],
+      "sources": [
+        {
+          "label": "Lutz–Siskind · 保序与保测度版本",
+          "url": "https://arxiv.org/abs/2305.19646"
+        }
+      ],
+      "events": [
+        {
+          "date": "2023-05-31",
+          "kind": "进展",
+          "title": "保序函数的第一部分得到证明",
+          "detail": "Lutz 与 Siskind 证实保序情形。图灵不变性只要求等价类间的映射良定义，保序性则是额外条件。",
+          "people": [
+            "Patrick Lutz",
+            "Benjamin Siskind"
+          ],
+          "source": "https://arxiv.org/abs/2305.19646",
+          "major": true
+        }
+      ],
+      "existenceBy": "2023"
+    },
+    {
+      "id": "inverse-galois-q",
+      "zh": "有理数域上的逆伽罗瓦问题",
+      "en": "Inverse Galois problem over the rationals",
+      "field": "代数",
+      "sub": "域论与伽罗瓦理论",
+      "proposer": "经典逆伽罗瓦问题",
+      "summary": "从方程可以计算根之间的对称群。反过来，是否每种有限群对称性都能在有理数系数的方程中出现？可解群和许多有限单群已有实现。",
+      "statement": "对每个有限群 G，是否存在有限伽罗瓦扩张 K/ℚ，使 Gal(K/ℚ) 同构于 G？",
+      "aliases": [],
+      "tags": [
+        "代数数论",
+        "群论"
+      ],
+      "sources": [
+        {
+          "label": "Zywina · 小阶单群与问题陈述",
+          "url": "https://pi.math.cornell.edu/~zywina/papers/smallGalois.pdf"
+        },
+        {
+          "label": "Zywina · PSL₂ 的实现",
+          "url": "https://arxiv.org/abs/1303.3646"
+        }
+      ],
+      "events": [
+        {
+          "date": "2013-03-15",
+          "kind": "进展",
+          "title": "素域上的 PSL₂ 单群获得实现",
+          "detail": "Zywina 的工作处理素数 p≥5 的 PSL₂(𝔽ₚ)。一个无限群族的实现仍未涵盖任意有限群。",
+          "people": [
+            "David Zywina"
+          ],
+          "source": "https://arxiv.org/abs/1303.3646",
+          "major": true
+        }
+      ],
+      "existenceBy": "1892"
+    },
+    {
+      "id": "bass-quillen",
+      "zh": "Bass–Quillen 多项式模猜想",
+      "en": "Bass–Quillen conjecture",
+      "field": "代数",
+      "sub": "交换代数",
+      "proposer": "Hyman Bass、Daniel Quillen",
+      "summary": "给正则环添几个变量，是否可能创造真正新的有限生成投射模？在含域或某些非分歧环的局部情形已有定理，分歧混合特征仍是重要限制。",
+      "statement": "对任意 Noether 正则局部环 R 和 n≥1，R[t₁,…,tₙ] 上的每个有限生成投射模是否都是自由模？全局形式要求它来自 R 上投射模的标量扩张。",
+      "aliases": [],
+      "tags": [
+        "代数 K 理论"
+      ],
+      "sources": [
+        {
+          "label": "Česnavičius · 正则环上的主丛综述，第 2.1 节",
+          "url": "https://www.imo.universite-paris-saclay.fr/~kestutis.cesnavicius/torsors-regular.pdf"
+        },
+        {
+          "label": "Popescu · Polynomial rings and their projective modules",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F8F9CE80FA3C54DBF731B115D0AA5985/S0027763000001288a.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1989",
+          "kind": "进展",
+          "title": "非分歧正则局部环的已知情形扩大",
+          "detail": "Popescu 的工作涵盖包含域或具有相应非分歧性质的正则局部环；一般分歧环不能直接套用该结论。",
+          "people": [
+            "Dorin Popescu"
+          ],
+          "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F8F9CE80FA3C54DBF731B115D0AA5985/S0027763000001288a.pdf",
+          "major": true
+        }
+      ],
+      "existenceBy": "1973"
+    },
+    {
+      "id": "whitehead-asphericity",
+      "zh": "Whitehead 子复形非球性问题",
+      "en": "Whitehead’s asphericity question",
+      "field": "拓扑",
+      "sub": "代数拓扑与同伦论",
+      "proposer": "J. H. C. Whitehead",
+      "summary": "二维空间本身没有高阶同伦“空洞”，其中的子复形是否也具备此性质？单有二维这一条件并不能直接从同伦群的基本性质推出答案。",
+      "statement": "非球的二维 CW 复形 X 的每个连通子复形 K 是否也非球，即其普适覆盖可缩（等价于所有 πᵢ(K), i≥2 消失）？",
+      "aliases": [],
+      "tags": [
+        "几何拓扑与流形",
+        "群论"
+      ],
+      "sources": [
+        {
+          "label": "Ivanov · 问题原貌及三维流形群情形",
+          "url": "https://arxiv.org/abs/2612.00596"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-01",
+          "kind": "进展",
+          "title": "子复形基本群为紧三维流形群时成立",
+          "detail": "Ivanov 证明：若 π₁(K) 同构于某个紧三维流形的基本群，则 K 非球。该假设限制的是子复形的群。",
+          "people": [
+            "S. V. Ivanov"
+          ],
+          "source": "https://arxiv.org/abs/2612.00596",
+          "major": true
+        }
+      ],
+      "since": "1941"
+    },
+    {
+      "id": "borel-high-dimensional",
+      "zh": "Borel 拓扑刚性猜想（维数至少五）",
+      "en": "Borel topological rigidity in dimensions at least five",
+      "field": "拓扑",
+      "sub": "几何拓扑与流形",
+      "proposer": "Armand Borel",
+      "summary": "普适覆盖可缩的闭流形，在多大程度上由基本群决定？高维版本要求任意同伦等价都可变形为同胚。四维的反例手稿涉及另一维数。",
+      "statement": "若闭连通非球拓扑流形 M、N 具有相同维数 n≥5，则每个同伦等价 M→N 是否都同伦于一个同胚？",
+      "aliases": [],
+      "tags": [
+        "群论",
+        "代数 K 理论"
+      ],
+      "sources": [
+        {
+          "label": "Bartels–Lück · 已证基本群类",
+          "url": "https://arxiv.org/abs/0901.0442"
+        },
+        {
+          "label": "OpenAI · 四维手稿",
+          "url": "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026"
+        }
+      ],
+      "events": [
+        {
+          "date": "2009-01-05",
+          "kind": "进展",
+          "title": "双曲群和一类 CAT(0) 群情形得到证明",
+          "detail": "在维数至少五，基本群为字双曲群，或适当且余紧地等距作用在有限维 CAT(0) 空间上时，拓扑刚性成立。",
+          "people": [
+            "Arthur Bartels",
+            "Wolfgang Lück"
+          ],
+          "source": "https://arxiv.org/abs/0901.0442",
+          "major": true
+        }
+      ],
+      "existenceBy": "1960"
+    },
+    {
+      "id": "andrews-curtis",
+      "zh": "Andrews–Curtis 猜想",
+      "en": "Andrews–Curtis conjecture",
+      "field": "代数",
+      "sub": "群论",
+      "proposer": "J. J. Andrews、M. L. Curtis",
+      "summary": "一种表示写出来很复杂，所定义的群却只有单位元。能否通过标准的关系变换、始终保持生成元数量，把每个这样的平衡表示化简？",
+      "statement": "自由群 Fₙ 中任一正规生成整个 Fₙ 的 n 元关系组，能否通过交换分量、取逆、把一个分量乘上另一个以及用任意自由群元素共轭单个分量，变成标准自由基？此处不允许增加生成元。",
+      "aliases": [],
+      "tags": [
+        "低维拓扑"
+      ],
+      "sources": [
+        {
+          "label": "Andrews–Curtis · Free groups and handlebodies",
+          "url": "https://doi.org/10.2307/2033942"
+        },
+        {
+          "label": "秩二的可检验证书",
+          "url": "https://arxiv.org/abs/2607.23611"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-07-26",
+          "kind": "进展",
+          "title": "秩二短表示的等价路径获得可检验证书",
+          "detail": "Carreras 对六个长度 14 的候选表示给出四条可机检的等价路径，其中两条通到 AK(3)。通到尚未化简的 AK(3) 不等于通到标准自由基。",
+          "people": [
+            "Josep Carreras"
+          ],
+          "source": "https://arxiv.org/abs/2607.23611",
+          "major": true
+        }
+      ],
+      "since": "1965"
+    },
+    {
+      "id": "slice-ribbon",
+      "zh": "光滑切片结的带状猜想",
+      "en": "Smooth slice–ribbon conjecture",
+      "field": "拓扑",
+      "sub": "纽结与辫群",
+      "proposer": "Ralph H. Fox",
+      "summary": "能在四维球中张起光滑无自交圆盘的结，是否总能找到一张更简单的圆盘，使径向高度没有内部极大点？这是三维纽结与四维光滑拓扑之间的联系。",
+      "statement": "每个在标准光滑 B⁴ 中界出光滑适当嵌入圆盘的结 K⊂S³，是否都界出一个没有内部局部极大点的带状圆盘？",
+      "aliases": [],
+      "tags": [
+        "低维拓扑",
+        "微分拓扑"
+      ],
+      "sources": [
+        {
+          "label": "Lisca · 两桥结的 ribbon 猜想",
+          "url": "https://arxiv.org/abs/math/0701610"
+        },
+        {
+          "label": "更多切片障碍与实例",
+          "url": "https://arxiv.org/abs/2512.21825"
+        }
+      ],
+      "events": [
+        {
+          "date": "2007-01-22",
+          "kind": "进展",
+          "title": "两桥切片结全部为带状结",
+          "detail": "Lisca 借助特定透镜空间的四维填充刻画建立两桥情形，一般纽结不必属于这个类别。",
+          "people": [
+            "Paolo Lisca"
+          ],
+          "source": "https://arxiv.org/abs/math/0701610",
+          "major": true
+        }
+      ],
+      "existenceBy": "1962"
+    },
+    {
+      "id": "freyd-generating",
+      "zh": "Freyd 的有限谱生成假设",
+      "en": "Freyd’s generating hypothesis for finite spectra",
+      "field": "拓扑",
+      "sub": "代数拓扑与同伦论",
+      "proposer": "Peter Freyd",
+      "summary": "稳定同伦群是否已能检测有限谱之间的每个非零映射？问题针对映射本身，比用同伦群判定谱之间的等价更强。",
+      "statement": "若有限 CW 谱 X、Y 之间的稳定映射 f:X→Y 对每个整数 n 都诱导零映射 πₙX→πₙY，则 f 是否在稳定同伦范畴中为零？",
+      "aliases": [],
+      "tags": [
+        "范畴与同调代数"
+      ],
+      "sources": [
+        {
+          "label": "Hovey · On Freyd’s generating hypothesis",
+          "url": "https://math.uchicago.edu/~may/PEOPLE/AMB/Hovey_OnFreydsGenHyp.pdf"
+        }
+      ],
+      "events": [],
+      "since": "1965"
+    },
+    {
+      "id": "bloch-constant",
+      "zh": "Bloch 常数的精确值",
+      "en": "Exact value of Bloch’s constant",
+      "field": "分析",
+      "sub": "复分析与多复变",
+      "proposer": "André Bloch",
+      "summary": "单位圆盘内归一化的全纯函数，其像中一定包含可以单值反解的小圆盘。要找的是所有这样的函数都能保证的最佳半径。",
+      "statement": "对单位圆盘上全纯且 f′(0)=1 的 f，令 b(f) 为像中具有单叶逆分支的欧氏圆盘半径上确界。求 B=inf_f b(f) 的精确值。",
+      "aliases": [
+        "布洛赫常数"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "优化常数资料库 · 已知上下界",
+          "url": "https://teorth.github.io/optimizationproblems/constants/57a.html"
+        },
+        {
+          "label": "Zhang · 关于传统候选上界的预印本",
+          "url": "https://arxiv.org/abs/2610.16808"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-12",
+          "kind": "进展",
+          "title": "预印本给出小于 Ahlfors–Grunsky 候选值的上界",
+          "detail": "Zhang 报告一个严格改进经典上界的构造。否定某个候选值仍不能确定 Bloch 常数的精确值。",
+          "people": [
+            "Teng Zhang"
+          ],
+          "source": "https://arxiv.org/abs/2610.16808",
+          "major": true
+        }
+      ],
+      "existenceBy": "1925"
+    },
+    {
+      "id": "mandelbrot-mlc",
+      "zh": "Mandelbrot 集的局部连通性",
+      "en": "Local connectivity of the Mandelbrot set",
+      "field": "微分方程与动力系统",
+      "sub": "动力系统与遍历论",
+      "proposer": "Douady–Hubbard 的复动力学问题",
+      "summary": "二次迭代产生的参数图有无限层细节。局部连通要求放大任意一点后，仍能找到任意小的连通邻域。",
+      "statement": "集合 M={c∈ℂ: z₀=0, zₙ₊₁=zₙ²+c 的轨道有界} 是否在每个点局部连通？",
+      "aliases": [
+        "MLC",
+        "曼德勃罗集",
+        "曼德布罗集",
+        "Mandelbrot"
+      ],
+      "tags": [
+        "复分析与多复变"
+      ],
+      "sources": [
+        {
+          "label": "Kahn–Kapiamba–Lyubich · 一类原始重整化参数",
+          "url": "https://arxiv.org/abs/2606.27272"
+        },
+        {
+          "label": "卫星参数的特例",
+          "url": "https://arxiv.org/abs/1808.10425"
+        },
+        {
+          "label": "Dudko 的 ICM 重整化综述",
+          "url": "https://arxiv.org/abs/2512.24171"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-06-25",
+          "kind": "进展",
+          "title": "局部连通性延伸到一类可接近尖点的参数",
+          "detail": "作者处理满足其抛物有界条件的无限次原始重整化类型，给出先验界和参数处局部连通性。",
+          "people": [
+            "Jeremy Kahn",
+            "Alex Kapiamba",
+            "Mikhail Lyubich"
+          ],
+          "source": "https://arxiv.org/abs/2606.27272",
+          "major": true
+        }
+      ],
+      "existenceBy": "1984"
+    },
+    {
+      "id": "saw-square-sle",
+      "zh": "正方格平面自避游走的 SLE 极限",
+      "en": "Square-lattice self-avoiding walk and chordal SLE₈/₃",
+      "field": "概率与统计",
+      "sub": "概率论与随机过程",
+      "proposer": "Gregory Lawler、Oded Schramm、Wendelin Werner（候选极限）",
+      "summary": "路径每步走向格点邻居、永不重访旧顶点。缩小网格后，边界两点间的临界随机路径是否趋向特定的共形不变曲线？",
+      "statement": "在单连通 Jordan 域的正方格逼近中，按 μ⁻|γ| 加权取指定边界点之间的自避路径（μ 为正方格连接常数）。格距趋零时，无参数曲线的分布是否收敛到两点间的弦 SLE₈/₃？",
+      "aliases": [
+        "SAW",
+        "SLE 8/3",
+        "self avoiding walk",
+        "SLE8/3",
+        "自避行走"
+      ],
+      "tags": [
+        "统计力学",
+        "随机几何与渗流"
+      ],
+      "sources": [
+        {
+          "label": "Lawler–Schramm–Werner · 极限猜想",
+          "url": "https://arxiv.org/abs/math/0204277"
+        },
+        {
+          "label": "Duminil-Copin–Hammond · 亚弹道性",
+          "url": "https://arxiv.org/abs/1205.0401"
+        },
+        {
+          "label": "OpenAI 蜂窝格手稿的 Lean 精确范围",
+          "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/237.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2002-04-23",
+          "kind": "提出",
+          "title": "给出 SLE₈⁄₃ 的平面自回避游走极限预测",
+          "detail": "作者基于共形限制性质提出极限候选，并区分格路、自回避多边形与相应临界指数。",
+          "source": "https://arxiv.org/abs/math/0204277",
+          "people": [
+            "Gregory Lawler",
+            "Oded Schramm",
+            "Wendelin Werner"
+          ],
+          "major": false,
+          "substantive": false
+        },
+        {
+          "date": "2012-05-02",
+          "kind": "进展",
+          "title": "正方格的定长自避游走具有亚弹道性",
+          "detail": "对均匀 n 步自避游走，位移达到任一固定正速度乘 n 的概率指数衰减。该长度分布结论尚不刻画临界弦曲线极限。",
+          "people": [
+            "Hugo Duminil-Copin",
+            "Alan Hammond"
+          ],
+          "source": "https://arxiv.org/abs/1205.0401",
+          "major": true
+        },
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "蜂窝格的桥质量与位移估计公开",
+          "detail": "成果组 237 处理蜂窝格；形式化包括条带桥质量与位移矩的幂次界。既未转成方格模型，也未证明方格弦路径依分布收敛到 SLE。",
+          "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/237.md",
+          "people": [],
+          "major": false,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722",
+          "substantive": false
+        }
+      ],
+      "since": "2002"
+    },
+    {
+      "id": "fpp-fluctuation",
+      "zh": "二维首次通达渗流的涨落指数",
+      "en": "Fluctuation exponent of planar undirected first-passage percolation",
+      "field": "概率与统计",
+      "sub": "随机几何与渗流",
+      "proposer": "KPZ 普适性预测",
+      "summary": "随机给每条边赋予正通行时间，两点间最快路线可以向任意方向绕行。其旅行时间的标准差是否随着距离的三分之一次幂增长？",
+      "statement": "在 ℤ² 的无向最近邻边上放置独立 Exp(1) 权，Tₙ 是从 0 到 (n,0) 所有路径中的最小权和。是否有 Var(Tₙ)=n^(2/3+o(1))？",
+      "aliases": [
+        "FPP",
+        "KPZ",
+        "first passage percolation"
+      ],
+      "tags": [
+        "概率论与随机过程",
+        "统计力学"
+      ],
+      "sources": [
+        {
+          "label": "Auffinger–Damron–Hanson · 五十年首次通达渗流综述",
+          "url": "https://www.math.northwestern.edu/~auffing/FPPSurvey.pdf"
+        },
+        {
+          "label": "Chatterjee · 尺度指数关系",
+          "url": "https://annals.math.princeton.edu/2013/177-2/p07"
+        },
+        {
+          "label": "Basu、Sidoravicius、Sly 对模型与方差上界的区分",
+          "url": "https://arxiv.org/abs/2604.01214"
+        },
+        {
+          "label": "格上极短路径问题的另一项目标",
+          "url": "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026"
+        }
+      ],
+      "events": [
+        {
+          "date": "2013",
+          "kind": "进展",
+          "title": "在指数存在等条件下建立两种涨落指数的关系",
+          "detail": "Chatterjee 将通达时间涨落和路线横向偏离的指数联系起来。条件下的关系式本身不能推出二维指数恰为 1/3。",
+          "people": [
+            "Sourav Chatterjee"
+          ],
+          "source": "https://annals.math.princeton.edu/2013/177-2/p07",
+          "major": true
+        },
+        {
+          "date": "2026-04-01",
+          "kind": "进展",
+          "title": "旋转不变的连续模型获得严格次线性幂上界",
+          "detail": "Basu、Sidoravicius 与 Sly 在一类平面 Riemannian 首达模型中得到 O(n^(1−ε)) 上界，格点指数边权模型的 2/3 指数仍需单独证明。",
+          "source": "https://arxiv.org/abs/2604.01214",
+          "people": [
+            "Riddhipratim Basu",
+            "Vladas Sidoravicius",
+            "Allan Sly"
+          ],
+          "major": true,
+          "substantive": false
+        }
+      ],
+      "existenceBy": "2013"
+    },
+    {
+      "id": "smale-six-central",
+      "zh": "任意正质量下平面中心构型的有限性",
+      "en": "Smale’s sixth problem on planar central configurations",
+      "field": "数学物理",
+      "sub": "经典与天体力学",
+      "proposer": "Stephen Smale（第六问）；延续 Wintner 的问题",
+      "summary": "天体在中心构型中可以像整个图案一样共同旋转。对任意一组选定质量，去掉平移、旋转和缩放后，这类形状是否只有有限种？",
+      "statement": "对每个 n≥2 和每组正质量 m₁,…,mₙ，满足无碰撞牛顿平面 n 体中心构型方程的带标号位置组，模相似变换后是否有限？",
+      "aliases": [
+        "Smale 6",
+        "中心配置"
+      ],
+      "tags": [
+        "常微分方程"
+      ],
+      "sources": [
+        {
+          "label": "Smale · 下一世纪的数学问题",
+          "url": "https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf"
+        },
+        {
+          "label": "五体全正质量的预印本",
+          "url": "https://arxiv.org/abs/2610.13100"
+        },
+        {
+          "label": "六体例外质量层的研究",
+          "url": "https://arxiv.org/abs/2610.23329"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-09",
+          "kind": "进展",
+          "title": "预印本报告五体任意正质量的有限性",
+          "detail": "Tomar 将已有的五体一般质量结论拓展到所有正质量。更高体数仍须独立分析。",
+          "people": [
+            "Tejasvi Singh Tomar"
+          ],
+          "source": "https://arxiv.org/abs/2610.13100",
+          "major": true
+        },
+        {
+          "date": "2026-10-16",
+          "kind": "进展",
+          "title": "六体第一极限的部分图形约束被归入例外质量层",
+          "detail": "Chen 与 Tong 的第一部分分析 117 个候选图中的 40 项第一极限义务。它没有给出任意六体质量的完整有限性结论。",
+          "people": [
+            "Zhe Chen",
+            "Zhicheng Tong"
+          ],
+          "source": "https://arxiv.org/abs/2610.23329",
+          "major": true
+        }
+      ],
+      "existenceBy": "1998"
+    },
+    {
+      "id": "binary-deletion-capacity",
+      "zh": "二元删除信道的容量函数",
+      "en": "Capacity of the binary deletion channel",
+      "field": "信息与工程数学",
+      "sub": "信息论",
+      "proposer": "Roland Dobrushin 等的信息同步理论",
+      "summary": "独立删除符号后，接收端甚至不知道哪个位置丢失。删除概率已知，能够可靠传送的最高速率仍缺少一般精确刻画。",
+      "statement": "每个二元输入符号以概率 d 独立删除，其余符号按原顺序输出，接收端不获知删除位置。对 0<d<1，确定每输入符号的信息容量 C(d)。",
+      "aliases": [
+        "binary deletion channel",
+        "同步错误",
+        "删除信道"
+      ],
+      "tags": [
+        "编码论"
+      ],
+      "sources": [
+        {
+          "label": "Soysal · 高删除率的严格上界",
+          "url": "https://arxiv.org/abs/2609.13351"
+        },
+        {
+          "label": "Papailiopoulos 的逐概率认证区间",
+          "url": "https://arxiv.org/abs/2609.19412"
+        },
+        {
+          "label": "用游程分布改进可达率下界",
+          "url": "https://arxiv.org/abs/2609.24908"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-11",
+          "kind": "进展",
+          "title": "高删除率区间得到统一容量上界",
+          "detail": "Soysal 给出 d≥13/20 时 C(d)≤(1−d)/4；这一上界没有给出所有 d 的精确容量。",
+          "people": [
+            "Özgür Soysal"
+          ],
+          "source": "https://arxiv.org/abs/2609.13351",
+          "major": true
+        },
+        {
+          "date": "2026-09-16",
+          "kind": "进展",
+          "title": "全删除概率范围内的近似误差小于 0.0095",
+          "detail": "计算机辅助上下界给出的中点误差小于每输入比特 0.0095 bit。界之间仍有间隙。",
+          "source": "https://arxiv.org/abs/2609.19412",
+          "people": [
+            "Dimitris Papailiopoulos"
+          ],
+          "major": true
+        },
+        {
+          "date": "2026-09-21",
+          "kind": "进展",
+          "title": "优化输入游程分布提高容量下界",
+          "detail": "研究者用受控截断与优化游程长度分布构造可达率，保留了上界与下界之分。",
+          "source": "https://arxiv.org/abs/2609.24908",
+          "people": [
+            "Hassan Khodaiemehr",
+            "Chen Feng",
+            "Tolga M. Duman"
+          ],
+          "major": true
+        }
+      ],
+      "existenceBy": "1967"
+    },
+    {
+      "id": "qubit-depolarizing-threshold",
+      "zh": "量子比特退极化信道的正容量阈值",
+      "en": "Positive quantum-capacity threshold of the qubit depolarizing channel",
+      "field": "信息与工程数学",
+      "sub": "信息论",
+      "proposer": "量子信道编码理论",
+      "summary": "噪声逐渐增大后，任何编码都无法可靠传输量子态。目标是找到量子容量刚好消失的噪声阈值，单个有限码只能给一侧的界。",
+      "statement": "令 Φₚ(ρ)=(1−3p)ρ+p(XρX+YρY+ZρZ)，0≤p≤1/4。求 p*=sup{p: 无辅助量子容量 Q(Φₚ)>0}；这里 p 为每个 Pauli 错误的概率。",
+      "aliases": [],
+      "tags": [
+        "量子计算",
+        "编码论"
+      ],
+      "sources": [
+        {
+          "label": "Krohn-Grimberghe · 正相干信息的精确证书",
+          "url": "https://arxiv.org/abs/2608.15870"
+        },
+        {
+          "label": "验证工件",
+          "url": "https://doi.org/10.5281/zenodo.21962925"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-16",
+          "kind": "进展",
+          "title": "45 次信道使用给出正容量见证",
+          "detail": "以精确算术验证 p=16239/250000 时一个显式输入的相干信息为正，给出阈值下界。对应总 Pauli 错误概率为 0.194868。",
+          "people": [
+            "Artus Krohn-Grimberghe"
+          ],
+          "source": "https://arxiv.org/abs/2608.15870",
+          "major": true
+        }
+      ],
+      "existenceBy": "1996"
+    },
+    {
+      "id": "novikov-signatures",
+      "zh": "高阶符号数的同伦不变性",
+      "en": "Novikov higher-signature conjecture",
+      "field": "拓扑",
+      "sub": "几何拓扑与流形",
+      "proposer": "Sergei Novikov",
+      "summary": "流形符号数有依赖基本群的推广。猜想认为这些细化的数值对定向同伦等价保持不变，即使流形的切丛几何发生变化。",
+      "statement": "对闭定向光滑流形 M、离散群 G、映射 f:M→BG 和任意 α∈H*(BG;ℚ)，数 ⟨L(TM)∪f*α,[M]⟩ 是否对保持定向并与到 BG 映射相容的同伦等价不变？",
+      "aliases": [
+        "Novikov conjecture"
+      ],
+      "tags": [
+        "代数拓扑与同伦论",
+        "代数 K 理论"
+      ],
+      "sources": [
+        {
+          "label": "Yu · 有限渐近维数群",
+          "url": "https://annals.math.princeton.edu/articles/12915"
+        },
+        {
+          "label": "Rosenberg–Weinberger · Novikov 猜想发展综述",
+          "url": "https://math.uchicago.edu/~shmuel/NYRev.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1998",
+          "kind": "进展",
+          "title": "有限渐近维数的群满足 Novikov 猜想",
+          "detail": "Yu 用大尺度几何方法处理具有有限渐近维数的群；一般情形仍涉及其他基本群。",
+          "people": [
+            "Guoliang Yu"
+          ],
+          "source": "https://annals.math.princeton.edu/articles/12915",
+          "major": true
+        }
+      ],
+      "existenceBy": "1970"
+    },
+    {
+      "id": "burnside-two-five",
+      "zh": "两个生成元、指数五的自由 Burnside 群",
+      "en": "Finiteness of the free Burnside group B(2,5)",
+      "field": "代数",
+      "sub": "群论",
+      "proposer": "William Burnside（有界指数问题）",
+      "summary": "规定每个群元素的五次方都是单位元。只有两个生成元时，满足这些关系的最自由的群本身是否有限？它的最大有限商已有确定阶数。",
+      "statement": "设 B(2,5)=F(a,b)/⟨⟨w⁵:w∈F(a,b)⟩⟩。这个群是否有限？",
+      "aliases": [
+        "B(2,5)",
+        "伯恩赛德问题"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "Havas–Wall–Wamsley · 最大有限商",
+          "url": "https://staff.itee.uq.edu.au/havas/1974hww.pdf"
+        },
+        {
+          "label": "St Andrews 群论会议专题",
+          "url": "https://www.cambridge.org/core/books/abs/groups-st-andrews-1981/burnside-group-of-exponent-5-with-two-generators/8D618D8A6131883B689089B0C4F17E56"
+        }
+      ],
+      "events": [
+        {
+          "date": "1974",
+          "kind": "进展",
+          "title": "受限 Burnside 群的阶为 5³⁴",
+          "detail": "两生成元、指数 5 的最大有限商阶数为 5³⁴，幂零类为 12。排除更大的有限商没有排除自由 Burnside 群本身为无限群。",
+          "people": [
+            "George Havas",
+            "Gordon Wall",
+            "James Wamsley"
+          ],
+          "source": "https://staff.itee.uq.edu.au/havas/1974hww.pdf",
+          "major": true
+        }
+      ],
+      "existenceBy": "1974"
+    },
+    {
+      "id": "inviscid-no-slip",
+      "zh": "无滑移壁面下的二维零黏性极限",
+      "en": "Inviscid limit with no-slip boundaries in two dimensions",
+      "field": "数学物理",
+      "sub": "流体力学与湍流",
+      "proposer": "Prandtl 边界层问题；Tosio Kato 的判据",
+      "summary": "壁面让黏性流体的速度降至零，而理想流体只需不能穿墙。黏度消失时，薄边界层是否可能破坏整体能量意义下的收敛？",
+      "statement": "对光滑有界二维区域及光滑相容的固定无散初速，令 uν 为无外力、无滑移 Navier–Stokes 解，u 为同初值、无穿透壁面的光滑 Euler 解。当 ν→0，是否总有 uν→u 于 L∞([0,T];L²)？",
+      "aliases": [
+        "Kato 判据",
+        "boundary layer",
+        "无滑移无黏极限"
+      ],
+      "tags": [
+        "偏微分方程"
+      ],
+      "sources": [
+        {
+          "label": "Constantin–Elgindi–Ignatova–Vicol · 贴壁条件与无黏极限",
+          "url": "https://web.math.princeton.edu/~const/bvinv122615.pdf"
+        },
+        {
+          "label": "Kukavica、Vicol、Wang 的边界局部解析数据结果",
+          "url": "https://arxiv.org/abs/1904.04983"
+        },
+        {
+          "label": "作者的零黏边界层研究说明",
+          "url": "https://cims.nyu.edu/~vicol/KVW4.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1984",
+          "kind": "进展",
+          "title": "Kato 给出壁面耗散的充要判据",
+          "detail": "收敛等价于厚度为黏度量级的边界层内黏性耗散趋零；如何从一般光滑初态推出该条件仍是障碍。",
+          "people": [
+            "Tosio Kato"
+          ],
+          "source": "https://web.math.princeton.edu/~const/bvinv122615.pdf",
+          "major": true
+        },
+        {
+          "date": "2019-04-10",
+          "kind": "进展",
+          "title": "只在壁面附近解析即可得到短时收敛",
+          "detail": "外部区域可仅有有限 Sobolev 正则性。定理要求靠壁区域解析，时间下界独立于黏性。",
+          "source": "https://arxiv.org/abs/1904.04983",
+          "people": [
+            "Igor Kukavica",
+            "Vlad Vicol",
+            "Fei Wang"
+          ],
+          "major": true
+        }
+      ],
+      "existenceBy": "1984"
+    },
+    {
+      "id": "ising-3d-conformal",
+      "zh": "三维临界 Ising 磁化场的共形协变极限",
+      "en": "Conformally covariant scaling limit of the 3D critical Ising magnetization field",
+      "field": "数学物理",
+      "sub": "统计力学",
+      "proposer": "三维 Ising 普适类的共形场论预测",
+      "summary": "在临界温度附近，磁化的空间涨落貌似失去了格子痕迹。数值和物理理论都给出强烈预测，严格地从三维格点模型得到这个极限是不同的数学任务。",
+      "statement": "对三维立方格、最近邻零场铁磁 Ising 模型，在临界逆温处缩小格距。是否存在适当的磁化标度维数，使重整化的自旋相关函数有非平凡连续极限，并满足相应的共形协变变换律？",
+      "aliases": [],
+      "tags": [
+        "随机几何与渗流",
+        "量子场论与规范理论"
+      ],
+      "sources": [
+        {
+          "label": "Duminil-Copin · 百年 Ising 模型综述",
+          "url": "https://arxiv.org/abs/2208.00864"
+        },
+        {
+          "label": "三维模糊球量子模型的数值检验",
+          "url": "https://doi.org/10.1103/PhysRevX.13.021009"
+        }
+      ],
+      "events": [],
+      "existenceBy": "2022"
+    }
+  ]
+}

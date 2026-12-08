@@ -1,0 +1,2832 @@
+{
+  "problems": [
+    {
+      "id": "rh",
+      "zh": "黎曼猜想",
+      "en": "Riemann hypothesis",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "1859",
+      "proposer": "Bernhard Riemann",
+      "summary": "素数的分布与 ζ 函数的零点相连。零点所在的直线控制素数计数误差的尺度。",
+      "statement": "黎曼 ζ 函数在临界带 0 < Re(s) < 1 中的每个零点都满足 Re(s)=1/2。",
+      "aliases": [
+        "RH",
+        "Riemann",
+        "黎曼假设"
+      ],
+      "tags": [
+        "复分析与多复变"
+      ],
+      "sources": [
+        {
+          "label": "Alpöge 的研究说明",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Sutherland 的定理比对和独立内核记录",
+          "url": "https://math.mit.edu/~drew/grh/"
+        },
+        {
+          "label": "Lean FRO 与 Mathlib 的 RH 核对说明",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "label": "短版证明及验证",
+          "url": "https://math.mit.edu/~drew/shortgrh/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-20",
+          "kind": "验证",
+          "title": "原始 Lean 证明公开并通过独立检查",
+          "detail": "Claude 与 Levent Alpöge 共同研究。Alpöge 提供数学构思并描述了模型在证明后段占主导的工作。Sutherland 的当日记录包括编译、全库内核回放以及对五个目标的独立比较。",
+          "source": "https://math.mit.edu/~drew/grh/",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ],
+          "state": "solved",
+          "lead": "ai"
+        },
+        {
+          "date": "2026-11-21",
+          "kind": "验证",
+          "title": "Lean FRO 与 Mathlib 公布目标核对结果",
+          "detail": "联合说明核对了库中结论与 Mathlib 的 RiemannHypothesis，含公理检查与独立比较。",
+          "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "major": false,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "验证",
+          "title": "完整 Comparator 流程通过",
+          "detail": "对最初版本的挑战文件、导出证明和内核检查完成端到端复核。",
+          "source": "https://math.mit.edu/~drew/grh/",
+          "major": false,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "修订",
+          "title": "团队公开紧凑版与可读版",
+          "detail": "Luke Sernau 与同事使用 Claude 重写证明。两版对应同一组目标；独立检查另有记录。",
+          "source": "https://math.mit.edu/~drew/shortgrh/",
+          "major": false,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Luke Sernau",
+            "Andrew Sutherland"
+          ]
+        }
+      ],
+      "formula": "\\zeta(s)=0,\\quad 0<\\Re s<1\\;\\Longrightarrow\\;\\Re s=\\tfrac12"
+    },
+    {
+      "id": "dirichlet-grh",
+      "zh": "狄利克雷 L 函数的广义黎曼猜想",
+      "en": "GRH for Dirichlet L-functions",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "1884",
+      "proposer": "Adolf Piltz（早期广义猜想）",
+      "summary": "按模数划分素数时出现一族 L 函数。问题要求对所有狄利克雷特征控制其临界带零点。",
+      "statement": "对任意模数及狄利克雷特征 χ，若 0 < Re(s) < 1 且 L(s,χ)=0，则 Re(s)=1/2。",
+      "aliases": [
+        "GRH",
+        "Dirichlet GRH",
+        "广义黎曼假设"
+      ],
+      "tags": [
+        "复分析与多复变"
+      ],
+      "sources": [
+        {
+          "label": "Alpöge 的研究说明",
+          "url": "https://alpo.ge/remark.pdf"
+        },
+        {
+          "label": "Sutherland 的定理比对和独立内核记录",
+          "url": "https://math.mit.edu/~drew/grh/"
+        },
+        {
+          "label": "Lean FRO 与 Mathlib 的 RH 核对说明",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "label": "短版证明及验证",
+          "url": "https://math.mit.edu/~drew/shortgrh/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-20",
+          "kind": "验证",
+          "title": "原始 Lean 证明公开并通过独立检查",
+          "detail": "Claude 与 Levent Alpöge 共同研究。Alpöge 提供数学构思并描述了模型在证明后段占主导的工作。Sutherland 的当日记录包括编译、全库内核回放以及对五个目标的独立比较。",
+          "source": "https://math.mit.edu/~drew/grh/",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ],
+          "state": "solved",
+          "lead": "ai"
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "验证",
+          "title": "完整 Comparator 流程通过",
+          "detail": "对最初版本的挑战文件、导出证明和内核检查完成端到端复核。",
+          "source": "https://math.mit.edu/~drew/grh/",
+          "major": false,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "修订",
+          "title": "团队公开紧凑版与可读版",
+          "detail": "Luke Sernau 与同事使用 Claude 重写证明。两版对应同一组目标；独立检查另有记录。",
+          "source": "https://math.mit.edu/~drew/shortgrh/",
+          "major": false,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Luke Sernau",
+            "Andrew Sutherland"
+          ]
+        }
+      ],
+      "formula": "L(s,\\chi)=0,\\quad 0<\\Re s<1\\;\\Longrightarrow\\;\\Re s=\\tfrac12"
+    },
+    {
+      "id": "hopf-s6",
+      "zh": "六维球面的复结构",
+      "en": "Hopf problem for the six-sphere",
+      "field": "几何",
+      "sub": "复几何",
+      "since": "1947",
+      "proposer": "Heinz Hopf",
+      "summary": "在通常的六维球面上能否选取彼此全纯相容的局部复坐标？这比给切空间逐点指定虚数单位更强。",
+      "statement": "标准拓扑的 S⁶ 上存在复维数为 3 的复流形结构。",
+      "aliases": [
+        "S6",
+        "S⁶",
+        "Hopf",
+        "六维球面",
+        "六球面"
+      ],
+      "tags": [
+        "拓扑",
+        "微分拓扑"
+      ],
+      "sources": [
+        {
+          "label": "Alpöge 与 Claude 的原始手稿",
+          "url": "https://alpo.ge/s6.pdf"
+        },
+        {
+          "label": "Alexeev 的 Lean 证明与最终定理",
+          "url": "https://github.com/plby/HopfProblem"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-23",
+          "kind": "公告",
+          "title": "复环面纤维化给出候选构造",
+          "detail": "Alpöge 公布与 Claude 得到的构造，使用以射影直线为底的复环面族及特殊纤维的补全。",
+          "source": "https://alpo.ge/s6.pdf",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge"
+          ]
+        },
+        {
+          "date": "2026-08-27",
+          "kind": "验证",
+          "title": "六维球面的存在命题得到 Lean 形式化",
+          "detail": "Boris Alexeev 发布与标准球面拓扑相容的复流形结构证明。模型与数学家共同构造，形式化另记 Alexeev。",
+          "source": "https://github.com/plby/HopfProblem",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "Boris Alexeev"
+          ],
+          "state": "solved",
+          "lead": "joint"
+        }
+      ],
+      "formula": "S^6=\\{x\\in\\mathbb R^7:\\lVert x\\rVert=1\\}"
+    },
+    {
+      "id": "navier-stokes",
+      "zh": "三维 Navier–Stokes 的有外力爆破",
+      "en": "Finite-time blowup for forced 3D Navier–Stokes",
+      "field": "微分方程与动力系统",
+      "sub": "偏微分方程",
+      "since": "2000",
+      "proposer": "Charles Fefferman（Clay 正式题面）",
+      "summary": "黏性会抹平速度差。即使流体从静止起步，某些光滑外力也可能让速度在有限时间变得无界。",
+      "statement": "对每个正黏性系数，在三维全空间与周期环面上分别存在符合 Clay 衰减或周期要求的光滑外力，使零初值不可压缩解在有限时刻失去光滑性，能量保持有限。对应 Clay 陈述 C 和 D。",
+      "aliases": [
+        "NS",
+        "纳维–斯托克斯",
+        "Navier Stokes",
+        "千禧年"
+      ],
+      "tags": [
+        "流体力学与湍流"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI 的结果与时间记录",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "label": "Navier–Stokes 与 Euler 的 Lean 工程",
+          "url": "https://github.com/openai/NavierStokesAndEuler"
+        },
+        {
+          "label": "Clay 官方题面",
+          "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-08",
+          "kind": "首解",
+          "title": "静止初值与光滑外力可导致有限时间爆破",
+          "detail": "OpenAI 内部模型于 9 月 5 日得到论证。GPT-6 Astra 参与形式化，9 月 6 日完成 Lean 验证，9 月 8 日首次公开。",
+          "source": "https://openai.com/index/navier-stokes-solution/",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        }
+      ],
+      "formula": "\\partial_t u+(u\\cdot\\nabla)u=-\\nabla p+\\nu\\Delta u+f,\\quad \\nabla\\cdot u=0",
+      "solvedAt": "2026-09-05"
+    },
+    {
+      "id": "ns-unforced",
+      "zh": "无外力三维 Navier–Stokes 的全局正则性",
+      "en": "Global regularity for unforced 3D Navier–Stokes",
+      "field": "微分方程与动力系统",
+      "sub": "偏微分方程",
+      "since": "1934",
+      "proposer": "Jean Leray（弱解与正则性问题）",
+      "summary": "撤去外力后，唯一能推动速度集中的机制来自流体自身。有外力的爆破解决了 Clay 指定的选项，这个问题仍需单独检验。",
+      "statement": "在三维全空间，对任意快速衰减、光滑、无散度的初始速度，零外力、正黏性不可压缩 Navier–Stokes 方程是否总有全局光滑有限能量解？",
+      "aliases": [
+        "NS",
+        "Navier Stokes",
+        "无迫 NS"
+      ],
+      "tags": [
+        "流体力学与湍流"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI 的结果与时间记录",
+          "url": "https://openai.com/index/navier-stokes-solution/"
+        },
+        {
+          "label": "Clay 的选择 A",
+          "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "unit-distance",
+      "zh": "Erdős 平面单位距离猜想",
+      "en": "Erdős unit distance conjecture",
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "since": "1946",
+      "proposer": "Paul Erdős",
+      "summary": "只数平面点集中相距恰好一个单位的点对。Erdős 预期最多只有近线性多对。",
+      "statement": "若 u(n) 是 n 个不同平面点可形成的单位距离无序点对数最大值，是否 u(n)≤n^(1+o(1))？",
+      "aliases": [
+        "Erdos",
+        "单位距离猜想",
+        "Erdős 90"
+      ],
+      "tags": [
+        "极值组合"
+      ],
+      "sources": [
+        {
+          "label": "反例、外部核对及原文",
+          "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-05-20",
+          "kind": "首解",
+          "title": "无限构造反驳近线性上界",
+          "detail": "OpenAI 内部模型对无穷多个 n 构造至少 n^(1+δ) 个单位距离点对，δ 为固定正数。原论证由外部数学家核对，Will Sawin 的细化给出 δ=0.014。",
+          "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+          "major": true,
+          "state": "refuted",
+          "lead": "ai",
+          "model": "OpenAI 内部模型",
+          "people": [
+            "Will Sawin"
+          ]
+        }
+      ],
+      "formula": "u(n)\\overset{?}{\\le}n^{1+o(1)}"
+    },
+    {
+      "id": "unit-distance-extremal",
+      "zh": "平面单位距离的最优增长指数",
+      "en": "Extremal exponent of planar unit distances",
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "since": "1946",
+      "proposer": "Paul Erdős",
+      "summary": "反例改变了候选指数。最佳构造与所有点集的上界之间还有差距。",
+      "statement": "求 limsup(log u(n)/log n)，其中 u(n) 为 n 点平面集的单位距离点对数最大值。",
+      "aliases": [
+        "平面单位距离极值",
+        "Erdos unit distances"
+      ],
+      "tags": [
+        "极值组合"
+      ],
+      "sources": [
+        {
+          "label": "反例、外部核对及原文",
+          "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+        },
+        {
+          "label": "平面单位距离的改进上界",
+          "url": "https://github.com/openai/math/tree/main/preprints/A-power-saving-for-planar-unit-distances-September-23-2026"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-05-20",
+          "kind": "进展",
+          "title": "构造给出严格大于 1 的指数下界",
+          "detail": "原猜想反例给出固定正数 δ 的幂次改进；这还没有确定最优指数。",
+          "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+          "major": true,
+          "model": "OpenAI 内部模型"
+        },
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "上界获得幂次节省",
+          "detail": "首发手稿给出 O(n^(4/3−η)) 上界，η 是某个绝对正常数。",
+          "source": "https://github.com/openai/math/tree/main/preprints/A-power-saving-for-planar-unit-distances-September-23-2026",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722"
+        }
+      ]
+    },
+    {
+      "id": "kakeya",
+      "zh": "全维度欧氏挂谷集猜想",
+      "en": "Euclidean Kakeya set conjecture in every dimension",
+      "field": "分析",
+      "sub": "几何测度论",
+      "since": "1971",
+      "proposer": "Roy Davies 等开创维数问题；现代猜想由调和分析界发展",
+      "summary": "把每个方向的一条单位线段放进同一个集合。它的体积可以是零，但能否在维数上比所在空间更小？",
+      "statement": "任意整数 n≥2，若 E⊂ℝⁿ 对每个单位方向都含一条该方向的单位线段，则 E 的 Hausdorff 维数等于 n。不要求 E 可测。",
+      "aliases": [
+        "Kakeya",
+        "挂谷猜想",
+        "挂谷针",
+        "Besicovitch"
+      ],
+      "tags": [
+        "调和与傅里叶分析",
+        "度量几何"
+      ],
+      "sources": [
+        {
+          "label": "王虹、Zahl 的三维论文",
+          "url": "https://arxiv.org/abs/2502.17655"
+        },
+        {
+          "label": "四维结果与三维极大估计",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/074.md"
+        },
+        {
+          "label": "完整命题与 Lean 形式化说明",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/079.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2025-02-24",
+          "kind": "进展",
+          "title": "三维情形获得证明",
+          "detail": "王虹与 Joshua Zahl 证明三维欧氏挂谷集有满 Hausdorff 维数和满 Minkowski 维数。",
+          "source": "https://arxiv.org/abs/2502.17655",
+          "major": true,
+          "people": [
+            "Hong Wang",
+            "Joshua Zahl"
+          ]
+        },
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "四维 Hausdorff 维数达到 4",
+          "detail": "OpenAI 首发手稿将四维情形闭合。",
+          "source": "https://github.com/openai/math/tree/main/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722"
+        },
+        {
+          "date": "2026-10-26",
+          "kind": "首解",
+          "title": "所有维数的挂谷集均有满 Hausdorff 维数",
+          "detail": "全维欧氏波方程局部光滑估计推出结论。形式化范围明确列出每个维数及不需要可测性的版本。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/079.md",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        }
+      ],
+      "formula": "\\dim_{\\rm H}(E)=n\\qquad(n\\ge 2)"
+    },
+    {
+      "id": "kakeya-maximal",
+      "zh": "欧氏挂谷极大算子的临界估计",
+      "en": "Kakeya maximal operator conjecture",
+      "field": "分析",
+      "sub": "调和与傅里叶分析",
+      "since": "1970",
+      "proposer": "调和分析中的挂谷极大函数问题（起源于 20 世纪后半叶）",
+      "summary": "将线段加粗成细管，在每个方向上取管平均的最大值。这可以定量控制大量细管重叠的程度。",
+      "statement": "对任意整数 n≥2、ε>0，存在 C(n,ε)，使半径 0<δ≤1 的单位管极大算子从 Lⁿ(ℝⁿ) 到 Lⁿ(Sⁿ⁻¹) 的范数至多 Cδ⁻ᵋ。",
+      "aliases": [
+        "Kakeya maximal",
+        "挂谷极大猜想"
+      ],
+      "tags": [
+        "几何测度论"
+      ],
+      "sources": [
+        {
+          "label": "完整命题与 Lean 形式化说明",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/079.md"
+        },
+        {
+          "label": "四维结果与三维极大估计",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/074.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "三维挂谷极大估计公开",
+          "detail": "首发中单列三维临界估计。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/074.md",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722"
+        },
+        {
+          "date": "2026-10-26",
+          "kind": "首解",
+          "title": "所有维数的临界极大估计通过形式化",
+          "detail": "对每个正 ε 允许 δ⁻ᵋ 的损失；常数独立于管半径和输入函数。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/079.md",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        }
+      ]
+    },
+    {
+      "id": "omega",
+      "zh": "方阵乘法的指数 ω",
+      "en": "Exponent of square matrix multiplication",
+      "field": "理论计算机科学",
+      "sub": "代数复杂性",
+      "since": "1969",
+      "proposer": "Volker Strassen（首个次立方算法）",
+      "summary": "输入是两个边长为 n 的方阵。问题追问，在可复用中间结果的算术计算中，最少需要多少次域运算。",
+      "statement": "ω(F) 是在域 F 上形式恒等地计算 n 阶矩阵积所需运算量的渐近幂指数下确界。计加、减、乘；即使在有限域上也要求多项式恒等。下图各期共同可比较的底域取 ℂ。",
+      "aliases": [
+        "矩阵乘法",
+        "omega",
+        "ω",
+        "matrix multiplication"
+      ],
+      "tags": [
+        "线性与多重线性代数",
+        "数值线性代数"
+      ],
+      "sources": [
+        {
+          "label": "Strassen 的七次乘法",
+          "url": "https://doi.org/10.1007/BF02165411"
+        },
+        {
+          "label": "Alman 等，严格上界",
+          "url": "https://arxiv.org/abs/2404.16349v1"
+        },
+        {
+          "label": "Dupont 等与 AlphaEvolve，严格上界",
+          "url": "https://arxiv.org/abs/2608.16884"
+        },
+        {
+          "label": "首发证明复数域上界",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/107.md"
+        },
+        {
+          "label": "所有域的上下界相合",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "1969",
+          "kind": "进展",
+          "title": "Strassen 的七次乘法",
+          "detail": "对复数域算术运算的上界降至 2.807355。",
+          "source": "https://doi.org/10.1007/BF02165411",
+          "major": true
+        },
+        {
+          "date": "1987",
+          "kind": "进展",
+          "title": "Coppersmith–Winograd 的算术级数构造",
+          "detail": "复数域上的算术运算指数得到上界 2.376。",
+          "source": "https://doi.org/10.1145/28395.28396",
+          "major": false
+        },
+        {
+          "date": "2014",
+          "kind": "进展",
+          "title": "Le Gall 的张量幂方法",
+          "detail": "复数域上的算术运算指数得到上界 2.3728639。",
+          "source": "https://arxiv.org/abs/1401.7714",
+          "major": false
+        },
+        {
+          "date": "2020",
+          "kind": "进展",
+          "title": "Alman 与 Vassilevska Williams 精化激光方法",
+          "detail": "复数域上的算术运算指数得到上界 2.37286。",
+          "source": "https://arxiv.org/abs/2010.05846",
+          "major": false
+        },
+        {
+          "date": "2022",
+          "kind": "进展",
+          "title": "Duan、Wu 与 Zhou 的非对称哈希方法",
+          "detail": "复数域上的算术运算指数得到上界 2.37188。",
+          "source": "https://arxiv.org/abs/2210.10173v1",
+          "major": false
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "进展",
+          "title": "Alman 等，严格上界",
+          "detail": "对复数域算术运算的上界降至 2.371339。",
+          "source": "https://arxiv.org/abs/2404.16349v1",
+          "major": true
+        },
+        {
+          "date": "2026-08-17",
+          "kind": "进展",
+          "title": "Dupont 等与 AlphaEvolve，严格上界",
+          "detail": "对复数域算术运算的上界降至 2.371177。",
+          "source": "https://arxiv.org/abs/2608.16884",
+          "major": true,
+          "model": "AlphaEvolve",
+          "people": [
+            "Emilien Dupont"
+          ]
+        },
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "首发证明复数域上界",
+          "detail": "对复数域算术运算的上界降至 2.25。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/107.md",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722"
+        },
+        {
+          "date": "2026-11-24",
+          "kind": "首解",
+          "title": "所有域的上下界相合",
+          "detail": "全域算术电路中精确指数为 9/4。Lean 的已证内容含允许除法不改变方阵指数；逐个 n 的非标量门数常数项更强结论仅见文稿。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/379.md",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型",
+          "batch": "openai-nov24"
+        }
+      ],
+      "formula": "\\omega(F)=\\inf\\{\\tau:T_F(n)=O(n^\\tau)\\}",
+      "bounds": [
+        {
+          "date": "1969",
+          "lower": 2,
+          "upper": 2.807354922057604,
+          "label": "Strassen 的七次乘法",
+          "source": "https://doi.org/10.1007/BF02165411"
+        },
+        {
+          "date": "1987",
+          "lower": 2,
+          "upper": 2.376,
+          "label": "Coppersmith–Winograd 的算术级数构造",
+          "source": "https://doi.org/10.1145/28395.28396"
+        },
+        {
+          "date": "2014",
+          "lower": 2,
+          "upper": 2.3728639,
+          "label": "Le Gall 的张量幂方法",
+          "source": "https://arxiv.org/abs/1401.7714"
+        },
+        {
+          "date": "2020",
+          "lower": 2,
+          "upper": 2.37286,
+          "label": "Alman 与 Vassilevska Williams 精化激光方法",
+          "source": "https://arxiv.org/abs/2010.05846"
+        },
+        {
+          "date": "2022",
+          "lower": 2,
+          "upper": 2.37188,
+          "label": "Duan、Wu 与 Zhou 的非对称哈希方法",
+          "source": "https://arxiv.org/abs/2210.10173v1"
+        },
+        {
+          "date": "2024-04-25",
+          "lower": 2,
+          "upper": 2.371339,
+          "label": "Alman 等，严格上界",
+          "source": "https://arxiv.org/abs/2404.16349v1"
+        },
+        {
+          "date": "2026-08-17",
+          "lower": 2,
+          "upper": 2.371177,
+          "label": "Dupont 等与 AlphaEvolve，严格上界",
+          "source": "https://arxiv.org/abs/2608.16884"
+        },
+        {
+          "date": "2026-10-06",
+          "lower": 2,
+          "upper": 2.25,
+          "label": "首发证明复数域上界",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/107.md"
+        },
+        {
+          "date": "2026-11-24",
+          "lower": 2.25,
+          "upper": 2.25,
+          "label": "所有域的上下界相合",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        }
+      ]
+    },
+    {
+      "id": "vp-vnp",
+      "zh": "VP 与 VNP 的分离",
+      "en": "Valiant's VP versus VNP problem",
+      "field": "理论计算机科学",
+      "sub": "代数复杂性",
+      "since": "1979",
+      "proposer": "Leslie Valiant",
+      "summary": "把高效算术电路可计算的多项式族，与允许对多项式个布尔变量求和的多项式族比较。布尔判定问题 P 与 NP 使用另一种计算模型。",
+      "statement": "对每个域 F，在变量数和总次数均多项式有界的多项式族上，非一致精确算术电路复杂性类 VP(F) 与 VNP(F) 是否不同？",
+      "aliases": [
+        "VP vs VNP",
+        "VP-VNP",
+        "Valiant"
+      ],
+      "tags": [
+        "计算复杂性"
+      ],
+      "sources": [
+        {
+          "label": "首发论文及精确分离说明",
+          "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026"
+        },
+        {
+          "label": "后续形式化的范围与特征限制",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "进展",
+          "title": "积和式的算术公式下界改进",
+          "detail": "permanent 公式规模得到 n⁴/log n 量级的下界。多项式规模仍未排除，故不能据此给精确 VP 与 VNP 的分离计数。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/Permanent.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1"
+        },
+        {
+          "date": "2026-11-23",
+          "kind": "首解",
+          "title": "任意域上精确算术电路类 VP 与 VNP 分离",
+          "detail": "作者记录 11 月 6 日获得结果，11 月 23 日公开手稿及精确分离的 Lean 证明。Hamiltonian cycle 多项式适用所有域，向 permanent 转移的下界排除特征二。",
+          "source": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        },
+        {
+          "date": "2026-11-24",
+          "kind": "修订",
+          "title": "新手稿加强电路下界并包含原分离",
+          "detail": "成果组 379 把分离纳入完整算术层级，原稿保留。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/379.md",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-nov24"
+        }
+      ],
+      "formula": "\\mathrm{VP}(F)\\ne\\mathrm{VNP}(F)",
+      "solvedAt": "2026-11-06"
+    },
+    {
+      "id": "abc-number-fields",
+      "zh": "数域上的 abc 猜想",
+      "en": "Number-field abc conjecture",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "since": "1985",
+      "proposer": "Joseph Oesterlé、David Masser（原始 abc）；数域推广",
+      "summary": "三项相加与乘法分解之间有何约束？控制高度的界会限制许多丢番图方程的解。",
+      "statement": "对次数 d 的数域 F 和 x∈F∖{0,1}，希望 h(x)≤(1+ε)(lrad(x)+log|D_F|/d)+C(d,ε)。lrad 对 x、1−x 出现的有限素处作归一化计数。",
+      "aliases": [
+        "Number-field abc conjecture",
+        "数域上的 abc 猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 AbcInequalityFields 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 AbcInequalityFields.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "effective-roth",
+      "zh": "有效 Roth 定理",
+      "en": "Effective Roth theorem",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "since": "1955",
+      "proposer": "Klaus Roth（定性定理）；有效化问题",
+      "summary": "Roth 的定理说明格外好的有理逼近只有有限多个。有效版本要指出应该搜到多大的分母才可以停。",
+      "statement": "设 α 为不可约整系数多项式 f 的实根，次数至少 2。给定 n≥0，显式计算阈值，使超过阈值的一切正分母 q 及整数 p 满足 |α−p/q|>q^(−2−1/(n+1))。",
+      "aliases": [
+        "Effective Roth theorem",
+        "有效 Roth 定理"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 EffectiveRoth 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 EffectiveRoth.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "effective-mordell",
+      "zh": "有效 Mordell 问题",
+      "en": "Effective Mordell conjecture",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "1983",
+      "proposer": "Gerd Faltings（定性定理）；高度界的有效化",
+      "summary": "高亏格曲线只有有限多个数域有理点。一个可算的高度界能把寻找全部点变成有限搜索。",
+      "statement": "对数域 K 上的几何不可约平面曲线，若归一化亏格至少 2，则从底域判别式与次数、方程次数和系数高度有效算出所有 K 点的坐标高度上界。",
+      "aliases": [
+        "Effective Mordell conjecture",
+        "有效 Mordell"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 EffectiveMordell 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 EffectiveMordell.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "vojta",
+      "zh": "Vojta 的截断高度不等式",
+      "en": "Truncated Vojta conjecture",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "1987",
+      "proposer": "Paul Vojta",
+      "summary": "统一式的高度不等式将多种丢番图逼近现象放在同一框架中；截断次数意味着每处素因子只计一次。",
+      "statement": "对光滑射影簇及简单正规交叉除子 D，比较典范高度、D 的高度、截断计数、ε 倍大除子的高度与有界次数点的对数根判别式。允许剔除一个真闭子集。",
+      "aliases": [
+        "Truncated Vojta conjecture",
+        "Vojta 的截断高度不等式"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 VojtaConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 VojtaConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "dedekind-erh",
+      "zh": "所有数域 Dedekind ζ 函数的扩展黎曼猜想",
+      "en": "Extended Riemann hypothesis for all number fields",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Dedekind ζ 函数的黎曼型猜想",
+      "summary": "从单个 ζ 函数推广到每个数域，控制素理想的分布。狄利克雷情形的验证范围较窄。",
+      "statement": "对每个数域 F，ζ_F 的任一临界带零点的实部均为 1/2。包括非伽罗瓦、非全实及非 CM 数域。",
+      "aliases": [
+        "Extended Riemann hypothesis for all number fields",
+        "所有数域 Dedekind ζ 函数的扩展黎曼猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 ExtendedRiemannHypothesis 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 ExtendedRiemannHypothesis.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "artin-holomorphy",
+      "zh": "Artin 全纯性猜想",
+      "en": "Artin holomorphy conjecture",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "1923",
+      "proposer": "Emil Artin",
+      "summary": "伽罗瓦表示记录素数在扩张中的行为。函数有无极点反映这些数据是否满足预期的解析结构。",
+      "statement": "数域有限 Galois 扩张的 Galois 群的非平凡不可约复表示所附 Artin L 函数应当延拓为整函数。",
+      "aliases": [
+        "Artin holomorphy conjecture",
+        "Artin 全纯性猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 ArtinHolomorphy 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 ArtinHolomorphy.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "dedekind-quotient",
+      "zh": "Dedekind ζ 函数商的整性",
+      "en": "Dedekind zeta quotient conjecture",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Richard Dedekind",
+      "summary": "整性意味着底域 ζ 函数的零点在扩域中保留足够重数。",
+      "statement": "对任意有限数域扩张 K/k，ζ_K(s)/ζ_k(s) 是否延拓为整个复平面上的整函数？",
+      "aliases": [
+        "Dedekind zeta quotient conjecture",
+        "Dedekind ζ 函数商的整性"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 DedekindConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 DedekindConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "szpiro",
+      "zh": "椭圆曲线的 Szpiro 猜想",
+      "en": "Szpiro's discriminant conjecture",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "",
+      "proposer": "Lucien Szpiro",
+      "summary": "用坏约化的素处来控制椭圆曲线最小判别式的大小。",
+      "statement": "对固定数域上的椭圆曲线，最小判别式的范数至多为导子范数的 6+ε 次幂乘只依赖底域与 ε 的常数。",
+      "aliases": [
+        "Szpiro's discriminant conjecture",
+        "椭圆曲线的 Szpiro 猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 SzpiroConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 SzpiroConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "bombieri-lang",
+      "zh": "一般型簇的 Bombieri–Lang 猜想",
+      "en": "Bombieri–Lang conjecture",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "",
+      "proposer": "Enrico Bombieri、Serge Lang",
+      "summary": "曲线上点的有限性推广到高维后，自然目标变成有理点不能处处稠密。",
+      "statement": "数域上正维一般型射影簇的有理点是否包含在真 Zariski 闭子集中？",
+      "aliases": [
+        "Bombieri–Lang conjecture",
+        "一般型簇的 Bombieri–Lang 猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 BombieriLangConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 BombieriLangConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "zilber-pink",
+      "zh": "混合 Shimura 簇的 Zilber–Pink 猜想",
+      "en": "Zilber–Pink conjecture for mixed Shimura varieties",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "",
+      "proposer": "Boris Zilber、Richard Pink",
+      "summary": "多个特殊条件同时成立的点或子簇，被称为意外相交。有限性描述这些交集为何稀少。",
+      "statement": "对混合 Shimura 簇中的不可约代数子簇 V，按照特殊闭包维数与自身维数之差定义缺陷，V 中最优子簇应该只有有限多个。",
+      "aliases": [
+        "Zilber–Pink conjecture for mixed Shimura varieties",
+        "混合 Shimura 簇的 Zilber–Pink 猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 ZilberPinkConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 ZilberPinkConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "skolem",
+      "zh": "整数线性递推的 Skolem 问题",
+      "en": "Skolem problem",
+      "field": "数论",
+      "sub": "计算数论",
+      "since": "",
+      "proposer": "Thoralf Skolem",
+      "summary": "即使能描述零点集合的一般形状，也未必能算出首个零点。作者公布的陈述包含显式搜索范围。",
+      "statement": "给定任意有限阶的整数常系数线性递推和整数初值，能否判定是否存在下标 n≥0 使 u(n)=0？",
+      "aliases": [
+        "Skolem problem",
+        "整数线性递推的 Skolem"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 SkolemProblem 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 SkolemProblem.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "serre-uniformity",
+      "zh": "Serre 模素数表示的一致满射问题",
+      "en": "Serre's uniformity problem",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "1972",
+      "proposer": "Jean-Pierre Serre",
+      "summary": "对每条曲线分别有一个阈值。问题要求所有曲线使用共同的阈值。",
+      "statement": "是否存在与椭圆曲线无关的 B，使每条 ℚ 上无复乘椭圆曲线对所有素数 p>B 的模 p 伽罗瓦表示像均为 GL₂(𝔽p)？",
+      "aliases": [
+        "Serre's uniformity problem",
+        "Serre 模素数表示的一致满射问题"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 SerreUniformityQuestion 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 SerreUniformityQuestion.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "uniform-mordell",
+      "zh": "数域曲线有理点数的纯亏格一致界",
+      "en": "Uniform bound for rational points on curves",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "",
+      "proposer": "Caporaso、Harris、Mazur 等的一致性问题",
+      "summary": "同样亏格的不同曲线，若都定义在固定次数的数域上，有理点能否同受一个上界约束？",
+      "statement": "是否存在只依赖亏格 g≥2 及 [K:ℚ] 的函数，使所有 K 上光滑射影曲线 C 都满足 #C(K)≤B(g,[K:ℚ])？",
+      "aliases": [
+        "Uniform bound for rational points on curves",
+        "数域曲线有理点数的纯亏格一致界"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 UniformMordellCount 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 UniformMordellCount.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "torsion-abelian",
+      "zh": "阿贝尔簇挠点的一致有界性",
+      "en": "Uniform boundedness of torsion on abelian varieties",
+      "field": "数论",
+      "sub": "算术几何",
+      "since": "",
+      "proposer": "阿贝尔簇的挠点一致有界问题",
+      "summary": "挠点相加有限次可回到原点。一致有界问的是一个覆盖同维数所有簇的共同限额。",
+      "statement": "固定维数 g 及数域次数 d，是否存在 B(g,d)，对所有相应阿贝尔簇 A/K 都有 #A(K)ₜₒᵣₛ≤B(g,d)？",
+      "aliases": [
+        "Uniform boundedness of torsion on abelian varieties",
+        "阿贝尔簇挠点的一致有界性"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 TorsionConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 TorsionConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "rational-polynomial-injection",
+      "zh": "从两个有理数到一个有理数的单射多项式",
+      "en": "Polynomial injection from the rational plane to the line",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "since": "",
+      "proposer": "Harvey Friedman",
+      "summary": "集合论上编码一对有理数并不困难；困难在于编码必须由一个二元多项式完成。",
+      "statement": "是否存在 f∈ℚ[X,Y]，使 f:ℚ²→ℚ 是单射？",
+      "aliases": [
+        "Polynomial injection from the rational plane to the line",
+        "从两个有理数到一个有理数的单射多项式"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 FueterPolyaExplicit 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 FueterPolyaExplicit.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ],
+      "existenceBy": "2026-12-07"
+    },
+    {
+      "id": "fueter-polya",
+      "zh": "Fueter–Pólya 配对多项式猜想",
+      "en": "Fueter–Pólya conjecture",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "since": "1923",
+      "proposer": "Rudolf Fueter、George Pólya",
+      "summary": "二次情形已知。高次多项式能否给出另一种无重无漏的编码，是此题的核心。",
+      "statement": "若实系数多项式将非负整数对双射到非负整数，是否必为两个 Cantor 配对多项式之一？",
+      "aliases": [
+        "Fueter–Pólya conjecture",
+        "Fueter–Pólya 配对多项式猜想"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 FueterPolyaConjecture 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 FueterPolyaConjecture.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "effective-subspace",
+      "zh": "Schmidt 子空间定理的有效高度界",
+      "en": "Effective subspace theorem",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "since": "1972",
+      "proposer": "Wolfgang Schmidt（原定理）；Schlickewei 的推广",
+      "summary": "控制例外子空间的数量和控制其方程的大小，是不同的有效性要求。",
+      "statement": "在数域上给定有限处集和每处线性无关的线性形式，子空间定理中的例外解可否用高度有可计算上界的有限多个真子空间覆盖？",
+      "aliases": [
+        "Effective subspace theorem",
+        "Schmidt 子空间定理的有效高度界"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "原始 Lean 陈述压缩包",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "公开 EffectiveSubspace 的 Lean 陈述",
+          "detail": "Alpöge 与未具名合作者大量使用 Claude。原包 EffectiveSubspace.lean 的最终定理以 sorry 占位，公开材料可核对目标和假设。",
+          "source": "https://alpo.ge/statements_only.tar.gz",
+          "major": true,
+          "model": "Claude（型号未公开）",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "batch": "alpoge-dec7"
+        }
+      ]
+    },
+    {
+      "id": "smooth-poincare-4",
+      "zh": "光滑四维庞加莱猜想",
+      "en": "Smooth four-dimensional Poincaré conjecture",
+      "field": "拓扑",
+      "sub": "微分拓扑",
+      "since": "",
+      "proposer": "四维光滑流形分类问题",
+      "summary": "两个流形可以在连续意义下一样，却不能通过处处光滑、且逆也光滑的坐标对应相认。四维球面正是这样的例子吗？",
+      "statement": "每个与标准 S⁴ 同胚的光滑闭四维流形是否与标准 S⁴ 微分同胚？",
+      "aliases": [
+        "SPC4",
+        "exotic 4-sphere",
+        "四维异球面"
+      ],
+      "tags": [
+        "几何拓扑与流形"
+      ],
+      "sources": [
+        {
+          "label": "成果组 381 的证明范围",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/381.md"
+        },
+        {
+          "label": "精确挑战命题",
+          "url": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-04",
+          "kind": "反例",
+          "title": "存在与标准 S⁴ 同胚但不微分同胚的光滑流形",
+          "detail": "Lean 构造综合环面填充与非阿贝尔单极子计数，直接排除微分同胚。这一证明与六篇手稿的路线有差别，也无需计算 Yamabe 不变量。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/381.md",
+          "major": true,
+          "state": "refuted",
+          "lead": "ai",
+          "model": "OpenAI 内部模型",
+          "batch": "openai-dec4"
+        }
+      ]
+    },
+    {
+      "id": "cohn-elkies-rate",
+      "zh": "高维球堆积线性规划的指数率",
+      "en": "Exponential rate of the Cohn–Elkies sphere packing LP",
+      "field": "几何",
+      "sub": "凸几何",
+      "since": "2020",
+      "proposer": "Afkhami-Jeddi、Cohn、Hartman、de Laat 与 Tajdini",
+      "summary": "线性规划把球堆积的几何问题化成一类函数优化；这种方法在高维究竟能有多强？",
+      "statement": "求 Cohn–Elkies 线性规划给出的最优堆积密度上界 LP_d 的 d 次方根极限。",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/SpherePacking.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "线性规划阈值确定为 √(e/(2π))",
+          "detail": "由此得到真实堆积密度的上界；真实密度是否达到阈值另有其题。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/SpherePacking.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "binary-code-rate",
+      "zh": "二元纠错码的渐近速率",
+      "en": "Asymptotic rate of binary error-correcting codes",
+      "field": "信息与工程数学",
+      "sub": "编码论",
+      "since": "",
+      "proposer": "编码理论的基本极值问题",
+      "summary": "码字若彼此离得更远，传输错误就更容易纠正，但可用的码字也可能更少。",
+      "statement": "给定相对 Hamming 距离 0<δ<1/2，确定长 n、最小距离至少 δn 的二元码的最大规模的渐近指数。",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/MetricCodes.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "进展",
+          "title": "固定相对距离下的指数上界改进",
+          "detail": "新方法同时改善二元码和球面码的上界，文章没有确定完整的最优速率函数。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/MetricCodes.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1"
+        }
+      ]
+    },
+    {
+      "id": "nonsofic",
+      "zh": "可数非 sofic 群的存在性",
+      "en": "Existence of a non-sofic group",
+      "field": "代数",
+      "sub": "群论",
+      "since": "",
+      "proposer": "Mikhael Gromov、Benjamin Weiss（有限近似问题）",
+      "summary": "用有限置换模拟无限群，要求有限片段的乘法和可区分性同时近似保持。",
+      "statement": "是否存在不能以有限置换群在归一化 Hamming 距离下局部渐近逼近的可数离散群？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/NonSoficGroup.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "构造出非 sofic 群",
+          "detail": "内部版 Astra 给出具体群及排除有限置换近似的论证，Lean 工程公开。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/NonSoficGroup.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "connes-rigidity",
+      "zh": "Connes 的群因子刚性猜想",
+      "en": "Connes rigidity for property (T) group factors",
+      "field": "分析",
+      "sub": "算子理论与算子代数",
+      "since": "",
+      "proposer": "Alain Connes",
+      "summary": "这个问题问的是从群的算子代数能否唯一恢复原群。",
+      "statement": "对可数 ICC 且具有 Kazhdan 性质 (T) 的离散群 G,H，群 von Neumann 代数 L(G)≅L(H) 是否强制 G≅H？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/ConnesRigidity.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "反例",
+          "title": "构造不同群对应同构因子",
+          "detail": "反例保留 ICC 与性质 (T)，而对应群 von Neumann 代数同构。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/ConnesRigidity.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "refuted",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "quantum-repetition",
+      "zh": "双人纠缠博弈的指数并行重复",
+      "en": "Exponential parallel repetition for entangled two-player games",
+      "field": "理论计算机科学",
+      "sub": "量子计算",
+      "since": "",
+      "proposer": "量子复杂性中的并行重复问题",
+      "summary": "允许两方跨局使用纠缠策略，失败概率的放大因而需要单独证明。",
+      "statement": "对任何有限双人非通信博弈，若纠缠值严格小于 1，则独立抽取 n 组问题并要求每局都赢，最优成功概率是否随 n 指数衰减？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/QuantumParallelRepetition.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "所有有限双人博弈获得指数衰减",
+          "detail": "公开形式化记录给出量子并行重复的目标及证明。衰减常数可依赖博弈。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/QuantumParallelRepetition.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "cvp-approx",
+      "zh": "最近格点的多项式因子近似难度",
+      "en": "Polynomial-factor hardness of the closest vector problem",
+      "field": "理论计算机科学",
+      "sub": "计算复杂性",
+      "since": "",
+      "proposer": "格计算复杂性中的近似问题",
+      "summary": "已知格子的一组生成向量和一个目标点，要求找到距离接近最优的格点。",
+      "statement": "对于 Euclidean 格最近向量问题，是否存在常数 c>0，使按格维数 n 的 n^c 因子近似在论文规定的归约模型下仍 NP-hard？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/GapCVP.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "最近向量近似难度达到多项式因子",
+          "detail": "论文给出多项式因子的困难性和与译码相关的推论，归约与参数以 GapCVP 定理为准。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/GapCVP.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "ehrhart-volume",
+      "zh": "Ehrhart 凸体体积猜想",
+      "en": "Ehrhart volume conjecture",
+      "field": "几何",
+      "sub": "凸几何",
+      "since": "",
+      "proposer": "Eugène Ehrhart",
+      "summary": "排除其他内部格点给大小设置限制，标准单纯形的平移缩放给出候选常数。",
+      "statement": "若 ℝⁿ 中的凸体重心是其唯一内部整点，体积是否至多为 (n+1)ⁿ/n!？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/EhrhartVolumeInequality.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "任意维数的精确最大体积得到证明",
+          "detail": "达到锐界的单纯形例子和一般上界一起确定最优值。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/EhrhartVolumeInequality.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "multicolor-triangle",
+      "zh": "多色三角形 Ramsey 数的超指数增长",
+      "en": "Superexponential growth of multicolor triangle Ramsey numbers",
+      "field": "组合数学",
+      "sub": "拉姆齐理论",
+      "since": "",
+      "proposer": "Paul Erdős（问题 183）",
+      "summary": "允许更多颜色时，最大无单色三角形构造能否超越任何固定底数的指数增长？",
+      "statement": "设 R_r(3) 为所有 r 色完全图边染色必有单色三角形的最小阶，问 R_r(3)^(1/r) 是否无界？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/MulticolorTriangleRamsey.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "首解",
+          "title": "递归染色给出超指数下界",
+          "detail": "Lean 证书针对多色三角形 Ramsey 数增长，未给出一般精确数值。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/MulticolorTriangleRamsey.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "extremal-compactness",
+      "zh": "极值图的修正紧性猜想",
+      "en": "Corrected Erdős–Simonovits compactness conjecture",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "since": "1982",
+      "proposer": "Paul Erdős、Miklós Simonovits",
+      "summary": "同时禁止几个图，比单独禁止最严格的一个图，能否多省下一个幂次的边？",
+      "statement": "给定非空有限禁图族，其中每图均含圈，是否有一成员 H 满足 ex(n,H)≤C·ex(n,族) 对充分大的 n 成立？",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/CompactnessAndDegeneracy.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "反例",
+          "title": "含圈的连通二分禁图族给出反例",
+          "detail": "构造族的极值数至多为 O(n^(4/3−1/48))，每个成员的极值数却至少为 Ω(n^(4/3))。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/CompactnessAndDegeneracy.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "refuted",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "bipartite-degeneracy",
+      "zh": "二分退化图的极值数猜想",
+      "en": "Erdős degeneracy conjecture for bipartite graphs",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "since": "1967",
+      "proposer": "Paul Erdős",
+      "summary": "把禁图的稀疏结构，换算成大图能够容许的边数。",
+      "statement": "对每个固定二分 r-退化图 H，是否 ex(n,H)=O(n^(2−1/r))？r-退化指每个非空子图有度数至多 r 的顶点。",
+      "aliases": [],
+      "tags": [],
+      "sources": [
+        {
+          "label": "十项成果与研究分工",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/"
+        },
+        {
+          "label": "原始论文",
+          "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+        },
+        {
+          "label": "对应 Lean 工程",
+          "url": "https://github.com/openai/ten-proofs/blob/main/CompactnessAndDegeneracy.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-08-01",
+          "kind": "反例",
+          "title": "r=2 的固定连通二分图推翻上界",
+          "detail": "出现 ex(n,H)≥c n^(3/2+ε) 的固定图，ε>0。",
+          "source": "https://github.com/openai/ten-proofs/blob/main/CompactnessAndDegeneracy.lean",
+          "major": true,
+          "model": "Astra（OpenAI 内部版本）",
+          "batch": "openai-aug1",
+          "state": "refuted",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "strongly-polynomial-lp",
+      "zh": "强多项式时间线性规划",
+      "en": "Strongly polynomial linear programming",
+      "field": "最优化与运筹",
+      "sub": "连续与凸优化",
+      "since": "1998",
+      "proposer": "Stephen Smale（第九问题）",
+      "summary": "常见线性规划算法的运行时间会受输入数值的位数影响，这里追问算术操作数能否只由问题的行列数控制。",
+      "statement": "对于有理数据的线性规划，存在确定性算法，算术指令数由约束数和变量数的多项式控制，且中间数的位长是输入位长的多项式。",
+      "aliases": [],
+      "tags": [
+        "凸几何",
+        "算法设计与分析"
+      ],
+      "sources": [
+        {
+          "label": "家族 380 目标与证明范围",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/380.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "首解",
+          "title": "有理 RAM 模型的可行性与优化算法通过形式化",
+          "detail": "算法可返回原对偶最优解、不可行证书或无界射线。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/380.md",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "lead": "ai",
+          "state": "solved",
+          "batch": "openai-nov24"
+        }
+      ]
+    },
+    {
+      "id": "polynomial-hirsch",
+      "zh": "多面体边图的多项式 Hirsch 猜想",
+      "en": "Polynomial Hirsch conjecture",
+      "field": "最优化与运筹",
+      "sub": "离散与组合优化",
+      "since": "",
+      "proposer": "多项式版 Hirsch 猜想",
+      "summary": "沿凸多面体的棱从一个顶点走到另一个顶点，最短路径是否总有一个关于面数的多项式上界？",
+      "statement": "是否存在固定多项式 P，使具有 n 个刻面的有界多面体的边图直径至多 P(n)？",
+      "aliases": [],
+      "tags": [
+        "凸几何",
+        "算法设计与分析"
+      ],
+      "sources": [
+        {
+          "label": "家族 380 目标与证明范围",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/380.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "反例",
+          "title": "有界简单有理多面体的直径可以超多项式",
+          "detail": "对充分大的刻面数 n，有维数次多项式增长的反例族，直径最终超过任一固定多项式。",
+          "source": "https://github.com/openai/math/blob/main/lean/docs/380.md",
+          "major": true,
+          "model": "OpenAI 内部模型",
+          "lead": "ai",
+          "state": "refuted",
+          "batch": "openai-nov24"
+        }
+      ]
+    },
+    {
+      "id": "kissing-11",
+      "zh": "十一维接吻数",
+      "en": "Kissing number in dimension eleven",
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "since": "",
+      "proposer": "",
+      "summary": "最多能有多少个互不重叠的等半径球，同时接触一个等大的中心球？这里固定维数为 11。",
+      "statement": "求 ℝ¹¹ 中中心共球面、两两夹角至少 60° 的单位向量集的最大基数。",
+      "aliases": [
+        "K(11)",
+        "kissing number"
+      ],
+      "tags": [
+        "球面码",
+        "编码论"
+      ],
+      "sources": [
+        {
+          "label": "AlphaEvolve 的构造",
+          "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+        },
+        {
+          "label": "Henry Cohn 的各维记录",
+          "url": "https://cohn.mit.edu/kissing-numbers/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2025-05-14",
+          "kind": "进展",
+          "title": "十一维构造达到 593 个接触球",
+          "detail": "AlphaEvolve 找到可验证的 593 点配置，使当次下界由 592 提高至 593。精确接吻数仍需上界与之相合。",
+          "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+          "major": true,
+          "model": "AlphaEvolve",
+          "batch": "alphaevolve"
+        }
+      ]
+    },
+    {
+      "id": "erdos-654",
+      "zh": "无四点共圆点集的固定点距离数",
+      "en": "Pinned distances with no four concyclic points",
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "since": "1997",
+      "proposer": "Paul Erdős",
+      "summary": "从平面点集中选一个观察点，不同距离的个数能否接近点数？改变一般位置假设会改变答案。",
+      "statement": "任给 ε>0，是否所有充分大的无四点共圆 n 点集都有一点到其余点产生超过 (1−ε)n 个不同距离？",
+      "aliases": [
+        "Erdős 654",
+        "Erdos #654"
+      ],
+      "tags": [
+        "极值组合"
+      ],
+      "sources": [
+        {
+          "label": "Feng 等研究论文",
+          "url": "https://arxiv.org/html/2601.22401v3"
+        },
+        {
+          "label": "不同版本及形式化入口",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/654.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-01-29",
+          "kind": "反例",
+          "title": "坐标轴上的点集推翻近满距离数断言",
+          "detail": "对每个 m≥10 可取 n=4m 个点，使每点见到少于 3n/4 个距离。反例有共线点，并不处理额外要求无三点共线的版本。",
+          "source": "https://arxiv.org/html/2601.22401v3",
+          "major": true,
+          "lead": "ai",
+          "state": "refuted",
+          "model": "Gemini Deep Think · Aletheia",
+          "batch": "aletheia"
+        }
+      ]
+    },
+    {
+      "id": "erdos-152",
+      "zh": "Sidon 集和集中的孤立点",
+      "en": "Isolated sums in Sidon sets",
+      "field": "组合数学",
+      "sub": "加法组合",
+      "since": "1994",
+      "proposer": "Paul Erdős 等",
+      "summary": "Sidon 集的不同无序数对有不同的和。越来越大的 Sidon 集，其和集能一直紧密相邻吗？",
+      "statement": "设 I(A+A) 数和集中两侧相邻整数均不在和集的元素。问 n 元自然数 Sidon 集中，I(A+A) 的最小值是否趋于无穷。",
+      "aliases": [
+        "Erdos 152",
+        "Erdős #152"
+      ],
+      "tags": [
+        "组合数论"
+      ],
+      "sources": [
+        {
+          "label": "原文中的定理与自然语言证明",
+          "url": "https://arxiv.org/html/2605.22763v2"
+        },
+        {
+          "label": "确切的 Lean 证明",
+          "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_152.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-05-21",
+          "kind": "首解",
+          "title": "孤立和的个数有二次下界",
+          "detail": "AlphaProof Nexus 证明 16 I(A+A) ≥ n²−100n−16。团队公开了经过 Lean 检验的完整证明。",
+          "source": "https://arxiv.org/html/2605.22763v2",
+          "major": true,
+          "lead": "ai",
+          "state": "solved",
+          "model": "AlphaProof Nexus",
+          "batch": "alphaproof-nexus"
+        }
+      ]
+    },
+    {
+      "id": "primitive-set",
+      "zh": "Erdős 本原集猜想",
+      "en": "Erdős primitive set conjecture",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "1986",
+      "proposer": "Paul Erdős",
+      "summary": "本原整数集内没有一个数整除另一个数。素数集是最自然的例子，它是否使一种带权和最大？",
+      "statement": "若 A⊂{2,3,…} 为本原集，则 ∑ₐ∈A 1/(a log a) 不超过所有素数 p 的相应和。",
+      "aliases": [
+        "本原集",
+        "Erdos 164",
+        "Erdős #164"
+      ],
+      "tags": [
+        "组合数论"
+      ],
+      "sources": [
+        {
+          "label": "Lichtman 的首个证明",
+          "url": "https://arxiv.org/abs/2202.02384"
+        },
+        {
+          "label": "利用 von Mangoldt 链的短证",
+          "url": "https://arxiv.org/abs/2605.00301"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-02-04",
+          "kind": "首解",
+          "title": "Lichtman 证明素数集取得上界",
+          "detail": "Jared Duker Lichtman 的预印本证明全部本原集的上界，并在后续版本中更新论证。",
+          "source": "https://arxiv.org/abs/2202.02384",
+          "major": true,
+          "state": "solved",
+          "lead": "human",
+          "people": [
+            "Jared Duker Lichtman"
+          ]
+        },
+        {
+          "date": "2026-05-01",
+          "kind": "新证明",
+          "title": "模型提示的 Markov 链导出新短证",
+          "detail": "GPT-5.4 Pro 的输出启发 von Mangoldt 加权链。Alexeev、Barreto、Li、Lichtman、Price、Shah、Tang 与 Tao 发展这一方法，给已解的 #164 新短证。",
+          "source": "https://arxiv.org/abs/2605.00301",
+          "major": true,
+          "model": "GPT-5.4 Pro",
+          "people": [
+            "Boris Alexeev",
+            "Kevin Barreto",
+            "Yanyang Li",
+            "Jared Duker Lichtman",
+            "Liam Price",
+            "Jibran Iqbal Shah",
+            "Quanyu Tang",
+            "Terence Tao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zeta-sixth-moment",
+      "zh": "ζ 函数在临界线上的六阶矩",
+      "en": "Sixth moment of the Riemann zeta function",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Keating、Snaith 等（矩猜想）",
+      "summary": "确定 ζ(1/2+it) 的六次绝对矩在 [0,T] 上积分的首项常数，预期为 42c₃ T(log T)⁹。",
+      "statement": "确定 ζ(1/2+it) 的六次绝对矩在 [0,T] 上积分的首项常数，预期为 42c₃ T(log T)⁹。",
+      "aliases": [
+        "Sixth moment of the Riemann zeta function"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/zeta-sixth-moment/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "六阶矩归一化下极限从 41.008 提高到 41.6406，预测值为 42",
+          "detail": "六阶矩归一化下极限从 41.008 提高到 41.6406，预测值为 42。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/zeta-sixth-moment/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "chowla-nonvanishing",
+      "zh": "二次狄利克雷 L 函数的中心非消失",
+      "en": "Chowla nonvanishing conjecture",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Sarvadaman Chowla",
+      "summary": "对基本判别式 d 给出的实本原二次特征 χ_d，是否 L(1/2,χ_d) 始终非零？",
+      "statement": "对基本判别式 d 给出的实本原二次特征 χ_d，是否 L(1/2,χ_d) 始终非零？",
+      "aliases": [
+        "Chowla nonvanishing conjecture"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/chowla-nonvanishing/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "证明非消失比例超过 94.53419890%，数值证书经 Lean 核查",
+          "detail": "证明非消失比例超过 94.53419890%，数值证书经 Lean 核查。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/chowla-nonvanishing/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "legendre",
+      "zh": "相邻平方间的素数",
+      "en": "Legendre's conjecture",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Adrien-Marie Legendre",
+      "summary": "每个正整数 n 的两个平方数 n²、(n+1)² 之间是否总有素数？",
+      "statement": "每个正整数 n 的两个平方数 n²、(n+1)² 之间是否总有素数？",
+      "aliases": [
+        "Legendre's conjecture"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/legendre/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "证明连续 11/5 次幂之间有素数；相邻平方的原问题经计算检查至 m≤10¹⁴",
+          "detail": "证明连续 11/5 次幂之间有素数；相邻平方的原问题经计算检查至 m≤10¹⁴。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/legendre/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "least-prime-ap",
+      "zh": "算术级数的最小素数",
+      "en": "Least prime in an arithmetic progression",
+      "field": "数论",
+      "sub": "解析数论",
+      "since": "",
+      "proposer": "Linnik 等的最小素数问题",
+      "summary": "对与 n 互素的剩余类 a，研究该类最小素数对模 n 的最优一致幂次界。",
+      "statement": "对与 n 互素的剩余类 a，研究该类最小素数对模 n 的最优一致幂次界。",
+      "aliases": [
+        "Least prime in an arithmetic progression"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/least-prime-ap/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "对超过 58.7% 的模数 n，每个既约剩余类都有低于 C n^(2−δ) 的素数，其中 δ>0",
+          "detail": "对超过 58.7% 的模数 n，每个既约剩余类都有低于 C n^(2−δ) 的素数，其中 δ>0。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/least-prime-ap/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "hadwiger-nelson",
+      "zh": "平面单位距离图的色数",
+      "en": "Hadwiger–Nelson problem",
+      "field": "组合数学",
+      "sub": "图论",
+      "since": "1950",
+      "proposer": "Edward Nelson",
+      "summary": "给欧氏平面上的所有点着色，并要求相距一个单位的点异色，最少多少种颜色足够？",
+      "statement": "给欧氏平面上的所有点着色，并要求相距一个单位的点异色，最少多少种颜色足够？",
+      "aliases": [
+        "Hadwiger–Nelson problem"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/hadwiger-nelson/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "不超过 10,689 个顶点或 245,510 条边的单位距离图可六染色",
+          "detail": "不超过 10,689 个顶点或 245,510 条边的单位距离图可六染色。有限规模阈值没有确定全平面色数。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/hadwiger-nelson/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "seven-cycle-five",
+      "zh": "七圈图的 Shannon 容量",
+      "en": "Shannon capacity of the seven-cycle",
+      "field": "信息与工程数学",
+      "sub": "信息论",
+      "since": "1956",
+      "proposer": "Claude Shannon（图容量）",
+      "summary": "求七圈图强幂独立数的根极限 Θ(C₇)=sup_k α(C₇^⊠k)^(1/k)。",
+      "statement": "求七圈图强幂独立数的根极限 Θ(C₇)=sup_k α(C₇^⊠k)^(1/k)。",
+      "aliases": [
+        "Shannon capacity of the seven-cycle"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/seven-cycle-five/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "四次与五次强幂的独立数上界分别降至 112、392，两个有限次估计都有 Lean 证明",
+          "detail": "四次与五次强幂的独立数上界分别降至 112、392，两个有限次估计都有 Lean 证明。 GPT-6.2 Astra 完成主要论证，Fable 5.2 提出替代路径、质疑和复核。",
+          "source": "https://charlesponeill.com/maths-releases/seven-cycle-five/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "Fable 5.2"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "cube-packing",
+      "zh": "奇边长三维环面中的立方体装填",
+      "en": "Packing side-two cubes on the discrete three-torus",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "since": "1971",
+      "proposer": "Baumert 等",
+      "summary": "在 (ℤ/Nℤ)³ 中放置轴平行的边长二离散立方体且彼此不交。求 N=4m+1≡5 (mod 8) 时的最大个数。",
+      "statement": "在 (ℤ/Nℤ)³ 中放置轴平行的边长二离散立方体且彼此不交。求 N=4m+1≡5 (mod 8) 时的最大个数。",
+      "aliases": [
+        "Packing side-two cubes on the discrete three-torus"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/cube-packing/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "进展",
+          "title": "对这个同余类得到精确公式 N(mN−1)/2，解除以前对 N 或 m 为素数的限制",
+          "detail": "对这个同余类得到精确公式 N(mN−1)/2，解除以前对 N 或 m 为素数的限制。 GPT-6.2 Astra 与 GPT-6.2 Sol 开发论证和程序。",
+          "source": "https://charlesponeill.com/maths-releases/cube-packing/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra",
+            "GPT-6.2 Sol"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "conjugate-generation",
+      "zh": "共轭元对生成的子群能否保留全部素因子",
+      "en": "Conjugate generators realizing a finite group's prime spectrum",
+      "field": "代数",
+      "sub": "群论",
+      "since": "",
+      "proposer": "Pavel Shumyatsky（Kourovka Notebook 17.125）",
+      "summary": "每个有限群 G 是否存在共轭元素 a、b，使子群 ⟨a,b⟩ 的阶具有与 |G| 完全相同的素因子？",
+      "statement": "每个有限群 G 是否存在共轭元素 a、b，使子群 ⟨a,b⟩ 的阶具有与 |G| 完全相同的素因子？",
+      "aliases": [
+        "Conjugate generators realizing a finite group's prime spectrum"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/conjugate-generation/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "进展",
+          "title": "作者从四个已有定理推出肯定结论，Lean 核查其中的推演",
+          "detail": "作者从四个已有定理推出肯定结论，Lean 核查其中的推演。 GPT-6.2 Astra 开发构造或论证，O’Neill 指导并复核。",
+          "source": "https://charlesponeill.com/maths-releases/conjugate-generation/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "hadamard-4792",
+      "zh": "Hadamard 矩阵的阶数",
+      "en": "Hadamard matrix conjecture",
+      "field": "组合数学",
+      "sub": "组合设计",
+      "since": "",
+      "proposer": "Jacques Hadamard；Paley 提出一般存在性问题",
+      "summary": "对每个正整数 m，是否都有 4m 阶 ±1 矩阵 H 满足 HHᵀ=4m I？",
+      "statement": "对每个正整数 m，是否都有 4m 阶 ±1 矩阵 H 满足 HHᵀ=4m I？",
+      "aliases": [
+        "Hadamard matrix conjecture"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/hadamard-4792/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "进展",
+          "title": "给出阶 4792=8×599 的矩阵，三个独立程序验证 HHᵀ=4792I",
+          "detail": "给出阶 4792=8×599 的矩阵，三个独立程序验证 HHᵀ=4792I。2396 阶仍是另一项参数。 GPT-6.2 Astra 开发构造或论证，O’Neill 指导并复核。",
+          "source": "https://charlesponeill.com/maths-releases/hadamard-4792/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "quadratic-differences",
+      "zh": "四色二次 van der Waerden 数的最佳常数",
+      "en": "Optimal constant for four-colour quadratic van der Waerden numbers",
+      "field": "组合数学",
+      "sub": "拉姆齐理论",
+      "since": "",
+      "proposer": "Kumthekar、Gasarch、Regli、Whitehouse",
+      "summary": "在题设多项式差型 p(x)=ex²+fx 的四色 van der Waerden 数上界中，确定线性控制系数的最优统一常数 C₄。",
+      "statement": "在题设多项式差型 p(x)=ex²+fx 的四色 van der Waerden 数上界中，确定线性控制系数的最优统一常数 C₄。",
+      "aliases": [
+        "Optimal constant for four-colour quadratic van der Waerden numbers"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/quadratic-differences/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "首解",
+          "title": "原界 57≤C₄≤64 收紧为 C₄=57，有限计算部分附 DRAT 证书",
+          "detail": "原界 57≤C₄≤64 收紧为 C₄=57，有限计算部分附 DRAT 证书。 GPT-6.2 Astra 开发构造或论证，O’Neill 指导并复核。",
+          "source": "https://charlesponeill.com/maths-releases/quadratic-differences/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ]
+    },
+    {
+      "id": "circular-index-denominators",
+      "zh": "圆边色数上半区间中的分母",
+      "en": "Denominators in the upper half of the circular chromatic index",
+      "field": "组合数学",
+      "sub": "图论",
+      "since": "",
+      "proposer": "Mazák、Zrubák",
+      "summary": "每个 q>2 是否能作为某个连通正则简单图的圆边色数在 (Δ+1/2,Δ+1) 内的既约分母？",
+      "statement": "每个 q>2 是否能作为某个连通正则简单图的圆边色数在 (Δ+1/2,Δ+1) 内的既约分母？",
+      "aliases": [
+        "Denominators in the upper half of the circular chromatic index"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/circular-index-denominators/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "进展",
+          "title": "作者对每个 q>2 构造 6 或 9 正则的例子；若干计算步骤与证书公开",
+          "detail": "作者对每个 q>2 构造 6 或 9 正则的例子；若干计算步骤与证书公开。 GPT-6.2 Astra 开发构造或论证，O’Neill 指导并复核。",
+          "source": "https://charlesponeill.com/maths-releases/circular-index-denominators/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra"
+          ],
+          "people": [
+            "Charles O'Neill",
+            "Max Kirkby"
+          ],
+          "batch": "oneill-kirkby"
+        }
+      ]
+    },
+    {
+      "id": "promislow-units",
+      "zh": "整数群环的单位猜想",
+      "en": "Integral group ring unit conjecture",
+      "field": "代数",
+      "sub": "环与结合代数",
+      "since": "1940",
+      "proposer": "Graham Higman",
+      "summary": "对每个无挠群 G，整数群环 ℤ[G] 的每个可逆元是否都是 ±g？",
+      "statement": "对每个无挠群 G，整数群环 ℤ[G] 的每个可逆元是否都是 ±g？",
+      "aliases": [
+        "Integral group ring unit conjecture"
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "作者的论文、证书与分工说明",
+          "url": "https://charlesponeill.com/maths-releases/promislow-units/"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-27",
+          "kind": "反例",
+          "title": "给出无挠 Promislow 群的整数群环中的非平凡可逆元及其逆",
+          "detail": "给出无挠 Promislow 群的整数群环中的非平凡可逆元及其逆。作者提供独立程序并以 Lean 检查整性与非平凡性。 GPT-6.2 Astra 开发构造或论证，O’Neill 指导并复核。",
+          "source": "https://charlesponeill.com/maths-releases/promislow-units/",
+          "major": true,
+          "model": "GPT-6.2 Astra",
+          "models": [
+            "GPT-6.2 Astra"
+          ],
+          "people": [
+            "Charles O'Neill"
+          ],
+          "batch": "oneill-kirkby",
+          "state": "refuted",
+          "lead": "ai"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "dirichlet-grh",
+      "to": "rh",
+      "type": "蕴含（取模 1 的平凡特征）",
+      "source": "https://math.mit.edu/~drew/grh/",
+      "date": "2026-11-20"
+    },
+    {
+      "from": "unit-distance-extremal",
+      "to": "unit-distance",
+      "type": "最优指数确定后可判定猜想",
+      "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "date": "2026-05-20"
+    },
+    {
+      "from": "kakeya-maximal",
+      "to": "kakeya",
+      "type": "极大函数估计蕴含维数结论",
+      "source": "https://github.com/openai/math/blob/main/lean/docs/079.md",
+      "date": "2026-10-26"
+    },
+    {
+      "from": "effective-mordell",
+      "to": "mordell",
+      "type": "显式高度界蕴含有理点有限",
+      "source": "https://alpo.ge/statements_only.tar.gz",
+      "date": "2026-12-07"
+    },
+    {
+      "from": "dedekind-erh",
+      "to": "rh",
+      "type": "取底域 ℚ 得到经典 RH",
+      "source": "https://alpo.ge/statements_only.tar.gz",
+      "date": "2026-12-07"
+    }
+  ],
+  "batches": [
+    {
+      "id": "alpoge-dec7",
+      "title": "Alpöge 与合作者公布数论结果",
+      "date": "2026-12-07",
+      "summary": "Alpöge 与一位未具名合作者大量使用 Claude，公开 41 个 Lean 文件。逐文件核对显示，目标证明均以 sorry 占位，若干文件表述同一数学问题的不同强度。",
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "files": 41,
+      "archive": "https://alpo.ge/statements_only.tar.gz"
+    },
+    {
+      "id": "openai-dec4",
+      "title": "光滑四维球面与异球面",
+      "date": "2026-12-04",
+      "summary": "成果组 381 的六篇手稿。完整 Lean 验证覆盖光滑四维庞加莱猜想的反例。",
+      "url": "https://github.com/openai/math/blob/main/lean/docs/381.md"
+    },
+    {
+      "id": "openai-722",
+      "title": "OpenAI 首发 722 篇手稿",
+      "date": "2026-10-06",
+      "summary": "首发 722 篇，分属 372 个成果组。问题以稳定 ID 去重；手稿、成果组与题目分别计数。",
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "manuscripts": 722,
+      "families": 372
+    },
+    {
+      "id": "openai-nov24",
+      "title": "张量几何与线性规划的九篇手稿",
+      "date": "2026-11-24",
+      "summary": "成果组 379 的七篇与成果组 380 的两篇分别处理算术复杂性、组合学、线性规划和多面体图。相关结论有不同的条件与形式化范围。",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "manuscripts": 9,
+      "families": 2
+    },
+    {
+      "id": "openai-aug1",
+      "title": "OpenAI 八月十项数学与理论计算机成果",
+      "date": "2026-08-01",
+      "summary": "内部版 Astra 完成主要论证，团队整理手稿并发布 Lean 证书。十个研究主题中既有突破原猜想的反例，也有仍留上下界差距的估计。",
+      "url": "https://openai.com/index/ten-advances-in-mathematics/",
+      "groups": 10
+    },
+    {
+      "id": "alphaevolve",
+      "title": "AlphaEvolve 的数学构造与算法",
+      "date": "2025-05-14",
+      "summary": "Google DeepMind 的演化搜索以自动评估检验候选构造。11 维接吻数新下界、4×4 复矩阵乘法算法等有各自的目标与尺度。",
+      "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "id": "aletheia",
+      "title": "Aletheia 筛查七百道 Erdős 问题",
+      "date": "2026-01-29",
+      "summary": "首版预印本筛查题库中 700 条标为开放的记录。作者在 2 月 5 日修订中把 #935 归为独立重获已有解，汇总为 5 项看似新解和 8 项对应既有文献；其中有子问或附条件结论。",
+      "url": "https://arxiv.org/abs/2601.22401",
+      "attempted": 700,
+      "revisionDate": "2026-02-05"
+    },
+    {
+      "id": "alphaproof-nexus",
+      "title": "AlphaProof Nexus 的 Erdős 与 OEIS 验证",
+      "date": "2026-05-21",
+      "summary": "团队统计尝试 353 个 Erdős 形式化目标，通过 9 个；尝试 492 个 OEIS 目标，通过 44 个。Erdős 的 #12 和 #741 各含两项，9 个目标涉及 7 个原题编号。",
+      "url": "https://arxiv.org/abs/2605.22763",
+      "erdos": {
+        "attempted": 353,
+        "proved": 9,
+        "numbers": 7
+      },
+      "oeis": {
+        "attempted": 492,
+        "proved": 44
+      },
+      "proofs": "https://github.com/google-deepmind/alphaproof-nexus-results"
+    },
+    {
+      "id": "oneill-kirkby",
+      "title": "O’Neill、Kirkby 与 Astra 等的十二篇论文",
+      "date": "2026-11-24",
+      "summary": "十二篇依各自的首发日陆续公开。成果包括数论上下界、图着色阈值和可复核的构造；Astra、Fable 以及人类参与者的角色因论文而异。",
+      "url": "https://charlesponeill.com/maths-releases/",
+      "manuscripts": 12,
+      "endDate": "2026-11-27"
+    }
+  ]
+}

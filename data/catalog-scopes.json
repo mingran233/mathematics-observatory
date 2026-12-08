@@ -1,0 +1,3107 @@
+{
+ "003": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/003.md",
+  "targets": [
+   {
+    "title": "Riemann zeta $7/8$ bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QuasiRiemannHypothesis.lean"
+   },
+   {
+    "title": "Dirichlet $L$-function $7/8$ bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DirichletSevenEighths.lean"
+   },
+   {
+    "title": "Finite-order Hecke $L$-function $7/8$ bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HeckeSevenEighths.lean"
+   },
+   {
+    "title": "Uniform real-zero gap",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SiegelZeros.lean"
+   }
+  ]
+ },
+ "005": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/005.md",
+  "targets": [
+   {
+    "title": "Irrationality of Catalan's constant",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Catalan.lean"
+   }
+  ]
+ },
+ "007": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/007.md",
+  "targets": [
+   {
+    "title": "Ordinary Elliott cancellation under uniform nonpretentiousness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OrdinaryElliott.lean"
+   },
+   {
+    "title": "Ordinary Liouville and multiplicative two-point correlations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OrdinaryTwoPointCorrelations.lean"
+   }
+  ]
+ },
+ "008": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/008.md",
+  "targets": [
+   {
+    "title": "Deligne–Drinfeld main statement",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DeligneDrinfeld.lean"
+   }
+  ]
+ },
+ "009": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/009.md",
+  "targets": [
+   {
+    "title": "Injectivity of Bogomolov–Pop reconstruction modulo the stated ambiguities",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BogomolovPopInjectivity.lean"
+   }
+  ]
+ },
+ "012": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/012.md",
+  "targets": [
+   {
+    "title": "Joint Dickman law and equal ordering densities for consecutive integers",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/JointDickman.lean"
+   }
+  ]
+ },
+ "013": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/013.md",
+  "targets": [
+   {
+    "title": "Ostmann's inverse Goldbach theorem and the infinite-summands case",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OstmannComplete.lean"
+   },
+   {
+    "title": "Additive indecomposability of the primes up to finite changes",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OstmannPrimes.lean"
+   }
+  ]
+ },
+ "015": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/015.md",
+  "targets": [
+   {
+    "title": "Equidistribution of prime-degree torus packets",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DukePrimeDegree.lean"
+   }
+  ]
+ },
+ "017": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/017.md",
+  "targets": [
+   {
+    "title": "The irrationality exponent of $\\pi$ equals two",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PiExponent.lean"
+   }
+  ]
+ },
+ "020": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/020.md",
+  "targets": [
+   {
+    "title": "Positive density of power-free polynomial values",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PowerFreeValues.lean"
+   }
+  ]
+ },
+ "021": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/021.md",
+  "targets": [
+   {
+    "title": "Quadratic Jacobsthal bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Jacobsthal.lean"
+   },
+   {
+    "title": "Jacobsthal bound with an iterated-logarithm saving",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/JacobsthalImproved.lean"
+   }
+  ]
+ },
+ "023": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/023.md",
+  "targets": [
+   {
+    "title": "Patterson first moment and angular cancellation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PattersonFirstMoment.lean"
+   }
+  ]
+ },
+ "024": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/024.md",
+  "targets": [
+   {
+    "title": "Totient-count asymptotics and regular variation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TotientAsymptotic.lean"
+   },
+   {
+    "title": "Exact zero case for the companion totient counts",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TotientCompanionZero.lean"
+   }
+  ]
+ },
+ "025": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/025.md",
+  "targets": [
+   {
+    "title": "Short expansions, counting, and prescribed denominators",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EgyptianFractions.lean"
+   },
+   {
+    "title": "Optimal order of the shortest Egyptian-fraction expansions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ShortEgyptianFractions.lean"
+   }
+  ]
+ },
+ "026": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/026.md",
+  "targets": [
+   {
+    "title": "Positive lower density of prime-ratio increases",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PrimeGaps.lean"
+   }
+  ]
+ },
+ "027": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/027.md",
+  "targets": [
+   {
+    "title": "Compatibility of the produced marked solution with every seam equation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean"
+   }
+  ]
+ },
+ "028": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/028.md",
+  "targets": [
+   {
+    "title": "Uniform bounds for bounded-step Gaussian-prime walks",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GaussianMoat.lean"
+   }
+  ]
+ },
+ "032": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/032.md",
+  "targets": [
+   {
+    "title": "Rational Hodge classes on CM abelian varieties are algebraic",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Challenge.lean"
+   }
+  ]
+ },
+ "033": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/033.md",
+  "targets": [
+   {
+    "title": "Logarithmic Kodaira additivity in the negative-fiber branch",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LogKodairaFiberNegative.lean"
+   }
+  ]
+ },
+ "039": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/039.md",
+  "targets": [
+   {
+    "title": "Nagata's conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Nagata.lean"
+   },
+   {
+    "title": "Eventual maximal Seshadri constants",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MaximalSeshadriConstants.lean"
+   }
+  ]
+ },
+ "047": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/047.md",
+  "targets": [
+   {
+    "title": "Complex affine-space cancellation counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ComplexCancellation.lean"
+   }
+  ]
+ },
+ "049": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/049.md",
+  "targets": [
+   {
+    "title": "Noncoordinate polynomial in every dimension at least four",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AbhyankarSathaye.lean"
+   },
+   {
+    "title": "Commuting locally nilpotent derivations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CommutingDerivations.lean"
+   },
+   {
+    "title": "Degree-five stable noncoordinate with nonrectifiable affine-space fibers",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StableCoordinateFour.lean"
+   }
+  ]
+ },
+ "050": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/050.md",
+  "targets": [
+   {
+    "title": "Ample bundles without Griffiths-positive metrics",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QuadricBundles.lean"
+   }
+  ]
+ },
+ "052": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/052.md",
+  "targets": [
+   {
+    "title": "Universal-cover product splitting",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KahlerSplitting.lean"
+   },
+   {
+    "title": "Integrability of both holomorphic tangent summands",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SplitTangentIntegrability.lean"
+   }
+  ]
+ },
+ "058": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/058.md",
+  "targets": [
+   {
+    "title": "Symmetry of semialgebraic bounded domains",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SymmetricDomains.lean"
+   }
+  ]
+ },
+ "066": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/066.md",
+  "targets": [
+   {
+    "title": "Compactness of normalized chart-field retractions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CartierChartCompactnessSupport.lean"
+   }
+  ]
+ },
+ "071": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/071.md",
+  "targets": [
+   {
+    "title": "Removable-boundary rigidity and the circle-domain theorem",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KoebeCircleDomains.lean"
+   },
+   {
+    "title": "Koebe's circle-domain theorem and removable-boundary rigidity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KoebeCircleDomains.lean"
+   }
+  ]
+ },
+ "072": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/072.md",
+  "targets": [
+   {
+    "title": "Brennan and inverse-square integral-means bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Brennan.lean"
+   },
+   {
+    "title": "Sharp endpoint divergence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BrennanSharp.lean"
+   },
+   {
+    "title": "Strict inverse-first-power bound and consequences",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StrictMeans.lean"
+   }
+  ]
+ },
+ "073": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/073.md",
+  "targets": [
+   {
+    "title": "Planar Falconer distance theorem",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarFalconer.lean"
+   },
+   {
+    "title": "Falconer distance theorem in every dimension",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FalconerAllDimensions.lean"
+   }
+  ]
+ },
+ "075": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/075.md",
+  "targets": [
+   {
+    "title": "Almost-everywhere convergence of full symmetric Fourier partial sums",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FourierLLogL.lean"
+   }
+  ]
+ },
+ "076": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/076.md",
+  "targets": [
+   {
+    "title": "Asymptotically minimal Littlewood maximum",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean"
+   },
+   {
+    "title": "Finite-exponent flatness of one all-length Littlewood family",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LittlewoodFiniteFlatness.lean"
+   }
+  ]
+ },
+ "079": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/079.md",
+  "targets": [
+   {
+    "title": "Euclidean half-wave local smoothing",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L84"
+   },
+   {
+    "title": "Bochner–Riesz multiplier bounds uniform in the radius",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L99"
+   },
+   {
+    "title": "Spherical restriction in extension form",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L109"
+   },
+   {
+    "title": "Kakeya maximal estimate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L120"
+   },
+   {
+    "title": "Full Hausdorff dimension of Euclidean Kakeya sets",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L129"
+   },
+   {
+    "title": "Stein square-function estimate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LocalSmoothing.lean#L134"
+   }
+  ]
+ },
+ "081": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/081.md",
+  "targets": [
+   {
+    "title": "Quantitative higher-codimension Riesz rectifiability",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RieszQuantitative.lean"
+   }
+  ]
+ },
+ "082": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/082.md",
+  "targets": [
+   {
+    "title": "Maximal triangular Hilbert transform bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangularHilbert.lean"
+   }
+  ]
+ },
+ "083": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/083.md",
+  "targets": [
+   {
+    "title": "Uniform short Hilbert-transform bounds for Lipschitz directions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LipschitzHilbert.lean"
+   }
+  ]
+ },
+ "084": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/084.md",
+  "targets": [
+   {
+    "title": "Positive-measure avoidance of every affine dyadic sequence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DyadicAvoidance.lean"
+   }
+  ]
+ },
+ "085": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/085.md",
+  "targets": [
+   {
+    "title": "Signed finite-band disk-maximal gradient bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SignedFiniteBand.lean"
+   },
+   {
+    "title": "Endpoint gradient bound for the centered disk maximal operator",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DiskMaximal.lean"
+   }
+  ]
+ },
+ "087": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/087.md",
+  "targets": [
+   {
+    "title": "Symmetric Mahler inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MahlerConjecture.lean"
+   },
+   {
+    "title": "Symmetric Mahler equality characterization",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SymmetricMahlerEquality.lean"
+   },
+   {
+    "title": "General Mahler inequality and simplex equality cases",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GeneralMahler.lean"
+   },
+   {
+    "title": "Gromov width of symmetric polar products",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SymmetricPolar.lean"
+   }
+  ]
+ },
+ "088": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/088.md",
+  "targets": [
+   {
+    "title": "Petty's projection-volume inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PettyProjectionVolume.lean"
+   },
+   {
+    "title": "Failure of the simplex upper bound in dimension 20",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ProjectionCounterexample.lean"
+   },
+   {
+    "title": "Explicit product-of-simplices counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ProjectionVolume.lean"
+   }
+  ]
+ },
+ "089": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/089.md",
+  "targets": [
+   {
+    "title": "Planar graph metrics in $L_1$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarL1.lean"
+   },
+   {
+    "title": "Bounded-treewidth graph metrics in $L_1$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BoundedTreewidthL1.lean"
+   }
+  ]
+ },
+ "090": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/090.md",
+  "targets": [
+   {
+    "title": "Sharp Gaussian minorants from an atomic certificate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AtomicGaussian.lean"
+   },
+   {
+    "title": "Universal energy minimality of the triangular lattice",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangularEnergy.lean"
+   },
+   {
+    "title": "Gaussian Fourier minorants with their construction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangularGaussian.lean"
+   },
+   {
+    "title": "Sharp Fourier certificate for planar circle packing",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarPacking.lean"
+   }
+  ]
+ },
+ "091": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/091.md",
+  "targets": [
+   {
+    "title": "Logarithmic Brunn–Minkowski inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LogBrunnMinkowski.lean"
+   }
+  ]
+ },
+ "092": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/092.md",
+  "targets": [
+   {
+    "title": "Single-lattice covering bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SingleLatticeCovering.lean"
+   },
+   {
+    "title": "Optimal order for translative and lattice covering-density suprema",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoveringDensity.lean"
+   }
+  ]
+ },
+ "094": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/094.md",
+  "targets": [
+   {
+    "title": "Dimension reduction in $L_p$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SubpolynomialLp.lean"
+   }
+  ]
+ },
+ "095": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/095.md",
+  "targets": [
+   {
+    "title": "Nonspectrahedral hyperbolicity cone",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HyperbolicCones.lean"
+   }
+  ]
+ },
+ "096": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/096.md",
+  "targets": [
+   {
+    "title": "Gaussian propeller bound and attainment",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GaussianPropeller.lean"
+   }
+  ]
+ },
+ "097": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/097.md",
+  "targets": [
+   {
+    "title": "Euclidean signed and reordered prefix bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SteinitzBergstrom.lean"
+   }
+  ]
+ },
+ "098": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/098.md",
+  "targets": [
+   {
+    "title": "Doubling Hilbert subset without finite-dimensional embedding",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DoublingHilbert.lean"
+   },
+   {
+    "title": "Compact counterexamples in infinite-dimensional Banach spaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CompactBanach.lean"
+   }
+  ]
+ },
+ "099": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/099.md",
+  "targets": [
+   {
+    "title": "Matching exponential-scale bounds for edit-distance distortion",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EditDistance.lean"
+   },
+   {
+    "title": "Finite-circle obstructions and histogram embeddings for edit distance",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FiniteCircle.lean"
+   },
+   {
+    "title": "Binary edit-distance distortion lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BinaryEditLower.lean"
+   },
+   {
+    "title": "Tree-based binary edit-distance distortion lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TreeEdit.lean"
+   }
+  ]
+ },
+ "100": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/100.md",
+  "targets": [
+   {
+    "title": "Cylinder-covering counterexamples and companion approximations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CylinderCovering.lean"
+   },
+   {
+    "title": "Explicit triangular-cylinder cover below half area",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangularCovering.lean"
+   },
+   {
+    "title": "Ruled-set approximation within the cylinder-covering aggregate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CylinderCovering.lean"
+   },
+   {
+    "title": "Finite cylinder approximation for the selected ruled families",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RuledCovering.lean"
+   },
+   {
+    "title": "Cylinder-covering counterexamples and approximation results",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CylinderCovering.lean"
+   },
+   {
+    "title": "Finite triangular approximation of radial sweeps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CylinderCovering.lean"
+   }
+  ]
+ },
+ "102": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/102.md",
+  "targets": [
+   {
+    "title": "Unique Games gap reduction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniqueGamesTheorem.lean"
+   },
+   {
+    "title": "Optimal Max-Cut hardness gap",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OptimalMaxCut.lean"
+   },
+   {
+    "title": "Vertex Cover gap and factor-two hardness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VertexCover.lean"
+   },
+   {
+    "title": "Arbitrary constant-factor hardness of Min-UnCut",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MinUncut.lean"
+   },
+   {
+    "title": "Constant-factor hardness of directed feedback vertex set",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DirectedFeedback.lean"
+   }
+  ]
+ },
+ "103": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/103.md",
+  "targets": [
+   {
+    "title": "Exact equality of deterministic and randomized logarithmic space",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LogspaceEquality.lean"
+   }
+  ]
+ },
+ "104": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/104.md",
+  "targets": [
+   {
+    "title": "Finite counterexample to Truffet's optimization procedure",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TruffetCounterexample.lean"
+   },
+   {
+    "title": "Randomized quasipolynomial mean-payoff algorithm",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RandomizedMeanPayoff.lean"
+   }
+  ]
+ },
+ "105": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/105.md",
+  "targets": [
+   {
+    "title": "Perfect-completeness reduction for 2-to-1 games",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PerfectCompleteness.lean"
+   }
+  ]
+ },
+ "106": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/106.md",
+  "targets": [
+   {
+    "title": "Independent-set hardness in three-colorable graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IndependentSets.lean"
+   }
+  ]
+ },
+ "107": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/107.md",
+  "targets": [
+   {
+    "title": "Exact square exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L106-L107"
+   },
+   {
+    "title": "Exact dual exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L110-L118"
+   },
+   {
+    "title": "Exact rectangular exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L121-L131"
+   }
+  ]
+ },
+ "108": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/108.md",
+  "targets": [
+   {
+    "title": "Cubic lower bounds for permanent determinantal complexity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PermanentCubic.lean"
+   },
+   {
+    "title": "Determinantal lower bound from a smooth initial form",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SmoothInitialForm.lean"
+   }
+  ]
+ },
+ "109": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/109.md",
+  "targets": [
+   {
+    "title": "Earlier deterministic upper bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NearSquareRootMultiplication.lean#L130-L151"
+   },
+   {
+    "title": "Uniform upper bound with logarithmic exponent $1/2+o(1)$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NearSquareRootMultiplication.lean#L105-L123"
+   },
+   {
+    "title": "Multitape lower bound under Weak ETH",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MultitapeWeakETH.lean#L371-L382"
+   },
+   {
+    "title": "Optimal logarithmic exponent under Weak ETH",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MultitapeWeakETH.lean#L387-L401"
+   }
+  ]
+ },
+ "110": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/110.md",
+  "targets": [
+   {
+    "title": "Squared-logarithmic randomized $k$-server on arbitrary metrics",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KServer.lean"
+   },
+   {
+    "title": "Uniform bit algorithm for the squared-logarithmic $k$-server bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformKServer.lean"
+   }
+  ]
+ },
+ "111": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/111.md",
+  "targets": [
+   {
+    "title": "One-sample matroid prophet inequality against an almighty adversary",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatroidProphet.lean"
+   },
+   {
+    "title": "Hidden-vector matroid selection with worst-order guarantee",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatroidSecretary.lean"
+   }
+  ]
+ },
+ "112": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/112.md",
+  "targets": [
+   {
+    "title": "Depth-three circuit lower bound beyond every square-root constant",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DepthThree.lean"
+   }
+  ]
+ },
+ "113": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/113.md",
+  "targets": [
+   {
+    "title": "Randomized approximation of the perfect-matching count",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatchingFPRAS.lean"
+   },
+   {
+    "title": "Perfect-matching entropy bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatchingEntropy.lean"
+   },
+   {
+    "title": "Deterministic approximate matching count",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BinaryMatching.lean"
+   },
+   {
+    "title": "Approximate counting with singleton loops",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SingletonLoopMatching.lean"
+   },
+   {
+    "title": "Refined pointwise perfect-matching entropy bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatchingEntropyBounds.lean"
+   },
+   {
+    "title": "Face correspondence under triangle expansion",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangleFace.lean"
+   }
+  ]
+ },
+ "114": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/114.md",
+  "targets": [
+   {
+    "title": "FPRAS for common matroid bases",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CommonBasesFPRAS.lean"
+   }
+  ]
+ },
+ "115": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/115.md",
+  "targets": [
+   {
+    "title": "Exact and bounded-time sampling of contingency tables",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContingencyTables.lean"
+   },
+   {
+    "title": "Randomized approximate counting of cell-bounded contingency tables",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContingencyTables.lean"
+   }
+  ]
+ },
+ "116": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/116.md",
+  "targets": [
+   {
+    "title": "One rational matrix tuple hitting all bounded-size noncommutative formulas",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FormulaHitting.lean"
+   },
+   {
+    "title": "Polynomial hitting lists for rational formulas",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RationalHitting.lean"
+   }
+  ]
+ },
+ "117": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/117.md",
+  "targets": [
+   {
+    "title": "Uniform sparsest-cut integrality gaps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformSparsestCut.lean"
+   }
+  ]
+ },
+ "118": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/118.md",
+  "targets": [
+   {
+    "title": "Unbounded configuration gaps and additive hardness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BinPackingGap.lean"
+   }
+  ]
+ },
+ "119": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/119.md",
+  "targets": [
+   {
+    "title": "Courtade–Kumar inequality and attainment",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CourtadeKumar.lean"
+   },
+   {
+    "title": "Sharp binary-channel contraction and entropy production",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SoftChannel204.lean"
+   }
+  ]
+ },
+ "121": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/121.md",
+  "targets": [
+   {
+    "title": "Almost-linear randomized approximation of edit distance",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EditApproximation.lean"
+   }
+  ]
+ },
+ "122": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/122.md",
+  "targets": [
+   {
+    "title": "Quantitative and superpolynomial sample lower bounds for trace reconstruction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TraceReconstruction.lean"
+   }
+  ]
+ },
+ "124": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/124.md",
+  "targets": [
+   {
+    "title": "Optimal three-machine unit-job scheduling",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThreeMachine.lean"
+   }
+  ]
+ },
+ "125": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/125.md",
+  "targets": [
+   {
+    "title": "Randomized metric $k$-median approximation below two",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KMedianRecovery.lean"
+   },
+   {
+    "title": "Exact-budget recovery from accurate distinct cluster proxies",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KMedianRefinedRecovery.lean"
+   },
+   {
+    "title": "Exact approximation threshold under $P\\ne NP$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KMedianThreshold.lean"
+   },
+   {
+    "title": "Deterministic metric $k$-median approximation at the threshold",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MetricKMedian.lean"
+   }
+  ]
+ },
+ "126": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/126.md",
+  "targets": [
+   {
+    "title": "Superpolynomial lower bound for affine semidefinite lifts",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatchingAffineLift.lean"
+   },
+   {
+    "title": "Superpolynomial PSD rank for the perfect-matching slack matrix",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatchingPSD.lean"
+   }
+  ]
+ },
+ "127": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/127.md",
+  "targets": [
+   {
+    "title": "Average sensitivity of polynomial threshold functions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GotsmanLinial.lean"
+   }
+  ]
+ },
+ "128": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/128.md",
+  "targets": [
+   {
+    "title": "Polynomial-time 2-approximation for shortest common superstring",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Superstring.lean"
+   }
+  ]
+ },
+ "129": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/129.md",
+  "targets": [
+   {
+    "title": "Two-way nondeterministic complementation lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TwoWayComplementation.lean"
+   },
+   {
+    "title": "Same-family determinization lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TwoWayDeterminization.lean"
+   },
+   {
+    "title": "Exponential deterministic state lower bound for liveness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OneWayLiveness.lean"
+   }
+  ]
+ },
+ "130": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/130.md",
+  "targets": [
+   {
+    "title": "Forward and inverse transforms, upper and lower circuit bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L232-L245"
+   },
+   {
+    "title": "Batched transforms, upper and lower circuit bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L294-L310"
+   },
+   {
+    "title": "Subsequential savings for exact complex DFT circuits",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L51-L57"
+   },
+   {
+    "title": "Uniform exact DFT and convolution with a power saving",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformFourier.lean#L317-L330"
+   }
+  ]
+ },
+ "131": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/131.md",
+  "targets": [
+   {
+    "title": "Polynomial mixing and connectivity for every graphical degree sequence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SwitchChain.lean"
+   }
+  ]
+ },
+ "132": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/132.md",
+  "targets": [
+   {
+    "title": "Superquadratic sensitivity separation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SensitivitySeparation.lean"
+   }
+  ]
+ },
+ "133": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/133.md",
+  "targets": [
+   {
+    "title": "Parity-lift characterization of Weisfeiler–Leman equivalence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ParityLifts.lean"
+   },
+   {
+    "title": "EXPTIME-completeness of Weisfeiler–Leman graph identification",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WLIdentification.lean"
+   },
+   {
+    "title": "Unconditional sequential time lower bounds for Weisfeiler–Leman equivalence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WeisfeilerLeman.lean"
+   },
+   {
+    "title": "EXPTIME-completeness of variable-dimension Weisfeiler–Leman equivalence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VariableWL.lean"
+   }
+  ]
+ },
+ "134": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/134.md",
+  "targets": [
+   {
+    "title": "Uniform generalized star-height bound of three",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GeneralizedStarHeight.lean"
+   },
+   {
+    "title": "Generalized star height at most three",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GeneralizedStarHeight.lean"
+   }
+  ]
+ },
+ "135": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/135.md",
+  "targets": [
+   {
+    "title": "Homogeneous depth-five bounds for iterated matrix multiplication",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DepthFive.lean"
+   }
+  ]
+ },
+ "137": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/137.md",
+  "targets": [
+   {
+    "title": "Time-capped and unknown-time one-tape simulation in two-fifths-power space",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OneTapeSpace.lean"
+   }
+  ]
+ },
+ "139": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/139.md",
+  "targets": [
+   {
+    "title": "Subpolynomial query complexity for log-concave sampling",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LogConcaveQuery.lean"
+   }
+  ]
+ },
+ "140": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/140.md",
+  "targets": [
+   {
+    "title": "Projection estimates and memory–precision bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MemoryPrecision.lean"
+   },
+   {
+    "title": "Subquadratic and fixed-quadratic memory–precision lower bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NoiselessRegression.lean"
+   },
+   {
+    "title": "Posterior-replica comparisons and sample lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PosteriorReplicas.lean"
+   },
+   {
+    "title": "Finite-entropy localization and regularization bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GaussianFiniteEntropy.lean"
+   },
+   {
+    "title": "Information growth under repeated exact Gaussian observations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GaussianInformation.lean"
+   },
+   {
+    "title": "Projection, cap, and Riesz estimates with regression bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ProjectionMoments.lean"
+   },
+   {
+    "title": "Gaussian replacement and information bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GaussianReplacement.lean"
+   },
+   {
+    "title": "Subsphere estimates and memory–sample lower bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SubsphereCurrent.lean"
+   }
+  ]
+ },
+ "143": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/143.md",
+  "targets": [
+   {
+    "title": "Exact two-cycle bound for quintic Liénard systems",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QuinticLienard.lean"
+   }
+  ]
+ },
+ "144": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/144.md",
+  "targets": [
+   {
+    "title": "Smooth simple Lebesgue spectrum on the three-torus",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThreeTorus.lean"
+   }
+  ]
+ },
+ "145": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/145.md",
+  "targets": [
+   {
+    "title": "Mixing of every finite order for one mixing transformation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Rokhlin.lean"
+   }
+  ]
+ },
+ "146": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/146.md",
+  "targets": [
+   {
+    "title": "Positive-area hyperbolic Bernoulli component",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StandardMapComponents.lean"
+   },
+   {
+    "title": "Positive metric entropy for all sufficiently large parameters",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StandardMapEntropy.lean"
+   },
+   {
+    "title": "Positive Lyapunov exponents and entropy",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StandardMapLyapunov.lean"
+   }
+  ]
+ },
+ "148": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/148.md",
+  "targets": [
+   {
+    "title": "Entropy-rate dimension formula",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SelfSimilar.lean"
+   },
+   {
+    "title": "Homogeneous-measure and self-similar-attractor dimension formulas",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SelfSimilarCorollaries.lean"
+   }
+  ]
+ },
+ "149": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/149.md",
+  "targets": [
+   {
+    "title": "Global boundedness and persistence for weakly reversible mass-action systems",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MassAction.lean"
+   }
+  ]
+ },
+ "150": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/150.md",
+  "targets": [
+   {
+    "title": "Ergodicity of triangular billiards with an irrational angle",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IrrationalTriangleBilliard.lean"
+   }
+  ]
+ },
+ "151": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/151.md",
+  "targets": [
+   {
+    "title": "A $C^1$ counterexample to the entropy conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/C1EntropyCounterexample.lean"
+   }
+  ]
+ },
+ "152": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/152.md",
+  "targets": [
+   {
+    "title": "Finite-entropy system without a smooth positive-volume model",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SmoothObstruction.lean"
+   }
+  ]
+ },
+ "155": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/155.md",
+  "targets": [
+   {
+    "title": "Aperiodic translational tile in dimension three",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PeriodicTilingThree.lean"
+   }
+  ]
+ },
+ "156": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/156.md",
+  "targets": [
+   {
+    "title": "Nine-dimensional Borsuk counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BorsukNine.lean"
+   }
+  ]
+ },
+ "157": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/157.md",
+  "targets": [
+   {
+    "title": "Linear list-coloring bound in the Hadwiger number",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ListHadwiger.lean"
+   },
+   {
+    "title": "Arbitrarily large counterexamples to Hadwiger's conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HadwigerCounterexample.lean"
+   }
+  ]
+ },
+ "158": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/158.md",
+  "targets": [
+   {
+    "title": "No proper five-coloring",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanFiveColor.lean"
+   },
+   {
+    "title": "Proper seven-coloring",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlaneColoring.lean"
+   }
+  ]
+ },
+ "159": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/159.md",
+  "targets": [
+   {
+    "title": "Erdős's reciprocal-sum arithmetic-progression conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ErdosReciprocal.lean"
+   }
+  ]
+ },
+ "160": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/160.md",
+  "targets": [
+   {
+    "title": "Uniform van der Waerden lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QuantitativeVanDerWaerden.lean"
+   }
+  ]
+ },
+ "161": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/161.md",
+  "targets": [
+   {
+    "title": "Counterexample to Sidorenko's conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SidorenkoCounterexample.lean"
+   }
+  ]
+ },
+ "162": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/162.md",
+  "targets": [
+   {
+    "title": "Balanced Ryser counterexamples at prime orders",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BalancedRyser.lean"
+   },
+   {
+    "title": "Fixed-prime Ryser counterexamples",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RyserCovering.lean"
+   },
+   {
+    "title": "Counterexamples in odd extension degrees",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RyserOddExtensions.lean"
+   }
+  ]
+ },
+ "165": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/165.md",
+  "targets": [
+   {
+    "title": "Crossing number of complete graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CompleteCrossing.lean"
+   },
+   {
+    "title": "Crossing number of complete bipartite graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BipartiteCrossing.lean"
+   }
+  ]
+ },
+ "167": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/167.md",
+  "targets": [
+   {
+    "title": "Weak pinned planar distance theorem",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PinnedDistances.lean"
+   },
+   {
+    "title": "Power saving for planar unit distances",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarUnitDistances.lean"
+   }
+  ]
+ },
+ "168": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/168.md",
+  "targets": [
+   {
+    "title": "Combinatorial invariance of Kazhdan–Lusztig polynomials",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KLInvariance.lean"
+   }
+  ]
+ },
+ "169": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/169.md",
+  "targets": [
+   {
+    "title": "Elementary positivity for natural unit interval graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ElementaryPositivity.lean"
+   }
+  ]
+ },
+ "170": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/170.md",
+  "targets": [
+   {
+    "title": "Sharp logarithmic exponent of $r(5,t)$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RamseyFive.lean"
+   },
+   {
+    "title": "Sharp logarithmic exponent for fixed off-diagonal Ramsey numbers",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SharpLogRamsey.lean"
+   }
+  ]
+ },
+ "172": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/172.md",
+  "targets": [
+   {
+    "title": "Tensor-field classification of Ramsey configurations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamsey.lean"
+   },
+   {
+    "title": "Twelve-point spherical non-Ramsey example",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GrahamSpherical.lean"
+   },
+   {
+    "title": "Ramsey property for at most five circle points",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamseyCircle.lean"
+   },
+   {
+    "title": "Nine-point non-Ramsey circle configuration",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamseyNine.lean"
+   },
+   {
+    "title": "Quadratic-independence criterion for spherical configurations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamseyQuadratic.lean"
+   },
+   {
+    "title": "Cosphericity of Ramsey configurations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamseySpherical.lean"
+   },
+   {
+    "title": "Ramsey property for subsets of finite transitive configurations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EuclideanRamseyTransitive.lean"
+   }
+  ]
+ },
+ "173": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/173.md",
+  "targets": [
+   {
+    "title": "Seymour's second-neighborhood conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SeymourSecondNeighborhood.lean"
+   }
+  ]
+ },
+ "174": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/174.md",
+  "targets": [
+   {
+    "title": "Strong thin-tree bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StrongThinTree.lean"
+   },
+   {
+    "title": "Polynomial-time construction of strong thin trees",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AlgorithmicThinTrees.lean"
+   }
+  ]
+ },
+ "175": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/175.md",
+  "targets": [
+   {
+    "title": "Integral–fractional expectation-threshold comparison",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TalagrandExpectationThreshold.lean"
+   },
+   {
+    "title": "Talagrand discrete convexity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TalagrandDiscreteConvexity.lean"
+   }
+  ]
+ },
+ "176": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/176.md",
+  "targets": [
+   {
+    "title": "Second Kahn–Kalai threshold bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SecondKahnKalai.lean"
+   }
+  ]
+ },
+ "177": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/177.md",
+  "targets": [
+   {
+    "title": "Bounded-degree coboundary expanders in dimensions at least three",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoboundaryExpanders.lean"
+   }
+  ]
+ },
+ "179": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/179.md",
+  "targets": [
+   {
+    "title": "Classification of circulant Hadamard orders",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CirculantHadamard.lean"
+   },
+   {
+    "title": "Classification of positive even Barker lengths",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EvenBarker.lean"
+   }
+  ]
+ },
+ "180": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/180.md",
+  "targets": [
+   {
+    "title": "Barnette's Hamiltonian-cycle conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BarnetteHamiltonian.lean"
+   }
+  ]
+ },
+ "181": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/181.md",
+  "targets": [
+   {
+    "title": "Linear cycle-and-edge decomposition",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CycleDecomposition.lean"
+   }
+  ]
+ },
+ "182": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/182.md",
+  "targets": [
+   {
+    "title": "Power saving for square-difference-free sets",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SquareDifference.lean"
+   }
+  ]
+ },
+ "183": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/183.md",
+  "targets": [
+   {
+    "title": "Power-saving bounds for halving pairs and level switches",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HalvingLines.lean"
+   }
+  ]
+ },
+ "184": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/184.md",
+  "targets": [
+   {
+    "title": "Logarithmic independence bound for clique-free graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CliqueFreeLog.lean"
+   }
+  ]
+ },
+ "185": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/185.md",
+  "targets": [
+   {
+    "title": "Infinite matroid packing/covering counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/InfiniteMatroid.lean"
+   },
+   {
+    "title": "Partitional intersection, covering, and packing counterexamples",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/InfiniteMatroidCorollaries.lean"
+   }
+  ]
+ },
+ "186": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/186.md",
+  "targets": [
+   {
+    "title": "Sharp threshold width for monotone graph properties",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SharpThreshold.lean"
+   }
+  ]
+ },
+ "187": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/187.md",
+  "targets": [
+   {
+    "title": "Reconstruction of the 35-move Snaky certificate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SnakyCertificate.lean"
+   },
+   {
+    "title": "Conditional winning templates from finite partial positions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SnakyConditional.lean"
+   },
+   {
+    "title": "Legal Snaky winning strategy within 21 Maker moves",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SnakyTwentyOne.lean"
+   }
+  ]
+ },
+ "188": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/188.md",
+  "targets": [
+   {
+    "title": "Sharp terminal edge count in random triangle removal",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TriangleRemoval.lean"
+   }
+  ]
+ },
+ "189": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/189.md",
+  "targets": [
+   {
+    "title": "Exact cycle–clique Ramsey numbers",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CycleCliqueRamsey.lean"
+   }
+  ]
+ },
+ "190": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/190.md",
+  "targets": [
+   {
+    "title": "Failure of polynomial removal for ordered binary matrices",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixRemoval.lean"
+   }
+  ]
+ },
+ "191": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/191.md",
+  "targets": [
+   {
+    "title": "Power improvement for the smallest Heilbronn triangle",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HeilbronnTriangle.lean"
+   }
+  ]
+ },
+ "192": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/192.md",
+  "targets": [
+   {
+    "title": "Unbounded violations of the square-root Fourier-degree bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SquareRootDegree.lean"
+   }
+  ]
+ },
+ "194": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/194.md",
+  "targets": [
+   {
+    "title": "Complete-domain Dutta multiplicity comparison",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DuttaDomain.lean"
+   }
+  ]
+ },
+ "195": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/195.md",
+  "targets": [
+   {
+    "title": "Ring-theoretic properties of the completed surface-cone candidate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean"
+   }
+  ]
+ },
+ "196": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/196.md",
+  "targets": [
+   {
+    "title": "Torsion-free group-algebra counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TorsionFreeZeroDivisors.lean"
+   }
+  ]
+ },
+ "197": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/197.md",
+  "targets": [
+   {
+    "title": "Finitely presented characteristic-two counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean"
+   },
+   {
+    "title": "Characteristic-two direct-finiteness counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KaplanskyDirectFiniteness.lean"
+   },
+   {
+    "title": "Group-ring determinant counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GroupRingDeterminant.lean"
+   },
+   {
+    "title": "Prescribed odd-characteristic counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OddKaplansky.lean"
+   }
+  ]
+ },
+ "198": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/198.md",
+  "targets": [
+   {
+    "title": "Infinite little finitistic dimension",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LittleFinitistic.lean"
+   },
+   {
+    "title": "Left/right finitistic-dimension asymmetry",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FinitisticAsymmetry.lean"
+   }
+  ]
+ },
+ "199": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/199.md",
+  "targets": [
+   {
+    "title": "Auslander–Reiten counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AuslanderReiten.lean"
+   },
+   {
+    "title": "Tachikawa counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Tachikawa.lean"
+   }
+  ]
+ },
+ "205": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/205.md",
+  "targets": [
+   {
+    "title": "Universal irreducible tensor squares for symmetric groups",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniversalTensorSquares.lean"
+   },
+   {
+    "title": "Saxl's conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Saxl.lean"
+   }
+  ]
+ },
+ "206": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/206.md",
+  "targets": [
+   {
+    "title": "Colored-graph criterion for finite congruence lattices",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FiniteCongruenceGraph.lean"
+   }
+  ]
+ },
+ "207": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/207.md",
+  "targets": [
+   {
+    "title": "Complex Bass trace vanishing and support",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BassTrace.lean"
+   },
+   {
+    "title": "Trace rank and characteristic-zero Kaplansky idempotents for torsion-free groups",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BassTorsionFree.lean"
+   }
+  ]
+ },
+ "210": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/210.md",
+  "targets": [
+   {
+    "title": "Quadratic stabilization of the canonical Foulkes–Howe map",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FoulkesHowe.lean"
+   }
+  ]
+ },
+ "211": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/211.md",
+  "targets": [
+   {
+    "title": "Brownian continuum-random-tree limit for finite FK maps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FKCRT.lean"
+   }
+  ]
+ },
+ "212": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/212.md",
+  "targets": [
+   {
+    "title": "Differentiability of the exponential first-passage limit shape",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarFirstPassage.lean"
+   },
+   {
+    "title": "Differentiability for every positive Gamma edge-weight law",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GammaPassage.lean"
+   }
+  ]
+ },
+ "213": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/213.md",
+  "targets": [
+   {
+    "title": "No infinite critical clusters on $\\mathbb Z^3$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CriticalZ3.lean"
+   },
+   {
+    "title": "No infinite cluster at the critical probability",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CriticalPercolation.lean"
+   }
+  ]
+ },
+ "214": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/214.md",
+  "targets": [
+   {
+    "title": "Nonuniqueness phase and critical laws on quasi-transitive graphs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BenjaminiSchramm.lean"
+   },
+   {
+    "title": "Nonuniqueness for every nonamenable Cayley graph",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CayleyPercolation.lean"
+   }
+  ]
+ },
+ "215": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/215.md",
+  "targets": [
+   {
+    "title": "Exponential correlation decay for classical $O(n)$ models",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ClassicalON.lean"
+   }
+  ]
+ },
+ "218": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/218.md",
+  "targets": [
+   {
+    "title": "Finite-graph buffered Ising likelihood comparison",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BufferedIsing.lean"
+   }
+  ]
+ },
+ "220": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/220.md",
+  "targets": [
+   {
+    "title": "Directional zero–one law under strict ellipticity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DirectionalWalk.lean"
+   },
+   {
+    "title": "Directional transience implies ballisticity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DirectionalBallisticity.lean"
+   },
+   {
+    "title": "Positive-probability transience and the velocity hemisphere",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VelocityHemisphere.lean"
+   }
+  ]
+ },
+ "221": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/221.md",
+  "targets": [
+   {
+    "title": "Mézard–Parisi variational equality for diluted even-arity spin glasses",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DilutedSpin.lean"
+   }
+  ]
+ },
+ "222": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/222.md",
+  "targets": [
+   {
+    "title": "Finiteness of the Ising-perceptron variational value",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IsingFiniteness.lean"
+   },
+   {
+    "title": "Variational formula for spherical-perceptron pressure",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PerceptronFreeEnergy.lean"
+   },
+   {
+    "title": "Spherical linear-field dual formula and approximation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SphericalField.lean"
+   }
+  ]
+ },
+ "227": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/227.md",
+  "targets": [
+   {
+    "title": "Spectral-gap bound throughout the high-temperature SK phase",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SKHighTemperature.lean"
+   },
+   {
+    "title": "Discrete mixing-time ratio cutoff for $\\beta<1/2$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SKRatio.lean"
+   },
+   {
+    "title": "Critical SK mixing bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CriticalSKMixing.lean"
+   },
+   {
+    "title": "Equilibrium starts, covariance, and mixing lower bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CriticalSK.lean"
+   },
+   {
+    "title": "Stretched-exponential barriers from typical equilibrium initial states",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SKBarriers.lean"
+   }
+  ]
+ },
+ "228": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/228.md",
+  "targets": [
+   {
+    "title": "Temperature singularity over a density interval",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContinuumTransition.lean"
+   },
+   {
+    "title": "Fixed-density radial continuum phase transition",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RadialTransition.lean"
+   },
+   {
+    "title": "A common radial phase transition over a density interval",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RadialDensityInterval.lean"
+   }
+  ]
+ },
+ "229": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/229.md",
+  "targets": [
+   {
+    "title": "Supercritical reconstruction on regular and Poisson trees",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThreeStateSupercritical.lean"
+   },
+   {
+    "title": "Three-state reconstruction above the Kesten–Stigum threshold",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThreeStateTreeClauses.lean"
+   }
+  ]
+ },
+ "230": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/230.md",
+  "targets": [
+   {
+    "title": "Positivity of the explicit gauge on every positive-time segment",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SLELowerPositivity.lean"
+   }
+  ]
+ },
+ "231": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/231.md",
+  "targets": [
+   {
+    "title": "Strongly Rayleigh and determinantal-process IID factors",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StronglyRayleighDPP.lean"
+   },
+   {
+    "title": "A universal IID factor for the free uniform spanning forest",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FreeUniformSpanningForest.lean"
+   }
+  ]
+ },
+ "234": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/234.md",
+  "targets": [
+   {
+    "title": "Pressure and ground-state limits for invariant Ising models",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/InvariantIsing.lean"
+   }
+  ]
+ },
+ "235": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/235.md",
+  "targets": [
+   {
+    "title": "Limiting satisfiability threshold for every fixed $k\\ge3$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FixedClauseThreshold.lean"
+   },
+   {
+    "title": "Sharpness of random $k$-SAT lifetime and replacement bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SATSharpness.lean"
+   },
+   {
+    "title": "Variance bounds for the random $k$-SAT hitting time",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SATVariance.lean"
+   },
+   {
+    "title": "Computability of the random $3$-SAT threshold",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SATComputability.lean"
+   }
+  ]
+ },
+ "236": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/236.md",
+  "targets": [
+   {
+    "title": "Factor-of-IID threshold for the free Ising model",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FreeIsing.lean"
+   }
+  ]
+ },
+ "237": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/237.md",
+  "targets": [
+   {
+    "title": "Finiteness of critical bridge mass and first length moments",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HoneycombBridgeFiniteness.lean"
+   },
+   {
+    "title": "Existence of the honeycomb free-energy limit",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HoneycombFreeEnergy.lean"
+   },
+   {
+    "title": "Critical honeycomb strip mass and displacement moment",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CriticalStripMass.lean"
+   },
+   {
+    "title": "Strict honeycomb bridge mass of order $(1+h)^{-1/4}$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HoneycombBridgeMassSupport.lean"
+   }
+  ]
+ },
+ "238": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/238.md",
+  "targets": [
+   {
+    "title": "Reciprocal Specht degrees and eight-block Fourier bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThorpFirstReciprocal.lean"
+   },
+   {
+    "title": "Frame, spectral, and density estimates for Thorp mixing",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThorpRemaining.lean"
+   },
+   {
+    "title": "Fourier bounds from complementary coset caps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PartialPermutation.lean"
+   },
+   {
+    "title": "Nine routing-density and representation estimates",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThorpRouting.lean"
+   },
+   {
+    "title": "Row–column overlap on occupied boards",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/OccupiedOverlap.lean"
+   },
+   {
+    "title": "Weighted Schatten moments and operator contraction for coordinate sweeps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WeightedSweepMoments.lean"
+   },
+   {
+    "title": "Regular trace smoothing and full-permutation mixing",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoordinateTrace.lean"
+   },
+   {
+    "title": "Weighted row–column compatibility bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThorpWeightedCompatibility.lean"
+   },
+   {
+    "title": "One-sided angle bound for signed spin types",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SpinAngle.lean"
+   },
+   {
+    "title": "Uniform signed-occurrence moment bound for coordinate sweeps",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SignedSweepMoment.lean"
+   },
+   {
+    "title": "Binary sweep contraction and mixing",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BinarySweep.lean"
+   },
+   {
+    "title": "Conditional coordinate-sweep moment estimate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoordinateSweeps.lean"
+   },
+   {
+    "title": "Strict four-row permanent inequality near the uniform law",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FourRowPermanent.lean"
+   }
+  ]
+ },
+ "240": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/240.md",
+  "targets": [
+   {
+    "title": "CH categoricity-threshold obstruction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CHObstruction.lean"
+   }
+  ]
+ },
+ "241": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/241.md",
+  "targets": [
+   {
+    "title": "Rigidity of the Turing degrees",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DegreeRigidity.lean"
+   }
+  ]
+ },
+ "242": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/242.md",
+  "targets": [
+   {
+    "title": "Single-fold Diophantine representations",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SingleFold.lean"
+   }
+  ]
+ },
+ "243": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/243.md",
+  "targets": [
+   {
+    "title": "Polynomial-time query outside choiceless polynomial time",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ChoicelessPolynomialTime.lean"
+   },
+   {
+    "title": "Strict expressive gain from one witnessed symmetric choice",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WitnessedChoice.lean"
+   }
+  ]
+ },
+ "244": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/244.md",
+  "targets": [
+   {
+    "title": "Partition Principle without Choice from a ground model",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PartitionPrinciple.lean"
+   },
+   {
+    "title": "Relative consistency of the Partition Principle with ordinal Choice and failure of Choice",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PartitionConsistency.lean"
+   }
+  ]
+ },
+ "245": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/245.md",
+  "targets": [
+   {
+    "title": "Weak normalization implies strong normalization in every pure type system",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TypeSystemNormalization.lean"
+   }
+  ]
+ },
+ "246": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/246.md",
+  "targets": [
+   {
+    "title": "Cannon's geometric-action conclusion",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CannonGeometricAction.lean"
+   }
+  ]
+ },
+ "247": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/247.md",
+  "targets": [
+   {
+    "title": "Infinite finitely presented periodic group",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PeriodicGroup.lean"
+   }
+  ]
+ },
+ "248": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/248.md",
+  "targets": [
+   {
+    "title": "Nonamenability of Thompson's group $F$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThompsonNonamenability.lean"
+   }
+  ]
+ },
+ "249": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/249.md",
+  "targets": [
+   {
+    "title": "Counterexample to the Eilenberg–Ganea conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EilenbergGanea.lean"
+   }
+  ]
+ },
+ "250": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/250.md",
+  "targets": [
+   {
+    "title": "Boone–Higman equivalence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BooneHigman.lean"
+   },
+   {
+    "title": "Simple type $F_\\infty$ overgroups of groups with decidable word problem",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SimpleOvergroups.lean"
+   },
+   {
+    "title": "Universal group of type $F_\\infty$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniversalFInfinity.lean"
+   }
+  ]
+ },
+ "251": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/251.md",
+  "targets": [
+   {
+    "title": "Unitarizability for all discrete groups",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DixmierAllDiscrete.lean"
+   },
+   {
+    "title": "Separable nonunitarizable witnesses for countable nonamenable groups",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Dixmier.lean"
+   }
+  ]
+ },
+ "252": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/252.md",
+  "targets": [
+   {
+    "title": "Torsion-free hyperbolic group that is not residually finite",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TorsionFreeHyperbolic.lean"
+   }
+  ]
+ },
+ "253": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/253.md",
+  "targets": [
+   {
+    "title": "Infinite finitely presented simple amenable group",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SimpleAmenable.lean"
+   }
+  ]
+ },
+ "254": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/254.md",
+  "targets": [
+   {
+    "title": "Contractibility of the Salvetti cover",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HarmonicArtin.lean"
+   },
+   {
+    "title": "Artin group with no geometric $\\mathrm{CAT}(0)$ action",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ArtinCAT0.lean"
+   },
+   {
+    "title": "Parabolic intersections, closures, and structural consequences",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ArtinParabolicIntersections.lean"
+   }
+  ]
+ },
+ "255": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/255.md",
+  "targets": [
+   {
+    "title": "Quasi-isometric recognition of virtually polycyclic groups and solvable lattices",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PolycyclicRecognition.lean"
+   }
+  ]
+ },
+ "256": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/256.md",
+  "targets": [
+   {
+    "title": "Coefficient-group injectivity for unimodular one-relator quotients",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Kervaire.lean"
+   }
+  ]
+ },
+ "257": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/257.md",
+  "targets": [
+   {
+    "title": "Hyperbolic group with no geometric CAT(0) action",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HyperbolicObstruction.lean"
+   }
+  ]
+ },
+ "260": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/260.md",
+  "targets": [
+   {
+    "title": "Area-controlled end replacement and Schwarzschild equality examples",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CKSBondiPenrose.lean"
+   }
+  ]
+ },
+ "261": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/261.md",
+  "targets": [
+   {
+    "title": "Almost-sure spectrum of the planar Anderson operator",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PlanarAndersonSpectrum.lean"
+   }
+  ]
+ },
+ "262": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/262.md",
+  "targets": [
+   {
+    "title": "Sharp one-dimensional Lieb–Thirring inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LiebThirring.lean"
+   }
+  ]
+ },
+ "263": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/263.md",
+  "targets": [
+   {
+    "title": "Generalized Coulomb ionization-energy asymptotics",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoulombIonization.lean"
+   },
+   {
+    "title": "Asymptotic outer-electron radii of neutral atoms",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoulombRadii.lean"
+   }
+  ]
+ },
+ "266": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/266.md",
+  "targets": [
+   {
+    "title": "Order-six Hadamard Fourier vanishing and a five-basis upper bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MUBSix.lean"
+   },
+   {
+    "title": "Cube-fiber cancellation for order-six Hadamard row ratios",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HadamardCubeFiber.lean"
+   }
+  ]
+ },
+ "267": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/267.md",
+  "targets": [
+   {
+    "title": "Uniform ground-state condensation in the dilute hard-sphere gas",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HardSphere.lean"
+   }
+  ]
+ },
+ "269": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/269.md",
+  "targets": [
+   {
+    "title": "Uniform unperturbed spherical Laughlin gap inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LaughlinGap.lean"
+   },
+   {
+    "title": "Uniform Laughlin $V_1$ spectral gap",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Laughlin.lean"
+   },
+   {
+    "title": "Uniform Fock-space spectral-gap inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LaughlinFock.lean"
+   },
+   {
+    "title": "Planar spectral-gap inequality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LaughlinPlanar.lean"
+   }
+  ]
+ },
+ "271": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/271.md",
+  "targets": [
+   {
+    "title": "Low-temperature spontaneous magnetization for every positive spin",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Heisenberg.lean"
+   }
+  ]
+ },
+ "272": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/272.md",
+  "targets": [
+   {
+    "title": "PPT channel on dimension 21 whose square is not entanglement breaking",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DimensionTenChannel.lean"
+   },
+   {
+    "title": "Dimension-ten PPT pair with non-entanglement-breaking composition",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DimensionTenPair.lean"
+   }
+  ]
+ },
+ "273": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/273.md",
+  "targets": [
+   {
+    "title": "Entropy photon-number inequality for finite-energy bosonic inputs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EntropyPhotonNumber.lean"
+   }
+  ]
+ },
+ "274": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/274.md",
+  "targets": [
+   {
+    "title": "Constant-depth quantum parity lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QACParity.lean"
+   },
+   {
+    "title": "Polynomial-size parity specialization",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RegularParity.lean"
+   },
+   {
+    "title": "Polynomial-size quantum parity lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RegularParity.lean"
+   },
+   {
+    "title": "General positive-advantage parity lower bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/QACParity.lean"
+   }
+  ]
+ },
+ "275": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/275.md",
+  "targets": [
+   {
+    "title": "QMA-hardness of continuum Coulomb energy with binary charges",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContinuumCoulombHardness.lean"
+   },
+   {
+    "title": "QMA-hardness of continuum Coulomb ground-energy approximation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContinuumCoulombHardness.lean"
+   }
+  ]
+ },
+ "276": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/276.md",
+  "targets": [
+   {
+    "title": "Additivity and capacity for generalized amplitude damping",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AmplitudeDamping.lean"
+   }
+  ]
+ },
+ "277": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/277.md",
+  "targets": [
+   {
+    "title": "Threshold parallel repetition for entangled games",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EntangledGames.lean"
+   }
+  ]
+ },
+ "279": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/279.md",
+  "targets": [
+   {
+    "title": "Exact quantum factoring over a fixed finite gate set",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactQuantumFactoring.lean"
+   }
+  ]
+ },
+ "280": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/280.md",
+  "targets": [
+   {
+    "title": "Energy bounds, strong locality, and an irreducible conformal net",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VertexAlgebraNet.lean"
+   }
+  ]
+ },
+ "281": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/281.md",
+  "targets": [
+   {
+    "title": "Parisi ground-state value identities and finite Gaussian approximation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SKValue.lean"
+   },
+   {
+    "title": "Full support of zero-temperature SK minimizers",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SKFullSupport.lean"
+   }
+  ]
+ },
+ "287": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/287.md",
+  "targets": [
+   {
+    "title": "Isomorphism of all interpolated free group factors",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/InterpolatedFactors.lean"
+   }
+  ]
+ },
+ "288": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/288.md",
+  "targets": [
+   {
+    "title": "Kadison's similarity theorem and uniform hyperreflexivity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KadisonSimilarity.lean"
+   },
+   {
+    "title": "Uniform amplified commutator estimate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformCommutator.lean"
+   }
+  ]
+ },
+ "289": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/289.md",
+  "targets": [
+   {
+    "title": "Universal near-identity unitary conjugacy for close von Neumann algebras",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StrongKadisonKastler.lean"
+   }
+  ]
+ },
+ "290": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/290.md",
+  "targets": [
+   {
+    "title": "Bounded recovery from modular spectral averages",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BoundedRecovery.lean"
+   }
+  ]
+ },
+ "291": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/291.md",
+  "targets": [
+   {
+    "title": "Uniform property $\\Gamma$ from tracial real rank zero",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformGamma.lean"
+   }
+  ]
+ },
+ "292": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/292.md",
+  "targets": [
+   {
+    "title": "Obstruction to nuclear norm-ultrapower embeddings",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NuclearUltrapower.lean"
+   }
+  ]
+ },
+ "293": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/293.md",
+  "targets": [
+   {
+    "title": "Finite-factor invariant-projection counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FiniteFactor.lean"
+   },
+   {
+    "title": "Quasinilpotent operator with transitive commutant",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BackwardIntertwiners.lean"
+   },
+   {
+    "title": "Continuous-weight invariant-projection counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ContinuousCircleWeight.lean"
+   },
+   {
+    "title": "Quasinilpotent operator with a transitive commutant",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HyperinvariantSubspaces.lean"
+   },
+   {
+    "title": "Invariant-projection counterexamples for every irrational rotation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IrrationalRotation.lean"
+   },
+   {
+    "title": "Brown measure of the selected product weighted shift",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ProductBrown.lean"
+   },
+   {
+    "title": "Quasinilpotent operator without a hyperinvariant subspace",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HyperinvariantSubspaces.lean"
+   }
+  ]
+ },
+ "294": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/294.md",
+  "targets": [
+   {
+    "title": "Nonadditive normalized $2$-quasitraces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KaplanskyQuasitrace.lean"
+   },
+   {
+    "title": "Tensor-product failure of stable finiteness and quasitrace consequences",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KaplanskyStableFiniteness.lean"
+   }
+  ]
+ },
+ "295": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/295.md",
+  "targets": [
+   {
+    "title": "Bounded primitives for all Hochschild cocycles of degree at least two",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/KadisonRingrose.lean"
+   }
+  ]
+ },
+ "296": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/296.md",
+  "targets": [
+   {
+    "title": "Single generation of separable-predual $\\mathrm{II}_1$ factors",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FactorGeneration.lean"
+   },
+   {
+    "title": "Dense relative generators for irreducible inclusions of finite factors",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RelativeGeneration.lean"
+   }
+  ]
+ },
+ "297": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/297.md",
+  "targets": [
+   {
+    "title": "Counterexample to Naimark's problem in ZFC",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Naimark.lean"
+   }
+  ]
+ },
+ "298": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/298.md",
+  "targets": [
+   {
+    "title": "Finite separation of microstates and nonmicrostates free entropy",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FiniteEntropySeparation.lean"
+   }
+  ]
+ },
+ "299": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/299.md",
+  "targets": [
+   {
+    "title": "Kirchberg–Rørdam character criterion",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CharacterCriterion.lean"
+   }
+  ]
+ },
+ "301": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/301.md",
+  "targets": [
+   {
+    "title": "Transport of trace ideals and their additive-idempotent description",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TraceIdealTransportSupport.lean"
+   }
+  ]
+ },
+ "303": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/303.md",
+  "targets": [
+   {
+    "title": "Fixed-amplification pure infiniteness for exact algebras",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactInfiniteness.lean"
+   },
+   {
+    "title": "Individual proper infiniteness implies strong pure infiniteness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IndividualStrongInfiniteness.lean"
+   }
+  ]
+ },
+ "307": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/307.md",
+  "targets": [
+   {
+    "title": "Failure of rational injectivity for ordinary coarse assembly",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoarseAssembly.lean"
+   }
+  ]
+ },
+ "312": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/312.md",
+  "targets": [
+   {
+    "title": "Elementary-expansion weak equivalence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean"
+   }
+  ]
+ },
+ "317": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/317.md",
+  "targets": [
+   {
+    "title": "Thomason model structures and nerve detection in all positive strict dimensions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ThomasonModelStructures.lean"
+   }
+  ]
+ },
+ "322": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/322.md",
+  "targets": [
+   {
+    "title": "Tingley's sphere-isometry extension",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TingleySphereIsometry.lean"
+   }
+  ]
+ },
+ "323": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/323.md",
+  "targets": [
+   {
+    "title": "Failure of the separable quotient assertion under the continuum hypothesis",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SeparableQuotientNegative.lean"
+   }
+  ]
+ },
+ "324": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/324.md",
+  "targets": [
+   {
+    "title": "Bi-Lipschitz equivalent nonisomorphic Banach spaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LipschitzEquivalence.lean"
+   },
+   {
+    "title": "Bi-Lipschitz absorption of $c_0$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/C0Absorption.lean"
+   }
+  ]
+ },
+ "325": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/325.md",
+  "targets": [
+   {
+    "title": "Complete Crouzeix inequality and sharpness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DirectCrouzeix.lean"
+   },
+   {
+    "title": "Complete polynomial inequality and sharpness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CompleteCrouzeix.lean"
+   },
+   {
+    "title": "Optimal similarity and boundary representation",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/StructuralCrouzeix.lean"
+   },
+   {
+    "title": "Complete sharp Crouzeix theorem on arbitrary Hilbert spaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CrouzeixHilbert.lean"
+   },
+   {
+    "title": "Numerical-range geometry and finite-compression support",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HilbertCrouzeix.lean"
+   }
+  ]
+ },
+ "326": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/326.md",
+  "targets": [
+   {
+    "title": "Cotype–cotype equivalence with approximation property",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Cotype.lean"
+   }
+  ]
+ },
+ "327": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/327.md",
+  "targets": [
+   {
+    "title": "Nontrivial Markov type and superreflexivity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MarkovType.lean"
+   }
+  ]
+ },
+ "328": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/328.md",
+  "targets": [
+   {
+    "title": "Nonexpansive fixed points in reflexive spaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ReflexiveFixedPoints.lean"
+   }
+  ]
+ },
+ "329": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/329.md",
+  "targets": [
+   {
+    "title": "Counterexample to metric-entropy duality",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MetricEntropyDuality.lean"
+   }
+  ]
+ },
+ "330": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/330.md",
+  "targets": [
+   {
+    "title": "Quantitative renorming of real $\\ell_1$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RealL1Renorming.lean"
+   },
+   {
+    "title": "Uniformly discrete Lipschitz-free space with AP but no BAP",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DiscreteLipschitzFree.lean"
+   }
+  ]
+ },
+ "331": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/331.md",
+  "targets": [
+   {
+    "title": "Reflexive tree space, midpoint modulus, and diamond distortion",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ForestSpace.lean"
+   },
+   {
+    "title": "Midpoint-lens tail estimate",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MidpointLenses.lean"
+   },
+   {
+    "title": "All-pairs diamond distortion bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DiamondDistortion.lean"
+   },
+   {
+    "title": "Exact asymptotic moduli and a Daugavet example",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DaugavetModuli.lean"
+   },
+   {
+    "title": "Tree-potential midpoint convexity and renorming obstruction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BoundedTreePotentials.lean"
+   },
+   {
+    "title": "Independent-product spaces and positive midpoint moduli",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IndependentProducts.lean"
+   },
+   {
+    "title": "Recursive-potential spaces and midpoint convexity",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/RecursivePotentials.lean"
+   }
+  ]
+ },
+ "333": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/333.md",
+  "targets": [
+   {
+    "title": "Smooth isometric immersion of every closed surface into four-space",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SurfaceImmersion.lean"
+   }
+  ]
+ },
+ "334": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/334.md",
+  "targets": [
+   {
+    "title": "Smooth local isometric-immersion obstruction",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/IsometricImmersion.lean"
+   }
+  ]
+ },
+ "337": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/337.md",
+  "targets": [
+   {
+    "title": "Optimality of the Euclidean filling coefficient",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/FillingCoefficient.lean"
+   },
+   {
+    "title": "Sharp integral fillings in proper $\\mathrm{CAT}(0)$ spaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SharpCAT0Filling.lean"
+   }
+  ]
+ },
+ "342": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/342.md",
+  "targets": [
+   {
+    "title": "Taming implies compatibility",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/TamingCompatibility.lean"
+   }
+  ]
+ },
+ "343": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/343.md",
+  "targets": [
+   {
+    "title": "Exact criterion for higher-dimensional symplectic ball packings",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BallPacking.lean"
+   },
+   {
+    "title": "Necessity of the volume and pairwise capacity inequalities",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BallPackingNecessity.lean"
+   }
+  ]
+ },
+ "347": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/347.md",
+  "targets": [
+   {
+    "title": "Three-fixed-point Arnold counterexample",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ArnoldCounterexample.lean"
+   }
+  ]
+ },
+ "348": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/348.md",
+  "targets": [
+   {
+    "title": "Classification of positively curved Einstein four-manifolds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/EinsteinFour.lean"
+   }
+  ]
+ },
+ "350": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/350.md",
+  "targets": [
+   {
+    "title": "Sharp upper bound for nodal length on smooth surfaces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NodalLength.lean"
+   },
+   {
+    "title": "Nodal counterexamples in dimensions three and four",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SmoothYau.lean"
+   },
+   {
+    "title": "Unbounded nodal ratio on $S^4\\times S^1$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/YauCounterexample.lean"
+   }
+  ]
+ },
+ "353": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/353.md",
+  "targets": [
+   {
+    "title": "Affine Bernstein classification for complete graphs in dimensions three through nine",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/AffineBernstein.lean"
+   }
+  ]
+ },
+ "354": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/354.md",
+  "targets": [
+   {
+    "title": "Isoperimetric profile and all minimizers in the cubic flat three-torus",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CubicTorus.lean"
+   }
+  ]
+ },
+ "356": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/356.md",
+  "targets": [
+   {
+    "title": "Weak Hessian bounds along every geodesic",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WeakHessian.lean"
+   }
+  ]
+ },
+ "358": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/358.md",
+  "targets": [
+   {
+    "title": "No conjugate points without a nonpositively curved metric",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ConjugatePoints.lean"
+   }
+  ]
+ },
+ "359": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/359.md",
+  "targets": [
+   {
+    "title": "Negatively pinched Kähler threefold without bounded coordinates",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/PinchedKahler.lean"
+   }
+  ]
+ },
+ "360": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/360.md",
+  "targets": [
+   {
+    "title": "Convex injectivity domains under weak MTW",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/WeakMTWGlobalSupport.lean"
+   },
+   {
+    "title": "Uniform bi-Hölder optimal transport",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BiholderTransport.lean"
+   }
+  ]
+ },
+ "361": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/361.md",
+  "targets": [
+   {
+    "title": "Counterexample to harmonic dimension comparison",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HarmonicGrowth.lean"
+   }
+  ]
+ },
+ "362": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/362.md",
+  "targets": [
+   {
+    "title": "Global classical Vlasov–Maxwell solutions",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VlasovMaxwell.lean"
+   }
+  ]
+ },
+ "363": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/363.md",
+  "targets": [
+   {
+    "title": "Two periodic hard-sphere Boltzmann solutions with the same data",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BoltzmannNonuniqueness.lean"
+   }
+  ]
+ },
+ "365": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/365.md",
+  "targets": [
+   {
+    "title": "Scalar conductivity nonuniqueness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Conductivity.lean"
+   }
+  ]
+ },
+ "367": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/367.md",
+  "targets": [
+   {
+    "title": "A nonflat one-homogeneous Bernoulli minimizer in dimension seven",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BernoulliNonflatInSeven.lean"
+   }
+  ]
+ },
+ "369": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/369.md",
+  "targets": [
+   {
+    "title": "Strict hot spots and absence of interior critical points",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HotSpots.lean"
+   }
+  ]
+ },
+ "370": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/370.md",
+  "targets": [
+   {
+    "title": "Subcritical Hénon–Lane–Emden nonexistence",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/HenonEmden.lean"
+   }
+  ]
+ },
+ "371": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/371.md",
+  "targets": [
+   {
+    "title": "Stable self-similar blowup and positive-probability Gaussian blowup",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/DefocusingNLS.lean"
+   }
+  ]
+ },
+ "372": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/372.md",
+  "targets": [
+   {
+    "title": "Global uniqueness of smooth isotropic Lamé moduli",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ElasticityUniqueness.lean"
+   }
+  ]
+ },
+ "373": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/373.md",
+  "targets": [
+   {
+    "title": "Coulomb Monge nonattainment with equality of infima",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/CoulombCounterexample.lean"
+   }
+  ]
+ },
+ "374": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/374.md",
+  "targets": [
+   {
+    "title": "One-third stability of Brenier maps and sharpness",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Brenier.lean"
+   }
+  ]
+ },
+ "376": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/376.md",
+  "targets": [
+   {
+    "title": "Positive diagonal programs on incompressible coding sheets",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SolenoidalSheetPrograms.lean"
+   },
+   {
+    "title": "Rapidly decaying alternating-coordinate memory",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NavierStokesAlternating.lean"
+   },
+   {
+    "title": "Pointwise and integral velocity-field detection of halting",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NavierStokesVelocity.lean"
+   },
+   {
+    "title": "Incompressible transport of solid boxes",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BalancedBoxRouting.lean"
+   },
+   {
+    "title": "Finite computation in a balanced zero-data fluid flow",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/BalancedThreeStack.lean"
+   },
+   {
+    "title": "Effective finite computation detected by a fixed particle",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ForcedNavierStokesComputation.lean"
+   }
+  ]
+ },
+ "378": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/378.md",
+  "targets": [
+   {
+    "title": "Exact counting and SAT on canonical inputs in subexponential time and polynomial space",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SubexponentialSAT.lean"
+   }
+  ]
+ },
+ "379": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/379.md",
+  "targets": [
+   {
+    "title": "Strict inclusions among VF, VBP, VP, and VNP over every field",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ArithmeticHierarchy.lean#L209-L211"
+   },
+   {
+    "title": "Separation of exact VP and VNP over every field",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/VPVNP.lean#L51-L54"
+   },
+   {
+    "title": "Forward and inverse transforms, upper and lower circuit bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L232-L245"
+   },
+   {
+    "title": "Batched transforms, upper and lower circuit bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L294-L310"
+   },
+   {
+    "title": "Subsequential savings for exact complex DFT circuits",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/ExactFourier.lean#L51-L57"
+   },
+   {
+    "title": "Uniform exact DFT and convolution with a power saving",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/UniformFourier.lean#L317-L330"
+   },
+   {
+    "title": "Earlier deterministic integer multiplication upper bound",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NearSquareRootMultiplication.lean#L130-L151"
+   },
+   {
+    "title": "Uniform integer multiplication upper bound with logarithmic exponent $1/2+o(1)$",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/NearSquareRootMultiplication.lean#L105-L123"
+   },
+   {
+    "title": "Multitape lower bound under Weak ETH",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MultitapeWeakETH.lean#L371-L382"
+   },
+   {
+    "title": "Optimal logarithmic exponent under Weak ETH",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MultitapeWeakETH.lean#L387-L401"
+   },
+   {
+    "title": "Exact square matrix multiplication exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L106-L107"
+   },
+   {
+    "title": "Exact dual matrix multiplication exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L110-L118"
+   },
+   {
+    "title": "Exact rectangular matrix multiplication exponent",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/MatrixExponent.lean#L121-L131"
+   },
+   {
+    "title": "Fixed-base bound for an $r$-petal sunflower",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Sunflower.lean#L13-L17"
+   }
+  ]
+ },
+ "380": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/380.md",
+  "targets": [
+   {
+    "title": "Instruction count and rational bit-length bounds",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LinearProgramming.lean#L146-L164"
+   },
+   {
+    "title": "Strongly polynomial feasibility for rational linear programs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LinearProgramming.lean#L167"
+   },
+   {
+    "title": "Strongly polynomial optimization for rational linear programs",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/LinearProgramming.lean#L170"
+   },
+   {
+    "title": "Negation of the polynomial Hirsch conjecture",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L148-L150"
+   },
+   {
+    "title": "Superpolynomial edge diameter of simple rational polytopes",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L132-L137"
+   },
+   {
+    "title": "Edge diameter eventually exceeds every polynomial in the facet count",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L140-L145"
+   },
+   {
+    "title": "Superpolynomial distance between vertices with a prescribed objective gap",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L108-L118"
+   },
+   {
+    "title": "Superpolynomial diameter allowing moves across low-dimensional faces",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L121-L129"
+   },
+   {
+    "title": "Distance lower bound for prescribed dimension and facet excess",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/Hirsch.lean#L153-L160"
+   }
+  ]
+ },
+ "381": {
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/381.md",
+  "targets": [
+   {
+    "title": "Negation of the smooth Poincaré conjecture in dimension four",
+    "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/ComparatorChallenges/SmoothPoincare.lean#L35-L42"
+   }
+  ]
+ }
+}

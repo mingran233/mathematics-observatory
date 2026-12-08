@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#FAF9F5" />
+    <title>数学监控 · 数学前沿大盘</title>
+    <link rel="icon" href="./assets/feather.svg" />
+    <link rel="stylesheet" href="./assets/site.css" />
+    <link rel="stylesheet" href="./assets/katex.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳至内容</a>
+    <header>
+      <div class="navwrap">
+        <a class="brand" href="#/"
+          ><img src="./assets/feather.svg" alt="" />数学监控</a
+        >
+        <nav id="nav" aria-label="主导航"></nav>
+        <button id="search-open" aria-label="搜索问题">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 5 5" /></svg
+          ><span>搜索问题</span><kbd>/</kbd>
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer>
+      <div><img src="./assets/feather.svg" alt="" />数学监控</div>
+      <span>静态快照 · 2026-12-08 06:34 UTC<br />北京时间 2026-12-08 14:34</span
+      ><a href="#/archive/method">数据与收录说明</a>
+    </footer>
+    <dialog id="search-dialog">
+      <form method="dialog">
+        <label for="search-input">搜索数学问题</label
+        ><button aria-label="关闭搜索">×</button>
+      </form>
+      <input
+        id="search-input"
+        type="search"
+        placeholder="中文、英文、简称或数学家"
+      />
+      <div id="search-results"></div>
+    </dialog>
+    <script src="./assets/snapshot.js"></script>
+    <script src="./assets/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,992 @@
+[
+  {
+    "field": "数理逻辑与基础",
+    "sub": "集合论",
+    "source": "大基数与决定性",
+    "url": "https://plato.stanford.edu/archives/fall2018/entries/large-cardinals-determinacy/",
+    "scope": "已检索「大基数与决定性」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Set theory independence open problems by set theorists"
+  },
+  {
+    "field": "数理逻辑与基础",
+    "sub": "模型论",
+    "source": "Shelah 范畴性问题",
+    "url": "https://shelah.logic.at/files/241600/mt-v3-n3-p02-s.pdf",
+    "scope": "已检索「Shelah 范畴性问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Shelah model theory classification open problems stability"
+  },
+  {
+    "field": "数理逻辑与基础",
+    "sub": "证明论",
+    "source": "Rathjen 序数分析",
+    "url": "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM2006.2/ICM2006.2.ocr.pdf",
+    "scope": "已检索「Rathjen 序数分析」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "proof theory ordinal analysis open problems Rathjen"
+  },
+  {
+    "field": "数理逻辑与基础",
+    "sub": "可计算性理论",
+    "source": "AMS 可计算性与未解问题",
+    "url": "https://doi.org/10.1090/CONM/257",
+    "scope": "已检索「AMS 可计算性与未解问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "computability theory open problems computably enumerable degrees Soare"
+  },
+  {
+    "field": "数理逻辑与基础",
+    "sub": "类型论与数学基础",
+    "source": "同伦类型论专著",
+    "url": "https://homotopytypetheory.org/book/",
+    "scope": "已检索「同伦类型论专著」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "homotopy type theory open problems univalence book"
+  },
+  {
+    "field": "数理逻辑与基础",
+    "sub": "形式化数学",
+    "source": "Liquid Tensor Experiment 蓝图",
+    "url": "https://leanprover-community.github.io/liquid/sect0001.html",
+    "scope": "已检索「Liquid Tensor Experiment 蓝图」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "formalization mathematics open challenges Lean Liquid Tensor Experiment Scholze"
+  },
+  {
+    "field": "数论",
+    "sub": "解析数论",
+    "source": "Green 的百题清单",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf",
+    "scope": "已检索「Green 的百题清单」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "analytic number theory open problems Green 100 open problems"
+  },
+  {
+    "field": "数论",
+    "sub": "代数数论",
+    "source": "LMFDB 猜想索引",
+    "url": "https://lmfdb-conjectures.org/conjectures/",
+    "scope": "已检索「LMFDB 猜想索引」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "algebraic number theory open problems class groups Cohen Lenstra"
+  },
+  {
+    "field": "数论",
+    "sub": "丢番图方程",
+    "source": "Waldschmidt 丢番图问题",
+    "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/odp.pdf",
+    "scope": "已检索「Waldschmidt 丢番图问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Waldschmidt open Diophantine problems survey"
+  },
+  {
+    "field": "数论",
+    "sub": "丢番图逼近",
+    "source": "Waldschmidt 丢番图逼近综述",
+    "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/odp.pdf",
+    "scope": "已检索「Waldschmidt 丢番图逼近综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Diophantine approximation open problems Waldschmidt"
+  },
+  {
+    "field": "数论",
+    "sub": "算术几何",
+    "source": "曲线与簇上有理点问题",
+    "url": "https://www.cambridge.org/core/books/abs/galois-representations-in-arithmetic-algebraic-geometry/open-problems-regarding-rational-points-on-curves-and-varieties/B5A1A706B111DA866DB025147BACA06E",
+    "scope": "已检索「曲线与簇上有理点问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "arithmetic geometry rational points curves open problems Mazur"
+  },
+  {
+    "field": "数论",
+    "sub": "超越数论",
+    "source": "Waldschmidt 超越数问题",
+    "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/TNTOpenPbsVI.pdf",
+    "scope": "已检索「Waldschmidt 超越数问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "transcendental number theory open problems Waldschmidt Schanuel"
+  },
+  {
+    "field": "数论",
+    "sub": "模形式与自守形式",
+    "source": "Langlands 函子性综述",
+    "url": "https://publications.ias.edu/sites/default/files/where-stands-functoriality-today_rpl_1.pdf",
+    "scope": "已检索「Langlands 函子性综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Langlands functoriality conjectures open problems Arthur"
+  },
+  {
+    "field": "数论",
+    "sub": "计算数论",
+    "source": "Adleman–McCurley 问题集",
+    "url": "https://www.cse.iitk.ac.in/users/manindra/CS681/open-problems-in-number.pdf",
+    "scope": "已检索「Adleman–McCurley 问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "computational number theory open problems Adleman McCurley"
+  },
+  {
+    "field": "代数",
+    "sub": "群论",
+    "source": "Kourovka 群论问题集",
+    "url": "https://kourovkanotebookorg.wordpress.com/",
+    "scope": "已检索「Kourovka 群论问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Kourovka Notebook unsolved problems group theory"
+  },
+  {
+    "field": "代数",
+    "sub": "环与结合代数",
+    "source": "Dniester 环与模问题集",
+    "url": "https://math.usask.ca/~bremner/research/publications/dniester.pdf",
+    "scope": "已检索「Dniester 环与模问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Dniester Notebook unsolved problems theory rings modules"
+  },
+  {
+    "field": "代数",
+    "sub": "域论与伽罗瓦理论",
+    "source": "Zywina 逆伽罗瓦问题",
+    "url": "https://pi.math.cornell.edu/~zywina/papers/smallGalois.pdf",
+    "scope": "已检索「Zywina 逆伽罗瓦问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "inverse Galois problem survey Malle open problems"
+  },
+  {
+    "field": "代数",
+    "sub": "交换代数",
+    "source": "Hochster 同调猜想",
+    "url": "https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2024/08/DSlim2.pdf",
+    "scope": "已检索「Hochster 同调猜想」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "commutative algebra homological conjectures Hochster open problems"
+  },
+  {
+    "field": "代数",
+    "sub": "李代数与非结合代数",
+    "source": "Kac 超对称分类",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=b14f2bd9209001ad94613311f7a04cd8c36630f6&repid=rep1&type=pdf",
+    "scope": "已检索「Kac 超对称分类」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Lie algebras open problems Kac classification"
+  },
+  {
+    "field": "代数",
+    "sub": "表示论",
+    "source": "模表示特征标",
+    "url": "https://dspace.mit.edu/entities/publication/80a7785f-ca3e-4484-a903-ce959ff8d83a",
+    "scope": "已检索「模表示特征标」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "representation theory modular representations Lusztig character formula survey"
+  },
+  {
+    "field": "代数",
+    "sub": "范畴与同调代数",
+    "source": "相对同调维数",
+    "url": "https://doi.org/10.3934/era.2026205",
+    "scope": "已检索「相对同调维数」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "homological algebra finitistic dimension conjecture open problems"
+  },
+  {
+    "field": "代数",
+    "sub": "代数 K 理论",
+    "source": "Farrell–Jones 猜想综述",
+    "url": "https://arxiv.org/abs/2507.11337",
+    "scope": "已检索「Farrell–Jones 猜想综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "algebraic K-theory Farrell Jones conjecture survey Lueck"
+  },
+  {
+    "field": "代数",
+    "sub": "线性与多重线性代数",
+    "source": "Landsberg 张量秩讲义",
+    "url": "https://people.tamu.edu/~jml/Berkcourse25L1.pdf",
+    "scope": "已检索「Landsberg 张量秩讲义」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "tensor rank linear algebra open problems Landsberg"
+  },
+  {
+    "field": "代数",
+    "sub": "格论与泛代数",
+    "source": "Freese 序与格问题",
+    "url": "https://math.hawaii.edu/~ralph/Preprints/SomeOrderQuestions.pdf",
+    "scope": "已检索「Freese 序与格问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "lattice theory open problems free lattice Freese"
+  },
+  {
+    "field": "几何",
+    "sub": "代数几何",
+    "source": "Hartshorne 射影空间向量丛",
+    "url": "https://doi.org/10.1016/0040-9383(79)90030-2",
+    "scope": "已检索「Hartshorne 射影空间向量丛」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Hartshorne problems algebraic vector bundles projective spaces"
+  },
+  {
+    "field": "几何",
+    "sub": "双有理几何",
+    "source": "Clay 双有理几何讲义",
+    "url": "https://www.claymath.org/wp-content/uploads/2022/03/cmip08c.pdf",
+    "scope": "已检索「Clay 双有理几何讲义」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "birational geometry minimal model program open problems abundance conjecture Kollár"
+  },
+  {
+    "field": "几何",
+    "sub": "复几何",
+    "source": "Demailly 复几何问题",
+    "url": "https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/problems_lelong.pdf",
+    "scope": "已检索「Demailly 复几何问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "complex geometry open problems Demailly compact complex manifolds"
+  },
+  {
+    "field": "几何",
+    "sub": "微分与黎曼几何",
+    "source": "Gromov 标量曲率 101 问",
+    "url": "https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/101-problemsOct1-2017.pdf",
+    "scope": "已检索「Gromov 标量曲率 101 问」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Gromov 101 questions positive scalar curvature"
+  },
+  {
+    "field": "几何",
+    "sub": "辛与接触几何",
+    "source": "辛嵌入问题",
+    "url": "https://academic.oup.com/book/43512/chapter-abstract/364196235",
+    "scope": "已检索「辛嵌入问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "symplectic geometry open problems McDuff embedding symplectic"
+  },
+  {
+    "field": "几何",
+    "sub": "凸几何",
+    "source": "Klartag–Lehec 切片问题",
+    "url": "https://arxiv.org/abs/2412.15044",
+    "scope": "已检索「Klartag–Lehec 切片问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "convex geometry open problems slice hyperplane KLS"
+  },
+  {
+    "field": "几何",
+    "sub": "离散与计算几何",
+    "source": "计算几何 Open Problems Project",
+    "url": "https://topp.openproblem.net/",
+    "scope": "已检索「计算几何 Open Problems Project」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "discrete computational geometry open problems project Demaine O'Rourke"
+  },
+  {
+    "field": "几何",
+    "sub": "度量几何",
+    "source": "度量嵌入与非线性不等式",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/53A8285B52258DCDBDF1343305D10DD4/S2050508616000019a.pdf/div-class-title-metric-span-class-inlineformula-span-class-alternatives-img-class-inline-graphic-mathjax-alternative-mathjax-alt-graphic-mathjax-off-data-mimesubtype-gif-data-type-simple-src-staticdomain-binary-version-id-urn-cambridge-org-id-binary-20160920235108143-0373-s2050508616000019-s2050508616000019-inline1-gif-span-class-mathjax-tex-wrapper-data-mathjax-type-texmath-span-class-tex-math-mathjax-tex-math-mathjax-on-x-p-span-span-span-span-inequalities-div.pdf",
+    "scope": "已检索「度量嵌入与非线性不等式」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "metric geometry embedding conjectures open problems Naor"
+  },
+  {
+    "field": "几何",
+    "sub": "有限几何",
+    "source": "Moorhouse 有限几何问题",
+    "url": "https://ericmoorhouse.org/problems.html",
+    "scope": "已检索「Moorhouse 有限几何问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "finite geometry open problems finite projective planes survey"
+  },
+  {
+    "field": "拓扑",
+    "sub": "点集拓扑",
+    "source": "βℕ 拓扑问题",
+    "url": "https://repository.tudelft.nl/file/File_ecdaee5c-3e5a-4776-b30e-6c5ea8b85e95?preview=1",
+    "scope": "已检索「βℕ 拓扑问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "set theoretic topology open problems topology Jan van Mill"
+  },
+  {
+    "field": "拓扑",
+    "sub": "代数拓扑与同伦论",
+    "source": "Ravenel 的 Kervaire 问题资料",
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/kervaire.html",
+    "scope": "已检索「Ravenel 的 Kervaire 问题资料」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "stable homotopy groups of spheres open problems Kervaire invariant Hill Hopkins"
+  },
+  {
+    "field": "拓扑",
+    "sub": "低维拓扑",
+    "source": "Kirby 低维拓扑问题集",
+    "url": "https://www.kurims.kyoto-u.ac.jp/~ildt/prob25.pdf",
+    "scope": "已检索「Kirby 低维拓扑问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Kirby problems low dimensional topology updated 2025"
+  },
+  {
+    "field": "拓扑",
+    "sub": "几何拓扑与流形",
+    "source": "四维流形三分解",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6205445/",
+    "scope": "已检索「四维流形三分解」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "manifolds geometric topology surgery open problems Kirby"
+  },
+  {
+    "field": "拓扑",
+    "sub": "纽结与辫群",
+    "source": "Ohtsuki 纽结与三流形问题",
+    "url": "https://www.maths.tcd.ie/EMIS/journals/UW/gt/GTMon4/paper24.abs.html",
+    "scope": "已检索「Ohtsuki 纽结与三流形问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Ohtsuki problems invariants knots 3-manifolds"
+  },
+  {
+    "field": "拓扑",
+    "sub": "微分拓扑",
+    "source": "Donaldson 几何拓扑问题",
+    "url": "https://www.ma.ic.ac.uk/~skdona/NONLINEARITYPROBLEMS.PDF",
+    "scope": "已检索「Donaldson 几何拓扑问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Donaldson some problems differential geometry topology"
+  },
+  {
+    "field": "分析",
+    "sub": "实分析与测度论",
+    "source": "测度与微分",
+    "url": "https://www.cambridge.org/core/books/abs/real-analysis-and-probability/measure-topology-and-differentiation/9EFE43BA1550964744EE3E5C91FC16F9",
+    "scope": "已检索「测度与微分」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "real analysis measure theory differentiation open problems differentiation basis"
+  },
+  {
+    "field": "分析",
+    "sub": "复分析与多复变",
+    "source": "Hayman–Lingham 函数论问题",
+    "url": "https://arxiv.org/abs/1809.07200",
+    "scope": "已检索「Hayman–Lingham 函数论问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Hayman Lingham research problems function theory"
+  },
+  {
+    "field": "分析",
+    "sub": "调和与傅里叶分析",
+    "source": "Tao 傅里叶限制问题文献",
+    "url": "https://www.math.ucla.edu/~tao/kakeya.html",
+    "scope": "已检索「Tao 傅里叶限制问题文献」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "harmonic analysis open problems restriction conjecture Tao"
+  },
+  {
+    "field": "分析",
+    "sub": "泛函分析",
+    "source": "Banach 空间旋转问题",
+    "url": "https://www.tandfonline.com/doi/abs/10.2989/16073606.2017.1315749",
+    "scope": "已检索「Banach 空间旋转问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Banach spaces open problems Banach Mazur Mazur problems"
+  },
+  {
+    "field": "分析",
+    "sub": "算子理论与算子代数",
+    "source": "Peterson 算子代数问题",
+    "url": "https://www.math.uwaterloo.ca/~j37peter/problems.html",
+    "scope": "已检索「Peterson 算子代数问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "operator algebras open problems Kadison Singer Weaver"
+  },
+  {
+    "field": "分析",
+    "sub": "几何测度论",
+    "source": "Mitsis 平面距离集问题",
+    "url": "https://fourier.math.uoc.gr/~mitsis/article/distance.pdf",
+    "scope": "已检索「Mitsis 平面距离集问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "geometric measure theory open problems Falconer distance set"
+  },
+  {
+    "field": "分析",
+    "sub": "逼近论与特殊函数",
+    "source": "Lubinsky 加权逼近综述",
+    "url": "https://lubinsky.math.gatech.edu/Research%20papers/SaffConfSurvey%28Lubinsky%29.pdf",
+    "scope": "已检索「Lubinsky 加权逼近综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "approximation theory open problems Bernstein constants approximation polynomials"
+  },
+  {
+    "field": "分析",
+    "sub": "势论",
+    "source": "Verdera 解析容量",
+    "url": "https://mat.uab.cat/web/jvm/wp-content/uploads/sites/35/2024/01/Granada-Verdera.pdf",
+    "scope": "已检索「Verdera 解析容量」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "potential theory open problems logarithmic capacity polarization"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "常微分方程",
+    "source": "Ilyashenko–Yakovenko 极限环资料",
+    "url": "https://www.wisdom.weizmann.ac.il/~yakov/H-16/",
+    "scope": "已检索「Ilyashenko–Yakovenko 极限环资料」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "open problems ordinary differential equations Hilbert 16 Ilyashenko"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "偏微分方程",
+    "source": "Constantin 偏微分方程问题",
+    "url": "https://web.math.princeton.edu/~const/2k.pdf",
+    "scope": "已检索「Constantin 偏微分方程问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "partial differential equations open problems Constantin fluid dynamics"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "动力系统与遍历论",
+    "source": "Frantzikinakis 多重遍历平均",
+    "url": "https://arxiv.org/abs/1103.3808",
+    "scope": "已检索「Frantzikinakis 多重遍历平均」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "open problems ergodic theory multiple ergodic averages Frantzikinakis"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "可积系统",
+    "source": "有限维可积系统问题集",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6158379/",
+    "scope": "已检索「有限维可积系统问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "open problems questions challenges finite dimensional integrable systems"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "差分与泛函方程",
+    "source": "有理差分系统问题",
+    "url": "https://www.sjm.ba/index.php/sjm/article/view/267",
+    "scope": "已检索「有理差分系统问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "difference equations open problems discrete dynamical systems rational difference equations"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "变分法与几何分析",
+    "source": "极小曲面与 Allen–Cahn 方程",
+    "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v191-n1-p04-s.pdf",
+    "scope": "已检索「极小曲面与 Allen–Cahn 方程」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "geometric analysis open problems minimal surfaces Yau"
+  },
+  {
+    "field": "微分方程与动力系统",
+    "sub": "反问题",
+    "source": "Uhlmann 电导率反问题",
+    "url": "https://doi.org/10.1088/0266-5611/25/12/123011",
+    "scope": "已检索「Uhlmann 电导率反问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "inverse problems Calderon problem Uhlmann survey"
+  },
+  {
+    "field": "组合数学",
+    "sub": "图论",
+    "source": "Erdős 问题数据库",
+    "url": "https://www.erdosproblems.com/tags/graph%20theory",
+    "scope": "已检索「Erdős 问题数据库」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "graph theory open problems Erdős graphs "
+  },
+  {
+    "field": "组合数学",
+    "sub": "极值组合",
+    "source": "Keevash 超图 Turán 问题",
+    "url": "https://people.maths.ox.ac.uk/keevash/papers/turan-survey.pdf",
+    "scope": "已检索「Keevash 超图 Turán 问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "extremal combinatorics open problems Turan hypergraph problems Keevash"
+  },
+  {
+    "field": "组合数学",
+    "sub": "加法组合",
+    "source": "Green 加法组合问题",
+    "url": "https://people.maths.ox.ac.uk/greenbj/",
+    "scope": "已检索「Green 加法组合问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Ben Green open problems additive combinatorics"
+  },
+  {
+    "field": "组合数学",
+    "sub": "概率组合",
+    "source": "Kahn–Kalai 阈值与期望阈值",
+    "url": "https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/thresholds-and-expectation-thresholds/FD7DB18FFEC796EDAFEF299BC097A9CF",
+    "scope": "已检索「Kahn–Kalai 阈值与期望阈值」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "probabilistic combinatorics open problems thresholds Kahn Kalai"
+  },
+  {
+    "field": "组合数学",
+    "sub": "代数与枚举组合",
+    "source": "Stanley 组合正性问题",
+    "url": "https://math.mit.edu/~rstan/pubs/pubfiles/116.pdf",
+    "scope": "已检索「Stanley 组合正性问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "algebraic combinatorics open problems Stanley positivity"
+  },
+  {
+    "field": "组合数学",
+    "sub": "组合设计",
+    "source": "Keevash 设计存在性",
+    "url": "https://people.maths.ox.ac.uk/keevash/papers/designsI.pdf",
+    "scope": "已检索「Keevash 设计存在性」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "existence of designs Keevash open problems"
+  },
+  {
+    "field": "组合数学",
+    "sub": "拉姆齐理论",
+    "source": "拉姆齐数研究",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56B267C2FD057C2E646E9AEC5026D5FE/S0963548322000360a.pdf/offdiagonal_book_ramsey_numbers.pdf",
+    "scope": "已检索「拉姆齐数研究」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Ramsey theory open problems diagonal Ramsey numbers Conlon"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "概率论与随机过程",
+    "source": "Aldous 概率问题集",
+    "url": "https://www.stat.berkeley.edu/~aldous/Research/OP/",
+    "scope": "已检索「Aldous 概率问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Aldous probability open problems Berkeley"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "随机分析与随机方程",
+    "source": "Hairer 随机方程",
+    "url": "https://www.hairer.org/SPDE.html",
+    "scope": "已检索「Hairer 随机方程」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "stochastic partial differential equations open problems Hairer KPZ"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "随机矩阵",
+    "source": "Deift 随机矩阵问题",
+    "url": "https://www.imath.kyiv.ua/~sigma/2017/016/sigma17-016.pdf",
+    "scope": "已检索「Deift 随机矩阵问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Deift open problems random matrix theory"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "随机几何与渗流",
+    "source": "Benjamini–Schramm 渗流问题",
+    "url": "https://www.maths.tcd.ie/EMIS/journals/EJP-ECP/article/view/978/0.html",
+    "scope": "已检索「Benjamini–Schramm 渗流问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "percolation open problems Benjamini Schramm"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "数理统计",
+    "source": "Donoho 极小极大风险",
+    "url": "https://web.stanford.edu/dept/statistics/cgi-bin/donoho/wp-content/uploads/2018/08/mrlp.pdf",
+    "scope": "已检索「Donoho 极小极大风险」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "statistics open problems minimax estimation Donoho"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "高维统计",
+    "source": "Randomstrasse 高维数据问题",
+    "url": "https://anmaillard.github.io/assets/pdf/publications/bandeira2025randomstrasse.pdf",
+    "scope": "已检索「Randomstrasse 高维数据问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Bandeira open problems high dimensional statistics"
+  },
+  {
+    "field": "概率与统计",
+    "sub": "贝叶斯统计与统计决策",
+    "source": "统计推断与决策讲义",
+    "url": "https://www.ma.imperial.ac.uk/~ayoung/ltcc/coursenotes2024.pdf",
+    "scope": "已检索「统计推断与决策讲义」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Bayesian decision theory open problems admissibility Stein estimator"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "计算复杂性",
+    "source": "Clay 计算复杂性问题",
+    "url": "https://www.claymath.org/millennium/p-vs-np/",
+    "scope": "已检索「Clay 计算复杂性问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "computational complexity open problems Clay Cook P NP"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "代数复杂性",
+    "source": "Valiant 复杂性类",
+    "url": "https://dmtcs.episciences.org/en/articles/260",
+    "scope": "已检索「Valiant 复杂性类」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "algebraic complexity open problems VP VNP Bürgisser"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "算法设计与分析",
+    "source": "细粒度复杂性综述",
+    "url": "https://doi.org/10.1145/3722234.3725825",
+    "scope": "已检索「细粒度复杂性综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "algorithms open problems fine grained complexity Williams"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "随机与近似算法",
+    "source": "非负矩阵积和式随机近似",
+    "url": "https://doi.org/10.1145/1008731.1008738",
+    "scope": "已检索「非负矩阵积和式随机近似」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "randomized approximation algorithms open problems graph permanent Jerrum Sinclair"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "数据结构与在线算法",
+    "source": "伸展树的竞争比",
+    "url": "https://arxiv.org/abs/2607.18498",
+    "scope": "已检索「伸展树的竞争比」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "data structures online algorithms open problems dynamic optimality splay trees"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "自动机与形式语言",
+    "source": "同步自动机未解问题",
+    "url": "https://arxiv.org/abs/2608.24245",
+    "scope": "已检索「同步自动机未解问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "automata theory open problems synchronizing automata Cerny conjecture Volkov"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "密码学",
+    "source": "Goldreich 密码学基础",
+    "url": "https://www.cambridge.org/core/books/abs/foundations-of-cryptography/computational-difficulty/C35EA023369910A6A2577673E59F1D59",
+    "scope": "已检索「Goldreich 密码学基础」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "cryptography foundations one way functions open problems survey Goldreich"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "量子计算",
+    "source": "量子查询复杂性问题",
+    "url": "https://doi.org/10.1145/3488559",
+    "scope": "已检索「量子查询复杂性问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "quantum computation complexity open problems Aaronson BQP"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "计算学习理论",
+    "source": "奇偶函数学习",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2024.38",
+    "scope": "已检索「奇偶函数学习」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "computational learning theory open problems efficient PAC learning parity noise"
+  },
+  {
+    "field": "理论计算机科学",
+    "sub": "分布式与并行计算",
+    "source": "FLP 共识不可能性",
+    "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf",
+    "scope": "已检索「FLP 共识不可能性」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "distributed computing impossibility consensus faulty process Fischer Lynch Paterson"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "数值线性代数",
+    "source": "主元消去的增长因子",
+    "url": "https://epubs.siam.org/doi/10.1137/0610012",
+    "scope": "已检索「主元消去的增长因子」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "numerical linear algebra open problems Higham growth factor Gaussian elimination"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "数值逼近与积分",
+    "source": "Niederreiter 拟蒙特卡洛方法",
+    "url": "https://www.ricam.oeaw.ac.at/files/people/siambook_nied.pdf",
+    "scope": "已检索「Niederreiter 拟蒙特卡洛方法」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "numerical integration quasi monte carlo open problems star discrepancy"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "微分方程数值解",
+    "source": "Tadmor 非线性方程数值法",
+    "url": "https://www.math.umd.edu/~tadmor/pub/PDEs/Tadmor%20BAMS_v49-2012.pdf",
+    "scope": "已检索「Tadmor 非线性方程数值法」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "numerical PDE open problems stability convergence finite difference"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "有限元与计算力学",
+    "source": "自适应有限元综述",
+    "url": "https://people.tamu.edu/~bonito/Publications/Preprints/2024_afem_acta.pdf",
+    "scope": "已检索「自适应有限元综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "finite element methods open problems a posteriori adaptive finite elements optimality"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "符号计算",
+    "source": "符号计算的挑战",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0747717100903705",
+    "scope": "已检索「符号计算的挑战」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "symbolic computation open problems complexity Groebner basis Mayr Meyer"
+  },
+  {
+    "field": "数值分析与科学计算",
+    "sub": "验证计算与误差分析",
+    "source": "区间运算验证",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0377042720301849",
+    "scope": "已检索「区间运算验证」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "verified numerical computation computer assisted proofs interval arithmetic open problems"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "连续与凸优化",
+    "source": "内点法综述",
+    "url": "https://www.cambridge.org/core/journals/acta-numerica/article/interiorpoint-methods-for-optimization/F6097FE6068CB228A724F28C3E3814A1",
+    "scope": "已检索「内点法综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "convex optimization open problems interior point complexity Nemirovski"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "离散与组合优化",
+    "source": "Max-Cut 不可近似性",
+    "url": "https://www.stat.berkeley.edu/~mossel/publications/max_cut_focs.pdf",
+    "scope": "已检索「Max-Cut 不可近似性」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "combinatorial optimization open problems Goemans Williamson max cut approximation"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "随机优化",
+    "source": "随机规划的复杂度",
+    "url": "https://optimization-online.org/2004/10/978/",
+    "scope": "已检索「随机规划的复杂度」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "stochastic programming open problems stochastic optimization complexity Nemirovski"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "最优控制",
+    "source": "Agrachev 几何控制问题",
+    "url": "https://people.sissa.it/~agrachev/agrachev_files/open.pdf",
+    "scope": "已检索「Agrachev 几何控制问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Agrachev open problems geometric control theory"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "运筹与排队论",
+    "source": "Bramson 排队网络稳定性",
+    "url": "https://projecteuclid.org/journals/probability-surveys/volume-5/issue-none/Stability-of-queueing-networks/10.1214/08-PS137.pdf",
+    "scope": "已检索「Bramson 排队网络稳定性」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "queueing theory open problems Bramson stability queueing networks"
+  },
+  {
+    "field": "最优化与运筹",
+    "sub": "博弈与社会选择",
+    "source": "Arrow 不可能性定理",
+    "url": "https://www.sciencedirect.com/science/article/pii/0022053170900153",
+    "scope": "已检索「Arrow 不可能性定理」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "social choice impossibility theorem Arrow original paper"
+  },
+  {
+    "field": "数学物理",
+    "sub": "经典与天体力学",
+    "source": "Saari 中心构型",
+    "url": "https://www.math.uci.edu/~dsaari/BAMA-pap.pdf",
+    "scope": "已检索「Saari 中心构型」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "celestial mechanics open problems Saari Newtonian n body"
+  },
+  {
+    "field": "数学物理",
+    "sub": "量子力学与谱理论",
+    "source": "Aizenman 数学物理问题",
+    "url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/index.html",
+    "scope": "已检索「Aizenman 数学物理问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical physics open problems Aizenman Schrodinger localization"
+  },
+  {
+    "field": "数学物理",
+    "sub": "量子场论与规范理论",
+    "source": "Clay 杨–米尔斯问题",
+    "url": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+    "scope": "已检索「Clay 杨–米尔斯问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Yang Mills mass gap Clay official"
+  },
+  {
+    "field": "数学物理",
+    "sub": "统计力学",
+    "source": "Ising 模型综述",
+    "url": "https://link.springer.com/article/10.1007/s11040-025-09515-1",
+    "scope": "已检索「Ising 模型综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical physics open problems Ising model critical exponents"
+  },
+  {
+    "field": "数学物理",
+    "sub": "广义相对论与引力",
+    "source": "数学广义相对论综述",
+    "url": "https://doi.org/10.1007/S10714-019-2559-5",
+    "scope": "已检索「数学广义相对论综述」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical general relativity open problems cosmic censorship Penrose"
+  },
+  {
+    "field": "数学物理",
+    "sub": "流体力学与湍流",
+    "source": "Constantin 欧拉方程",
+    "url": "https://web.math.princeton.edu/~const/eule.pdf",
+    "scope": "已检索「Constantin 欧拉方程」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "fluid dynamics open problems Constantin Euler blow up"
+  },
+  {
+    "field": "数学物理",
+    "sub": "连续介质与固体力学",
+    "source": "Ball 弹性问题",
+    "url": "https://www.maths.ox.ac.uk/node/16720",
+    "scope": "已检索「Ball 弹性问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Ball some open problems elasticity"
+  },
+  {
+    "field": "数学物理",
+    "sub": "电磁学／光学／传热（合并入口）",
+    "source": "Colton–Kress 逆散射",
+    "url": "https://num.math.uni-goettingen.de/bibi/preprintserie/preprints/kress/colton-kress-2009.pdf",
+    "scope": "已检索「Colton–Kress 逆散射」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "inverse scattering open problems electromagnetic waves Colton Kress"
+  },
+  {
+    "field": "信息与工程数学",
+    "sub": "信息论",
+    "source": "Shannon 信道容量",
+    "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+    "scope": "已检索「Shannon 信道容量」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "information theory open problems Shannon zero error capacity"
+  },
+  {
+    "field": "信息与工程数学",
+    "sub": "编码论",
+    "source": "Joyner–Kim 编码论问题集",
+    "url": "https://link.springer.com/book/10.1007/978-0-8176-8256-9",
+    "scope": "已检索「Joyner–Kim 编码论问题集」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "coding theory selected unsolved problems Joyner Kim"
+  },
+  {
+    "field": "信息与工程数学",
+    "sub": "信号与图像处理",
+    "source": "稀疏恢复与压缩感知",
+    "url": "https://compressed-sensing.eng.ed.ac.uk/sites/compressed-sensing.eng.ed.ac.uk/files/publications/Donoho_Tanner_CISS_2006.pdf",
+    "scope": "已检索「稀疏恢复与压缩感知」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "compressed sensing open problems sparse recovery Donoho Candès"
+  },
+  {
+    "field": "信息与工程数学",
+    "sub": "控制与系统理论",
+    "source": "Blondel 系统控制问题",
+    "url": "https://perso.uclouvain.be/vincent.blondel/books/openprobs/list.html",
+    "scope": "已检索「Blondel 系统控制问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "control theory list open problems Blondel"
+  },
+  {
+    "field": "信息与工程数学",
+    "sub": "网络与通信数学",
+    "source": "双用户高斯干扰信道",
+    "url": "https://arxiv.org/abs/cs/0702045",
+    "scope": "已检索「双用户高斯干扰信道」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "network information theory open problems interference channel capacity"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "数学生物学",
+    "source": "图灵系统与图案形成",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34743603/",
+    "scope": "已检索「图灵系统与图案形成」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical biology open problems pattern formation Turing morphogenesis"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "数学医学",
+    "source": "Radon 变换与断层成像",
+    "url": "https://doi.org/10.1090/psapm/063",
+    "scope": "已检索「Radon 变换与断层成像」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical medicine tomography inverse problems Radon transform"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "金融与保险数学",
+    "source": "Delbaen–Schachermayer 资产定价",
+    "url": "https://people.math.ethz.ch/~delbaen/ftp/preprints/NLB.pdf",
+    "scope": "已检索「Delbaen–Schachermayer 资产定价」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical finance fundamental theorem asset pricing Delbaen Schachermayer"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "数理经济学",
+    "source": "Arrow–Debreu 竞争均衡",
+    "url": "https://www.cambridge.org/core/books/abs/mathematical-economics/existence-of-an-equilibrium-for-a-competitive-economy/D7C421C4A20E10D8C76ED1F15CC52F3F",
+    "scope": "已检索「Arrow–Debreu 竞争均衡」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical economics existence equilibrium Arrow Debreu"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "地球与气候数学",
+    "source": "气候临界点与级联转变",
+    "url": "https://academic.oup.com/nsr/article/13/20/nwag478/8756423",
+    "scope": "已检索「气候临界点与级联转变」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "climate mathematics open problems tipping points stochastic dynamics review"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "数学化学",
+    "source": "富勒烯数学问题",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11938279/",
+    "scope": "已检索「富勒烯数学问题」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "mathematical chemistry open problems fullerene isomer enumeration graph theory"
+  },
+  {
+    "field": "交叉与应用数学",
+    "sub": "数据科学与机器学习数学",
+    "source": "Bandeira 数据科学 42 问",
+    "url": "https://people.math.ethz.ch/~abandeira/TenLecturesFortyTwoProblems.pdf",
+    "scope": "已检索「Bandeira 数据科学 42 问」，用于核对本方向的代表命题或已有成果。",
+    "gap": "尚待逐题核查该来源中其他结论的版本、首解归属及截点前进展。",
+    "query": "Bandeira 42 open problems mathematics of data science"
+  }
+]

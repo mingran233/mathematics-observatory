@@ -1,0 +1,349 @@
+{
+  "problems": [
+    {
+      "id": "sic-all-dimensions",
+      "zh": "任意维数的对称信息完备量子测量",
+      "en": "Existence of SIC-POVMs in every dimension",
+      "field": "信息与工程数学",
+      "sub": "信号与图像处理",
+      "summary": "量子层析希望用尽量少而且彼此等价的测量重建量子态。在什么维数都能找到这种对称的测量设计吗？",
+      "statement": "对每个 d≥2，是否存在 ℂᵈ 中 d² 个单位向量 vⱼ，使任意不同 i,j 的 |⟨vᵢ,vⱼ⟩|² 都等于 1/(d+1)？此处考察存在性，不另加指定协变群的要求。",
+      "since": "1999",
+      "proposer": "Gerhard Zauner 等",
+      "aliases": [
+        "Zauner",
+        "SIC POVM",
+        "等角线",
+        "量子态层析"
+      ],
+      "tags": [
+        "量子计算",
+        "信息论",
+        "离散与计算几何"
+      ],
+      "sources": [
+        {
+          "label": "Khodaiemehr 的 Galois 约化及先决条件",
+          "url": "https://arxiv.org/abs/2611.01524"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-01",
+          "kind": "进展",
+          "title": "从 ghost SIC 到物理 SIC 的充分条件",
+          "detail": "Khodaiemehr 给出关于重叠单位的算术条件。ghost SIC 的弱 Hermitian 对称性允许额外解，尚需验证每个维数都存在满足正性与共轭要求的真正 SIC。",
+          "source": "https://arxiv.org/abs/2611.01524",
+          "people": [
+            "Hassan Khodaiemehr"
+          ],
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "gaussian-interference-capacity",
+      "zh": "双用户高斯干扰信道的精确容量域",
+      "en": "Exact capacity region of the two-user Gaussian interference channel",
+      "field": "信息与工程数学",
+      "sub": "网络与通信数学",
+      "summary": "两个发射机同时工作时，每个接收端都混入另一用户的信号。双方的可靠传输速率之间究竟能怎样取舍？",
+      "statement": "对无反馈、独立高斯白噪声、给定交叉增益和平均功率约束的双用户无记忆高斯干扰信道，刻画所有可达速率对的闭包，要求适用任意信道参数。",
+      "tags": [
+        "信息论",
+        "信号与图像处理"
+      ],
+      "aliases": [
+        "Gaussian interference channel",
+        "干扰网络容量"
+      ],
+      "sources": [
+        {
+          "label": "Etkin、Tse、Wang 接近一个比特的界",
+          "url": "https://arxiv.org/abs/cs/0702045"
+        }
+      ],
+      "events": [
+        {
+          "date": "2007-02-07",
+          "kind": "进展",
+          "title": "任意信道参数下获得固定误差的容量刻画",
+          "detail": "简化的 Han–Kobayashi 分拆编码将可达区域逼近容量域至每用户一个比特内；精确到零误差的通用容量域仍待确定。",
+          "source": "https://arxiv.org/abs/cs/0702045",
+          "people": [
+            "Raul Etkin",
+            "David Tse",
+            "Hua Wang"
+          ],
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "onsager-critical",
+      "zh": "Onsager 临界 Hölder 指数的能量守恒",
+      "en": "Onsager's conjecture at the critical Hölder endpoint",
+      "field": "数学物理",
+      "sub": "流体力学与湍流",
+      "summary": "指数严格小于三分之一时会出现能量变化的无黏解。恰好落在三分之一时，估计中的严格差额消失。",
+      "statement": "在三维环面上，无外力不可压缩 Euler 方程是否存在空间速度具有一致 C¹ᐟ³ 正则性、时间连续且总动能不守恒的弱解？取通常 Hölder 空间，不附加小尺度 Hölder 商趋零条件。",
+      "proposer": "Onsager 能量问题的临界情形",
+      "tags": [
+        "偏微分方程",
+        "调和与傅里叶分析"
+      ],
+      "aliases": [
+        "Onsager endpoint",
+        "临界能量耗散"
+      ],
+      "sources": [
+        {
+          "label": "Isett 的临界正则性论文",
+          "url": "https://arxiv.org/abs/1706.01549"
+        },
+        {
+          "label": "严格低于阈值的存在定理",
+          "url": "https://arxiv.org/abs/1608.08301"
+        }
+      ],
+      "events": [
+        {
+          "date": "2017-06-05",
+          "kind": "进展",
+          "title": "非守恒解可逼近临界正则性",
+          "detail": "Isett 的解同时具有所有严格小于 1/3 的指数。控制这些指数不足以控制 1/3 对应的 Hölder 半范数。",
+          "source": "https://arxiv.org/abs/1706.01549",
+          "people": [
+            "Philip Isett"
+          ],
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "negative-curvature-que",
+      "zh": "负曲率曲面的量子唯一遍历性",
+      "en": "Quantum unique ergodicity on negatively curved surfaces",
+      "field": "数学物理",
+      "sub": "量子力学与谱理论",
+      "summary": "把一个高频振动模式放在负曲率曲面上，它的能量是否必定遍布所有方向，并按统一的比例分布？",
+      "statement": "任意紧致无边界光滑负曲率曲面的任意归一化 Laplace 本征函数序列，特征值趋于无穷时，其微局部提升是否弱收敛到单位余切丛上的归一化 Liouville 测度？不添加 Hecke 本征函数条件。",
+      "since": "1994",
+      "proposer": "Zeév Rudnick、Peter Sarnak",
+      "aliases": [
+        "QUE",
+        "quantum chaos",
+        "量子混沌"
+      ],
+      "tags": [
+        "动力系统与遍历论",
+        "微分与黎曼几何"
+      ],
+      "sources": [
+        {
+          "label": "Lindenstrauss 对算术情形的定理",
+          "url": "https://annals.math.princeton.edu/2006/163-1/p03"
+        },
+        {
+          "label": "Dyatlov、Jin、Nonnenmacher 的满支撑结果",
+          "url": "https://arxiv.org/abs/1906.08923"
+        }
+      ],
+      "events": [
+        {
+          "date": "2006",
+          "kind": "进展",
+          "title": "算术情形的 Hecke 本征函数取得等分布",
+          "detail": "Lindenstrauss 的测度刚性方法给出算术双曲曲面上的重要特例，依赖额外的算术对称性。",
+          "source": "https://annals.math.princeton.edu/2006/163-1/p03",
+          "people": [
+            "Elon Lindenstrauss"
+          ],
+          "major": true
+        },
+        {
+          "date": "2019-06-21",
+          "kind": "进展",
+          "title": "一般负曲率曲面上的半经典极限均满支撑",
+          "detail": "每个非空开集都能看到质量；满支撑仍允许不同区域以不等比例分配质量，尚不能给出唯一 Liouville 极限。",
+          "source": "https://arxiv.org/abs/1906.08923",
+          "people": [
+            "Semyon Dyatlov",
+            "Long Jin",
+            "Stéphane Nonnenmacher"
+          ],
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "planar-lennard-jones",
+      "zh": "二维 Lennard–Jones 势的结晶猜想",
+      "en": "Crystallization for the planar Lennard–Jones 12–6 potential",
+      "field": "交叉与应用数学",
+      "sub": "数学化学",
+      "summary": "粒子过近时互相排斥，稍远时互相吸引。只从这种相互作用出发，最低能量是否会自己选出三角晶格？",
+      "statement": "取 v(r)=r⁻¹²−2r⁻⁶。对 n 个任意平面点的配对总能量，热力学极限中每粒子最小能量是否等于优化晶格尺度后的无限三角晶格每粒子能量？这里不预设构型为晶格，也不固定密度。",
+      "aliases": [
+        "LJ 12-6",
+        "Lennard Jones",
+        "三角晶格"
+      ],
+      "tags": [
+        "统计力学",
+        "连续与凸优化",
+        "几何测度论"
+      ],
+      "sources": [
+        {
+          "label": "Blanc 与 Lewin 的结晶猜想综述",
+          "url": "https://arxiv.org/abs/1504.01153"
+        },
+        {
+          "label": "Theil 对另一类相互作用势的平面结晶定理",
+          "url": "https://wrap.warwick.ac.uk/id/eprint/34053/"
+        },
+        {
+          "label": "三角格在完全单调势下的形式化范围",
+          "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/090.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "完全单调势的三角格极小性有了形式化记录",
+          "detail": "OpenAI 的成果组 090 处理固定密度及平方距离变量上的完全单调势。这里的 12–6 势含异号项，优化密度后的自由结晶亦是额外目标。",
+          "source": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/090.md",
+          "people": [],
+          "major": false,
+          "model": "OpenAI 内部模型",
+          "batch": "openai-722",
+          "substantive": false
+        }
+      ]
+    },
+    {
+      "id": "smooth-planar-drum",
+      "zh": "光滑平面鼓面的 Dirichlet 等谱问题",
+      "en": "Can one hear the shape of a smooth planar drum?",
+      "aliases": [
+        "光滑鼓面",
+        "Kac 问题",
+        "光滑区域的等谱刚性"
+      ],
+      "field": "微分方程与动力系统",
+      "sub": "反问题",
+      "tags": [
+        "谱几何",
+        "逆谱问题"
+      ],
+      "since": "1966",
+      "proposer": "Mark Kac（平面鼓面逆谱问题）",
+      "summary": "鼓面的全部固有频率，能否确定它的光滑边界？多边形鼓面可以形状不同却声音相同。对于光滑边界，已有结果识别出一批椭圆，而一般情形仍开放。",
+      "statement": "设 Ω₁、Ω₂ 是有界连通平面区域，边界均为 C∞。若两者的 Dirichlet 拉普拉斯本征值（包括重数）完全相同，是否一定能通过平面的欧氏等距变换彼此重合？",
+      "formula": "\\operatorname{Spec}_D(\\Omega_1)=\\operatorname{Spec}_D(\\Omega_2)\\quad\\Longrightarrow\\quad \\Omega_1\\cong\\Omega_2\\;?",
+      "sources": [
+        {
+          "label": "Kac 的原问题（1966）",
+          "url": "https://doi.org/10.2307/2313748"
+        },
+        {
+          "label": "Hezari 与 Zelditch 的原始预印本",
+          "url": "https://arxiv.org/abs/1907.03882"
+        },
+        {
+          "label": "小离心率椭圆定理",
+          "url": "https://annals.math.princeton.edu/2022/196-3/p04"
+        },
+        {
+          "label": "谱几何文献对光滑与凸情形的区分",
+          "url": "https://link.springer.com/article/10.1007/s12220-025-01922-8"
+        }
+      ],
+      "events": [
+        {
+          "date": "2019-07-08",
+          "kind": "进展",
+          "title": "小离心率椭圆可由全套固有频率确定",
+          "detail": "Hezari 与 Zelditch 证明，离心率充分小的椭圆在所有光滑平面鼓面中均由其 Dirichlet 谱确定。竞争区域无需预先假定为椭圆。",
+          "people": [
+            "Hamid Hezari",
+            "Steve Zelditch"
+          ],
+          "source": "https://arxiv.org/abs/1907.03882",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "atomic-dianion",
+      "zh": "原子至多束缚一个额外电子猜想",
+      "en": "Nonexistence of bound atomic dianions",
+      "aliases": [
+        "原子双负离子",
+        "最大负电离的常数一版本"
+      ],
+      "field": "交叉与应用数学",
+      "sub": "数学化学",
+      "tags": [
+        "量子力学",
+        "多体薛定谔算子",
+        "区间算术"
+      ],
+      "since": "1984",
+      "proposer": "原子负离子谱理论；Elliott Lieb 等研究最大负电离",
+      "summary": "一个含 Z 个质子的孤立原子，能否稳定地抓住至少 Z＋2 个电子？严格束缚要求最后一个电子逃到远处会提高能量。氦的四电子情形已有区间算术证明，一般核电荷的精确界仍开放。",
+      "statement": "对固定点核、整数核电荷 Z≥1 的非相对论库仑原子，取自旋 1/2 费米电子基态能量 E(N,Z)。是否对所有 N≥Z＋2 均有 E(N,Z)=E(N−1,Z)，即无法严格束缚第二个额外电子或更多额外电子？",
+      "formula": "N\\ge Z+2\\quad\\Longrightarrow\\quad E(N,Z)=E(N-1,Z)\\;?",
+      "sources": [
+        {
+          "label": "数学物理综述对常数一与一般常数的区分",
+          "url": "https://doi.org/10.1007/s11005-023-01631-9"
+        },
+        {
+          "label": "OpenAI 对库仑体系的统一上界",
+          "url": "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026"
+        },
+        {
+          "label": "氦的证明、作者贡献与区间证书",
+          "url": "https://hexagonmath.org/2611.00041v1"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "进展",
+          "title": "库仑分子手稿给出与核电荷无关的余量",
+          "detail": "对含 M 个固定核、总电荷为 Z 的分子，手稿给出严格束缚电子数不超过 Z＋CM。单核情形得到普适常数 C；其数值没有收紧到一。",
+          "model": "OpenAI 内部模型",
+          "people": [],
+          "batch": "openai-722",
+          "major": true,
+          "source": "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "进展",
+          "title": "氦的四电子体系不能严格束缚第四个电子",
+          "detail": "Shelley、Tartakovsky 与 Claude Fable 将能量比较化为三变量函数的非负性。Fable 编写区间算术程序并参与撰稿，另一个模型实例执行计算；作者公开证书。结论是 E(4,2)=E(3,2)。",
+          "people": [
+            "Alec Shelley",
+            "Daniel Tartakovsky"
+          ],
+          "model": "Claude Fable",
+          "major": true,
+          "source": "https://hexagonmath.org/2611.00041v1"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "onsager-critical",
+      "to": "onsager-euler",
+      "type": "临界反例将蕴含低于阈值的反例",
+      "source": "https://arxiv.org/abs/1706.01549"
+    }
+  ]
+}

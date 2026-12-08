@@ -1,0 +1,475 @@
+{
+  "problems": [
+    {
+      "id": "hadwiger-minor",
+      "zh": "哈德维格图子式猜想",
+      "en": "Hadwiger's graph minor conjecture",
+      "field": "组合数学",
+      "sub": "图论",
+      "since": "1943",
+      "proposer": "Hugo Hadwiger",
+      "statement": "任何不含完全图 Kₜ 作为子式的有限简单图，能否总用至多 t−1 种颜色给顶点正常染色？",
+      "summary": "这把染色所需的资源与图经收缩后能包含的完全图联系起来。一般的线性精确界仍然开放。",
+      "sources": [
+        {
+          "label": "排除完全子式时的色数界再收紧",
+          "url": "https://arxiv.org/abs/2609.06867"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-06",
+          "kind": "部分进展",
+          "title": "排除完全子式时的色数界再收紧",
+          "detail": "Liu 与 Luo 给出 O(t√log log t) 的一般上界，距离猜想所需的 t−1 尚有差距。",
+          "people": [
+            "Chun-Hung Liu",
+            "Jason Luo"
+          ],
+          "source": "https://arxiv.org/abs/2609.06867"
+        }
+      ]
+    },
+    {
+      "id": "erdos-hajnal",
+      "zh": "埃尔德什–哈伊纳尔猜想",
+      "en": "Erdős–Hajnal conjecture",
+      "field": "组合数学",
+      "sub": "拉姆齐理论",
+      "since": "1977",
+      "proposer": "Paul Erdős、András Hajnal",
+      "statement": "每个有限图 H 是否有常数 c(H)>0，使所有不含 H 作为诱导子图的 n 顶点图，都有大小至少 nᶜ⁽ᴴ⁾ 的团或独立集？",
+      "summary": "一般图只能保证对数规模的齐性子集。这个猜想问，禁掉任意一种局部图形，能否把它提高到多项式规模。",
+      "sources": [
+        {
+          "label": "禁任意固定诱导路径的情形得到证明",
+          "url": "https://arxiv.org/abs/2610.24887"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.01963",
+          "label": "路径情形的独立证明"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-17",
+          "kind": "部分进展",
+          "title": "禁任意固定诱导路径的情形得到证明",
+          "detail": "当 H 是任意固定路径时，Nguyen 给出所需的多项式下界。一般的禁图 H 仍开放。",
+          "people": [
+            "Tung H. Nguyen"
+          ],
+          "source": "https://arxiv.org/abs/2610.24887"
+        },
+        {
+          "date": "2026-11-01",
+          "kind": "独立证明",
+          "title": "禁路径的情形出现另一项证明",
+          "detail": "Huang、Zhou 与 Zhou 给出路径情形的另一证明，同一条一般猜想继续保留一个问题 ID。",
+          "source": "https://arxiv.org/abs/2611.01963",
+          "people": [
+            "Shenwei Huang",
+            "Yidong Zhou",
+            "Yuwen Zhou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "union-closed",
+      "zh": "弗兰克尔并闭集族猜想",
+      "en": "Frankl's union-closed sets conjecture",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "since": "1979",
+      "proposer": "Péter Frankl",
+      "statement": "给定一个非空的有限集族，若其包含非空集且对两两取并封闭，是否必有一个元素至少属于半数成员？",
+      "summary": "只用并集封闭这一条约束，能否强制某个元素反复出现？已经知道频率有正的常数下界，目标是二分之一。",
+      "sources": [
+        {
+          "label": "频率下界首次达到绝对正常数",
+          "url": "https://arxiv.org/abs/2211.09055"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-11-16",
+          "kind": "部分进展",
+          "title": "频率下界首次达到绝对正常数",
+          "detail": "Gilmer 利用熵不等式证明有元素出现在至少 1% 的成员中。",
+          "people": [
+            "Justin Gilmer"
+          ],
+          "source": "https://arxiv.org/abs/2211.09055"
+        }
+      ],
+      "aliases": [
+        "Frankl",
+        "并封闭集族"
+      ]
+    },
+    {
+      "id": "collatz",
+      "zh": "考拉兹猜想（3n+1 问题）",
+      "en": "Collatz conjecture",
+      "field": "微分方程与动力系统",
+      "sub": "动力系统与遍历论",
+      "proposer": "Lothar Collatz",
+      "statement": "从任一正整数出发，偶数除以 2，奇数变为三倍加一；迭代是否总能到达 1？",
+      "summary": "同一条整数迭代规则可以逐步计算，困难在于控制所有可能的起点。已知的密度定理允许有例外。",
+      "sources": [
+        {
+          "label": "几乎所有起点的轨道都会降到很低",
+          "url": "https://arxiv.org/abs/1909.03562"
+        }
+      ],
+      "events": [
+        {
+          "date": "2019-09-08",
+          "kind": "部分进展",
+          "title": "几乎所有起点的轨道都会降到很低",
+          "detail": "对任意趋于无穷的 f，按对数密度几乎所有 n 都存在轨道值不超过 f(n)。这里的界依赖起点。",
+          "people": [
+            "Terence Tao"
+          ],
+          "source": "https://arxiv.org/abs/1909.03562"
+        }
+      ],
+      "aliases": [
+        "Collatz",
+        "3x+1",
+        "冰雹猜想"
+      ]
+    },
+    {
+      "id": "odd-perfect",
+      "zh": "奇完全数的存在性",
+      "en": "Existence of odd perfect numbers",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "statement": "是否存在奇正整数 N，使其所有正因数之和恰好等于 2N？",
+      "summary": "偶完全数有经典刻画。奇数情形连一个例子也未找到，关于大小和素因子数目的限制可以逐步排除候选。",
+      "sources": [
+        {
+          "label": "排除不超过 10¹⁵⁰⁰ 的候选",
+          "url": "https://www.lirmm.fr/~ochem/opn/opn.pdf"
+        },
+        {
+          "url": "https://www.lirmm.fr/~ochem/opn/",
+          "label": "作者的后续计算与素因子证书"
+        }
+      ],
+      "events": [
+        {
+          "date": "2012",
+          "kind": "部分进展",
+          "title": "排除不超过 10¹⁵⁰⁰ 的候选",
+          "detail": "Ochem 与 Rao 利用素因子分支计算，证明任何奇完全数都必须大于 10¹⁵⁰⁰。",
+          "people": [
+            "Pascal Ochem",
+            "Michaël Rao"
+          ],
+          "source": "https://www.lirmm.fr/~ochem/opn/opn.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lonely-runner",
+      "zh": "孤独跑者猜想",
+      "en": "Lonely runner conjecture",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "proposer": "Jörg Wills、Thomas Cusick",
+      "statement": "给定 k 个非零整数速度 u₁,…,uₖ，是否总存在实数 t，使每个 tuᵢ 到最近整数的距离至少为 1/(k+1)？",
+      "summary": "在单位圆上固定一名跑者作参照，问题要求其他人能同时与其拉开距离。有限人数的证书不能覆盖任意人数。",
+      "sources": [
+        {
+          "label": "论文修订版给出总人数十一至十三的计算机辅助证明",
+          "url": "https://arxiv.org/abs/2604.23906v3"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-28",
+          "kind": "部分进展",
+          "title": "论文修订版给出总人数十一至十三的计算机辅助证明",
+          "detail": "固定参照跑者后，论文验证 k=10、11、12 个速度的情形。",
+          "people": [
+            "Touch Sungkawichai",
+            "Tanupat Trakulthongchai"
+          ],
+          "source": "https://arxiv.org/abs/2604.23906v3"
+        }
+      ]
+    },
+    {
+      "id": "lehmer-measure",
+      "zh": "莱默的马勒测度间隙问题",
+      "en": "Lehmer's Mahler measure problem",
+      "field": "数论",
+      "sub": "代数数论",
+      "since": "1933",
+      "proposer": "D. H. Lehmer",
+      "statement": "是否存在绝对常数 c>1，使每个马勒测度 M(P)>1 的首一整系数多项式 P 都满足 M(P)≥c？",
+      "summary": "把每个根的绝对值与 1 取较大值并相乘，就得到首一多项式的马勒测度。问题问，能否从上方无限逼近 1。",
+      "sources": [
+        {
+          "label": "Lehmer's Mahler measure problem",
+          "url": "https://www.maths.ed.ac.uk/~chris/papers/Smyth240707.pdf"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "littlewood-diophantine",
+      "zh": "利特尔伍德乘法逼近猜想",
+      "en": "Littlewood's conjecture in Diophantine approximation",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "proposer": "John E. Littlewood",
+      "statement": "对每一对实数 α、β，是否都有 liminfₙ→∞ n‖nα‖‖nβ‖=0？符号 ‖x‖ 表示 x 到最近整数的距离。",
+      "summary": "同一个分母同时逼近两个数时，问题看两项误差的乘积。所有可能反例组成的集合已经被压缩到零维。",
+      "sources": [
+        {
+          "label": "潜在反例集的豪斯多夫维数为零",
+          "url": "https://akatok.s3.amazonaws.com/pub/EKL.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2006",
+          "kind": "部分进展",
+          "title": "潜在反例集的豪斯多夫维数为零",
+          "detail": "Einsiedler、Katok 与 Lindenstrauss 利用齐性空间动力系统，给出例外集的维数界。零维集合仍可包含点。",
+          "people": [
+            "Manfred Einsiedler",
+            "Anatole Katok",
+            "Elon Lindenstrauss"
+          ],
+          "source": "https://akatok.s3.amazonaws.com/pub/EKL.pdf"
+        }
+      ]
+    },
+    {
+      "id": "four-exponentials",
+      "zh": "四指数猜想",
+      "en": "Four exponentials conjecture",
+      "field": "数论",
+      "sub": "超越数论",
+      "statement": "若 (x₁,x₂) 和 (y₁,y₂) 分别为在 ℚ 上线性无关的复数对，四个数 exp(xᵢyⱼ) 中是否必有一个超越数？",
+      "summary": "六指数定理允许一边使用三个线性无关的数。各只取两个数是新的临界情形。",
+      "sources": [
+        {
+          "label": "Four exponentials conjecture",
+          "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/SurveyTrdceEllipt2006.pdf"
+        }
+      ],
+      "events": [],
+      "existenceBy": "2006"
+    },
+    {
+      "id": "schanuel",
+      "zh": "尚纽尔猜想（复指数）",
+      "en": "Schanuel's conjecture",
+      "field": "数论",
+      "sub": "超越数论",
+      "since": "1960年代",
+      "proposer": "Stephen Schanuel",
+      "statement": "对任意 n 个在 ℚ 上线性无关的复数 zᵢ，数域 ℚ(z₁,…,zₙ,exp z₁,…,exp zₙ) 的超越次数是否至少为 n？",
+      "summary": "这一条猜想把多种指数函数值的代数独立性联系起来。微分域里的 Ax 型定理提供了函数类比，复数点的结论仍然开放。",
+      "sources": [
+        {
+          "label": "Schanuel's conjecture",
+          "url": "https://arxiv.org/abs/1801.08765"
+        }
+      ],
+      "events": []
+    },
+    {
+      "id": "jordan-square",
+      "zh": "约旦曲线内接正方形问题",
+      "en": "Toeplitz square peg problem",
+      "field": "几何",
+      "sub": "离散与计算几何",
+      "since": "1911",
+      "proposer": "Otto Toeplitz",
+      "statement": "每一条平面简单闭连续曲线是否都包含四个不同的点，构成一个正方形的四个顶点？",
+      "summary": "光滑曲线上甚至可以指定内接矩形的长宽比。一般连续曲线可能极为粗糙，从光滑逼近取极限时正方形可能退化。",
+      "sources": [
+        {
+          "label": "光滑约旦曲线可内接任意指定形状的矩形",
+          "url": "https://arxiv.org/abs/2005.09193"
+        }
+      ],
+      "events": [
+        {
+          "date": "2020-05",
+          "kind": "部分进展",
+          "title": "光滑约旦曲线可内接任意指定形状的矩形",
+          "detail": "Greene 与 Lobb 用辛几何的方法证明光滑情形，并允许任意给定的矩形相似类。",
+          "people": [
+            "Joshua Greene",
+            "Andrew Lobb"
+          ],
+          "source": "https://arxiv.org/abs/2005.09193"
+        }
+      ]
+    },
+    {
+      "id": "p-bpp",
+      "zh": "多项式时间能否完全去随机化",
+      "en": "P versus BPP",
+      "field": "理论计算机科学",
+      "sub": "随机与近似算法",
+      "statement": "对每个可由有界错误概率随机多项式时间算法判定的语言，是否存在确定性多项式时间判定算法？",
+      "summary": "随机算法允许在每个输入上以至多三分之一的概率犯错。把一切此类算法确定化，需要解决随机性与计算困难之间的关系。",
+      "sources": [
+        {
+          "label": "指数电路下界可以推出 P=BPP",
+          "url": "https://doi.org/10.1145/258533.258590"
+        }
+      ],
+      "events": [
+        {
+          "date": "1997",
+          "kind": "部分进展",
+          "title": "指数电路下界可以推出 P=BPP",
+          "detail": "Impagliazzo 与 Wigderson 证明，若 E 中存在需要指数规模布尔电路的问题，则可消去随机性。",
+          "people": [
+            "Russell Impagliazzo",
+            "Avi Wigderson"
+          ],
+          "source": "https://doi.org/10.1145/258533.258590"
+        }
+      ],
+      "existenceBy": "1997"
+    },
+    {
+      "id": "graph-iso-poly",
+      "zh": "图同构的多项式时间判定",
+      "en": "Graph isomorphism in polynomial time",
+      "field": "理论计算机科学",
+      "sub": "算法设计与分析",
+      "statement": "对任意两个显式给出的 n 顶点有限简单图，是否存在确定性最坏多项式时间算法，判定它们能否通过重新编号而相同？",
+      "summary": "图的顶点名称本身没有数学意义。一般图已有准多项式时间算法，是否能让 n 的指数成为绝对常数仍开放。",
+      "sources": [
+        {
+          "label": "预印本给出依赖最大度数的运行时间界",
+          "url": "https://arxiv.org/abs/2611.01399v2"
+        },
+        {
+          "url": "https://arxiv.org/abs/1512.03547",
+          "label": "Babai 的准多项式算法"
+        }
+      ],
+      "events": [
+        {
+          "date": "2015-12-11",
+          "kind": "部分进展",
+          "title": "Babai 公布准多项式时间方法",
+          "detail": "将一般图同构的最坏时间界降到 exp((log n)ᴼ⁽¹⁾)，后续版本对证明作了修正。",
+          "source": "https://arxiv.org/abs/1512.03547",
+          "people": [
+            "László Babai"
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "kind": "部分进展",
+          "title": "预印本给出依赖最大度数的运行时间界",
+          "detail": "设两图最大度数至多 d，作者给出 nᴼ⁽ˡᵒᵍ ᵈ⁾ 时间算法。对无界度数，这仍是准多项式界。",
+          "people": [
+            "MohammadTaghi Hajiaghayi",
+            "Mahdi JafariRaviz"
+          ],
+          "source": "https://arxiv.org/abs/2611.01399v2"
+        }
+      ],
+      "aliases": [
+        "GI",
+        "图同构"
+      ],
+      "existenceBy": "2015"
+    },
+    {
+      "id": "quantum-pcp",
+      "zh": "量子 PCP 猜想（局域哈密顿量版）",
+      "en": "Quantum PCP conjecture",
+      "field": "理论计算机科学",
+      "sub": "量子计算",
+      "statement": "能否选取固定局域度数 k 和常数误差阈值，使对于 m 个范数至多 1 的 k 局域项之和，区分基态能量低于 a 或高于 b（b−a≥εm）的承诺问题是 QMA 难的？",
+      "summary": "它问，粗略估计量子系统的最低能量是否仍包含量子验证的全部困难。NLTS 定理解决了低能态制备难度这一项必要条件。",
+      "sources": [
+        {
+          "label": "Quantum PCP conjecture",
+          "url": "https://arxiv.org/abs/1309.7495"
+        },
+        {
+          "url": "https://arxiv.org/abs/2206.13228",
+          "label": "NLTS 定理"
+        },
+        {
+          "label": "Bafna、Nguyen、Zhang 的组合间隙放大",
+          "url": "https://arxiv.org/abs/2610.04952"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-06-27",
+          "kind": "部分进展",
+          "title": "量子纠错码给出 NLTS 哈密顿量",
+          "detail": "构造了一族局域哈密顿量，所有足够低能的态都不能由常深量子电路制备。完整的 QMA 难度仍待证明。",
+          "source": "https://arxiv.org/abs/2206.13228",
+          "people": [
+            "Anurag Anshu",
+            "Nikolas Breuckmann",
+            "Chinmay Nirkhe"
+          ]
+        },
+        {
+          "date": "2026-10-04",
+          "kind": "进展",
+          "title": "组合间隙可在控制局部性的同时放大",
+          "detail": "具有组合可靠性结构的实例允许一种量子间隙放大步骤；仍缺处理一般局部 Hamilton 量的常数能量密度间隙归约。",
+          "source": "https://arxiv.org/abs/2610.04952",
+          "people": [
+            "Mitali Bafna",
+            "Quynh T. Nguyen",
+            "Tina Zhang"
+          ],
+          "major": true
+        }
+      ],
+      "aliases": [
+        "qPCP",
+        "量子概率可检验证明",
+        "quantum PCP",
+        "量子可概率检验证明"
+      ],
+      "existenceBy": "2013"
+    }
+  ],
+  "edges": [
+    {
+      "from": "hadwiger-minor",
+      "to": "four-colour",
+      "type": "取 t=5 并限制到平面图即推出",
+      "date": "1943",
+      "source": "https://web.math.princeton.edu/~pds/papers/hadwiger/paper.pdf"
+    },
+    {
+      "from": "p-np",
+      "to": "graph-iso-poly",
+      "type": "若 P=NP 则图同构在 P 中（顶点双射可快速验证）",
+      "date": "2018",
+      "source": "https://people.cs.uchicago.edu/~laci/papers/icm18-babai.pdf"
+    },
+    {
+      "from": "farrell-jones-k",
+      "to": "borel-high-dimensional",
+      "type": "与 L 理论版合用，推出相应基本群在维数至少五的拓扑刚性",
+      "date": "2005",
+      "source": "https://www.uni-muenster.de/imperia/md/content/theoretische_mathematik/topologie/lueck-reich-survey.pdf"
+    }
+  ]
+}

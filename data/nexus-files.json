@@ -1,0 +1,378 @@
+[
+  {
+    "group": "Erdős",
+    "ref": "#12",
+    "file": "erdos_12.parts.i.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean",
+    "source": "https://www.erdosproblems.com/12",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#12",
+    "file": "erdos_12.parts.ii.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+    "source": "https://www.erdosproblems.com/12",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#125",
+    "file": "erdos_125.variants.positive_lower_density.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean",
+    "source": "https://www.erdosproblems.com/125",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#138",
+    "file": "erdos_138.variants.difference.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean",
+    "source": "https://www.erdosproblems.com/138",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#152",
+    "file": "erdos_152.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_152.lean",
+    "source": "https://www.erdosproblems.com/152",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#26",
+    "file": "erdos_26.variants.tenenbaum.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+    "source": "https://www.erdosproblems.com/26",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#741",
+    "file": "erdos_741.parts.i.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+    "source": "https://www.erdosproblems.com/741",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#741",
+    "file": "erdos_741.parts.ii.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean",
+    "source": "https://www.erdosproblems.com/741",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "Erdős",
+    "ref": "#846",
+    "file": "erdos_846.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_846.lean",
+    "source": "https://www.erdosproblems.com/846",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A224515",
+    "file": "A224515_conjecture_existence.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/A224515_conjecture_existence.lean",
+    "source": "https://oeis.org/A224515",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A309132",
+    "file": "A309132_conjecture_carmichael.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/A309132_conjecture_carmichael.lean",
+    "source": "https://oeis.org/A309132",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A382590",
+    "file": "A382590_conjecture_kth_prime_factor_is_eventually_periodic.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/A382590_conjecture_kth_prime_factor_is_eventually_periodic.lean",
+    "source": "https://oeis.org/A382590",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A091669",
+    "file": "a091669_conjecture_primitive_root.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/a091669_conjecture_primitive_root.lean",
+    "source": "https://oeis.org/A091669",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A325046",
+    "file": "a325046_odd_terms_at_k_times_k_plus_1.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/a325046_odd_terms_at_k_times_k_plus_1.lean",
+    "source": "https://oeis.org/A325046",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A103311",
+    "file": "oeis_103311_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_103311_conjecture_0.lean",
+    "source": "https://oeis.org/A103311",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A000108",
+    "file": "oeis_108_conjecture_2.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_108_conjecture_2.lean",
+    "source": "https://oeis.org/A000108",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A113254",
+    "file": "oeis_113254_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_113254_conjecture_0.lean",
+    "source": "https://oeis.org/A113254",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A175386",
+    "file": "oeis_175386_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_175386_conjecture_0.lean",
+    "source": "https://oeis.org/A175386",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A194806",
+    "file": "oeis_194806_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_194806_conjecture_0.lean",
+    "source": "https://oeis.org/A194806",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A227582",
+    "file": "oeis_227582_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_227582_conjecture_0.lean",
+    "source": "https://oeis.org/A227582",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A228143",
+    "file": "oeis_228143_conjecture_1.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_228143_conjecture_1.lean",
+    "source": "https://oeis.org/A228143",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A243106",
+    "file": "oeis_243106_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_243106_conjecture_0.lean",
+    "source": "https://oeis.org/A243106",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A248802",
+    "file": "oeis_248802_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_248802_conjecture_0.lean",
+    "source": "https://oeis.org/A248802",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A248802",
+    "file": "oeis_248802_conjecture_4.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_248802_conjecture_4.lean",
+    "source": "https://oeis.org/A248802",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A256012",
+    "file": "oeis_256012_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_256012_conjecture_0.lean",
+    "source": "https://oeis.org/A256012",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A267581",
+    "file": "oeis_267581_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_267581_conjecture_0.lean",
+    "source": "https://oeis.org/A267581",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A271591",
+    "file": "oeis_271591_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_271591_conjecture_0.lean",
+    "source": "https://oeis.org/A271591",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A278070",
+    "file": "oeis_278070_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_278070_conjecture_0.lean",
+    "source": "https://oeis.org/A278070",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A282779",
+    "file": "oeis_282779_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_282779_conjecture_0.lean",
+    "source": "https://oeis.org/A282779",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A289411",
+    "file": "oeis_289411_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_289411_conjecture_0.lean",
+    "source": "https://oeis.org/A289411",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A002897",
+    "file": "oeis_2897_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_2897_conjecture_0.lean",
+    "source": "https://oeis.org/A002897",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A306424",
+    "file": "oeis_306424_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_306424_conjecture_0.lean",
+    "source": "https://oeis.org/A306424",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A307865",
+    "file": "oeis_307865_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_307865_conjecture_0.lean",
+    "source": "https://oeis.org/A307865",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A323557",
+    "file": "oeis_323557_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_323557_conjecture_0.lean",
+    "source": "https://oeis.org/A323557",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A340737",
+    "file": "oeis_340737_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_340737_conjecture_0.lean",
+    "source": "https://oeis.org/A340737",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A341254",
+    "file": "oeis_341254_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_341254_conjecture_0.lean",
+    "source": "https://oeis.org/A341254",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A363347",
+    "file": "oeis_363347_conjecture_2.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_363347_conjecture_2.lean",
+    "source": "https://oeis.org/A363347",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A372761",
+    "file": "oeis_372761_conjecture_2.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_372761_conjecture_2.lean",
+    "source": "https://oeis.org/A372761",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A051293",
+    "file": "oeis_51293_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_51293_conjecture_0.lean",
+    "source": "https://oeis.org/A051293",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A062567",
+    "file": "oeis_62567_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_62567_conjecture_0.lean",
+    "source": "https://oeis.org/A062567",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A028859",
+    "file": "oeis_A028859_conjecture_1.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_A028859_conjecture_1.lean",
+    "source": "https://oeis.org/A028859",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A258667",
+    "file": "oeis_A258667_conjecture_0.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_A258667_conjecture_0.lean",
+    "source": "https://oeis.org/A258667",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A211417",
+    "file": "oeis_a211417_conjecture_specific.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_a211417_conjecture_specific.lean",
+    "source": "https://oeis.org/A211417",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A237271",
+    "file": "oeis_a237271_conjecture_2.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_a237271_conjecture_2.lean",
+    "source": "https://oeis.org/A237271",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A300997",
+    "file": "oeis_a300997_finite_difference_is_one_or_two.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_a300997_finite_difference_is_one_or_two.lean",
+    "source": "https://oeis.org/A300997",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A363102",
+    "file": "oeis_a363102_conjecture_1.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_a363102_conjecture_1.lean",
+    "source": "https://oeis.org/A363102",
+    "finalDeclaration": "target_theorem_0"
+  },
+  {
+    "group": "OEIS",
+    "ref": "A368692",
+    "file": "oeis_a368692_conjecture_integrality.lean",
+    "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_a368692_conjecture_integrality.lean",
+    "source": "https://oeis.org/A368692",
+    "finalDeclaration": "target_theorem_0"
+  }
+]

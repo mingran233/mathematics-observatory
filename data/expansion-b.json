@@ -1,0 +1,702 @@
+{
+  "problems": [
+    {
+      "id": "optimal-afem-poisson",
+      "zh": "标准自适应有限元的最优计算复杂度",
+      "en": "Optimal complexity of standard adaptive finite elements",
+      "field": "数值分析与科学计算",
+      "sub": "有限元与计算力学",
+      "summary": "在误差大的区域细化网格，能否以与最佳网格相同的成本取得给定精度？把粗化、求解及估计误差耗费的运算都计入，问题比只数最后的三角形更强。",
+      "statement": "对二维 Poisson 方程，若最佳分片线性逼近的能量误差和右端数据在对偶范数下的分片常数逼近均为 O(N⁻ˢ)，能否构造有可计算标记规则的自适应算法，以 O(N) 运算达到同阶误差？",
+      "aliases": [
+        "AFEM",
+        "有限元最优性"
+      ],
+      "tags": [
+        "偏微分方程数值解",
+        "逼近论与特殊函数"
+      ],
+      "sources": [
+        {
+          "label": "Stevenson 的论文与假设",
+          "url": "https://dare.uva.nl/id/80a5d4d1-ada0-46b6-a637-71050c9a750b"
+        },
+        {
+          "label": "Utrecht 预印本 1329",
+          "url": "https://www.math.uu.nl/publications/preprints/1329.pdf"
+        },
+        {
+          "label": "Binev、Dahmen、DeVore 的先行最优率结果",
+          "url": "https://publications.rwth-aachen.de/record/47160"
+        }
+      ],
+      "events": [
+        {
+          "date": "2004",
+          "kind": "进展",
+          "title": "带粗化的自适应算法达到最优逼近率",
+          "detail": "Binev、Dahmen 与 DeVore 证明适当粗化的自适应细化可实现最佳网格的收敛率。",
+          "source": "https://publications.rwth-aachen.de/record/47160",
+          "people": [
+            "Peter Binev",
+            "Wolfgang Dahmen",
+            "Ronald DeVore"
+          ],
+          "major": true
+        },
+        {
+          "date": "2007",
+          "kind": "验证",
+          "title": "标准自适应算法的总工作量获得界",
+          "detail": "Stevenson 给出从能量范数逼近类和右端数据假设推出的构造性复杂度定理。解的逼近率为 s 时，达到 ε 精度所需运算为 O(ε⁻¹/ˢ)。",
+          "source": "https://dare.uva.nl/id/80a5d4d1-ada0-46b6-a637-71050c9a750b",
+          "people": [
+            "Rob Stevenson"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "feigenbaum-fixed-point",
+      "zh": "倍周期重整化的解析不动点",
+      "en": "Analytic fixed point of period-doubling renormalization",
+      "field": "数值分析与科学计算",
+      "sub": "验证计算与误差分析",
+      "summary": "许多一维动力系统在进入混沌前会一再把周期翻倍。反复放大图形后出现的同一种形状，是否真是一个精确的函数？",
+      "statement": "在 Lanford 对具有二次临界点的偶单峰映射所作的正规化下，倍周期重整化算子 T 是否有非平凡的偶解析不动点 g，且在实区间 [−1,1] 上 Schwarz 导数为负？",
+      "aliases": [
+        "Feigenbaum",
+        "费根鲍姆",
+        "倍周期分岔"
+      ],
+      "proposer": "Mitchell Feigenbaum",
+      "tags": [
+        "动力系统与遍历论"
+      ],
+      "sources": [
+        {
+          "label": "Lanford，AMS Bulletin 原文，第 1 定理",
+          "url": "https://people.math.harvard.edu/~knill/history/lanford/papers/LanfordFeigenbaum.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1982-05",
+          "kind": "首解",
+          "title": "带严格误差界的计算证明解析不动点存在",
+          "detail": "Lanford 在解析函数空间中控制近似算子的误差和收缩性，由此得到真正的不动点。有限位数的图像或近似常数本身不足以给出这一存在性。",
+          "source": "https://people.math.harvard.edu/~knill/history/lanford/papers/LanfordFeigenbaum.pdf",
+          "people": [
+            "Oscar Lanford III"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "robbins-monro",
+      "zh": "带噪声的单调响应能否迭代求根",
+      "en": "Robbins–Monro stochastic approximation",
+      "field": "最优化与运筹",
+      "sub": "随机优化",
+      "summary": "重复同一实验也会得到不同读数。怎样只靠逐次观测的随机反馈，找到期望值恰好等于目标的参数？",
+      "statement": "设每次在 x 处试验得到条件均值为 M(x) 的观测。对有唯一目标值根、满足 Robbins–Monro 单调分离条件的 M、有界观测及论文规定的递减步长，构造逐次试验方案，使迭代参数依概率收敛到 M(θ)=α 的根 θ。",
+      "proposer": "Herbert Robbins、Sutton Monro",
+      "tags": [
+        "数理统计",
+        "数值逼近与积分"
+      ],
+      "formula": "x_{n+1}=x_n+a_n(\\alpha-Y_n)",
+      "aliases": [],
+      "sources": [
+        {
+          "label": "Robbins 与 Monro，原始论文",
+          "url": "https://doi.org/10.1214/aoms/1177729586"
+        },
+        {
+          "label": "论文扫描件",
+          "url": "https://www.columbia.edu/~ww2040/8100F16/RM51.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "1951",
+          "kind": "首解",
+          "title": "递减步长给出一致的随机逼近方法",
+          "detail": "下一次参数的修正与本次观测偏离目标的差成正比。原文证明在给定假设下均方误差趋零，从而依概率收敛。",
+          "source": "https://doi.org/10.1214/aoms/1177729586",
+          "people": [
+            "Herbert Robbins",
+            "Sutton Monro"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "fuller-chattering",
+      "zh": "最优控制是否会在有限时间内无限切换",
+      "en": "Chattering in Fuller's double-integrator problem",
+      "field": "最优化与运筹",
+      "sub": "最优控制",
+      "summary": "把一个位置和速度均偏离目标的系统送回原点。有些最优轨道会在终点前越来越快地反向，以至于不存在有限段开关律能达到同样代价。",
+      "statement": "对双积分器 ẋ₁=x₂、ẋ₂=u、|u|≤1，以到达原点前的 ∫x₁²dt 为代价且终端时间自由。问是否存在非零初态，其最优控制的正负切换时刻在有限终端时间处累积？",
+      "aliases": [
+        "Fuller 现象",
+        "颤振控制",
+        "chattering"
+      ],
+      "proposer": "A. T. Fuller",
+      "tags": [
+        "控制与系统理论"
+      ],
+      "sources": [
+        {
+          "label": "Fuller 的控制论文",
+          "url": "https://doi.org/10.1080/00207216308937555"
+        },
+        {
+          "label": "Liberzon 对完整问题和切换曲线的推导",
+          "url": "https://liberzon.csl.illinois.edu/teaching/cvoc/node88.html"
+        }
+      ],
+      "events": [
+        {
+          "date": "1960",
+          "kind": "首解",
+          "title": "Fuller 公布有限时间切换累积的最优轨道",
+          "detail": "原例在莫斯科第一届 IFAC 大会上报告。最优 bang-bang 控制的切换时间间隔缩小，终点在有限时间达到。",
+          "source": "https://liberzon.csl.illinois.edu/teaching/cvoc/node88.html",
+          "people": [
+            "A. T. Fuller"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        },
+        {
+          "date": "1963",
+          "kind": "进展",
+          "title": "非线性最优控制系统的论文发表",
+          "detail": "Fuller 进一步给出相应系统的最优控制描述。",
+          "source": "https://doi.org/10.1080/00207216308937555",
+          "people": [
+            "A. T. Fuller"
+          ],
+          "major": false,
+          "substantive": false
+        }
+      ]
+    },
+    {
+      "id": "burke-output",
+      "zh": "平稳排队系统的输出过程",
+      "en": "Burke's output theorem",
+      "field": "最优化与运筹",
+      "sub": "运筹与排队论",
+      "summary": "顾客独立随机到达，服务却会排队。离开的顾客流是否仍有到达流的简单统计结构？这决定了串联系统的下一站看到怎样的输入。",
+      "statement": "对处于平稳状态的 M/M/1 排队，泊松到达率 λ 小于指数服务率 μ，先到先服务、无限等待空间。离开过程是否为强度 λ 的泊松过程？",
+      "aliases": [
+        "Burke 定理",
+        "M/M/1"
+      ],
+      "proposer": "Paul Burke",
+      "tags": [
+        "概率论与随机过程",
+        "网络与通信数学"
+      ],
+      "sources": [
+        {
+          "label": "Burke 的原始输出定理",
+          "url": "https://pubsonline.informs.org/doi/10.1287/opre.4.6.699"
+        }
+      ],
+      "events": [
+        {
+          "date": "1956",
+          "kind": "首解",
+          "title": "Burke 证明平稳输出仍为泊松流",
+          "detail": "原论文还处理相同独立指数服务时间、单一等待线的多服务台情形。平稳性与服务分布是结论的重要条件。",
+          "source": "https://pubsonline.informs.org/doi/10.1287/opre.4.6.699",
+          "people": [
+            "Paul Burke"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "painleve-four-body",
+      "zh": "平面四体的非碰撞奇点",
+      "en": "Noncollision singularities in the planar four-body problem",
+      "field": "数学物理",
+      "sub": "经典与天体力学",
+      "summary": "四个遵循牛顿引力的质点能否在没有发生碰撞的情况下，在有限时间内飞到无穷远？这是天体力学对解能否延拓的一个精确反例问题。",
+      "statement": "在平面牛顿四体方程中，是否存在正质量与初始数据，使解在 [0,T) 始终无碰撞，却在有限 T 时不能延拓，且四个质点均逃向无穷远？",
+      "since": "1897",
+      "proposer": "Paul Painlevé",
+      "tags": [
+        "常微分方程",
+        "动力系统与遍历论"
+      ],
+      "aliases": [
+        "Painlevé",
+        "非碰撞奇性",
+        "四体问题"
+      ],
+      "sources": [
+        {
+          "label": "Xue 的证明及版本历史",
+          "url": "https://arxiv.org/abs/1409.0048"
+        },
+        {
+          "label": "Xia 的五体构造",
+          "url": "https://annals.math.princeton.edu/1992/135-3/p01"
+        }
+      ],
+      "events": [
+        {
+          "date": "1992",
+          "kind": "进展",
+          "title": "五体构造证实非碰撞奇点机制",
+          "detail": "夏志宏发表五体构造。它说明这种动力学机制可以发生，四体的最小未决情形还需另证。",
+          "source": "https://annals.math.princeton.edu/1992/135-3/p01",
+          "people": [
+            "Zhihong Xia"
+          ],
+          "major": true
+        },
+        {
+          "date": "2014-08-29",
+          "kind": "首解",
+          "title": "薛金鑫构造平面四体逃逸解",
+          "detail": "预印本给出一组 Cantor 型初始条件。2020 年更新的论文确立四体情形。",
+          "source": "https://arxiv.org/abs/1409.0048",
+          "people": [
+            "Jinxin Xue"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "kerr-exterior-stability",
+      "zh": "亚极端 Kerr 黑洞外部的非线性稳定性",
+      "en": "Nonlinear exterior stability of the subextremal Kerr family",
+      "field": "数学物理",
+      "sub": "广义相对论与引力",
+      "summary": "给旋转黑洞的外部几何一个小扰动，爱因斯坦方程是否让它最终趋近另一个质量或角动量略有变化的 Kerr 黑洞？",
+      "statement": "真空、渐近平坦的 Kerr 数据满足 |a|<m。对定理规定的带衰减小扰动，未来外部区域是否保持正则并向某个邻近的 Kerr 外部解衰减？这里考察外部与未来无穷远，不要求内视界稳定。",
+      "aliases": [
+        "Kerr",
+        "克尔黑洞"
+      ],
+      "tags": [
+        "偏微分方程",
+        "微分与黎曼几何"
+      ],
+      "sources": [
+        {
+          "label": "慢旋转情形的最后一部分证明",
+          "url": "https://arxiv.org/abs/2205.14808"
+        },
+        {
+          "label": "Szeftel 的全亚极端范围论文",
+          "url": "https://arxiv.org/abs/2609.40068"
+        }
+      ],
+      "events": [
+        {
+          "date": "2022-05-30",
+          "kind": "进展",
+          "title": "完成慢旋转区域的非线性估计",
+          "detail": "Giorgi、Klainerman、Szeftel 完成 |a|/m 足够小时的波方程估计。",
+          "source": "https://arxiv.org/abs/2205.14808",
+          "people": [
+            "Elena Giorgi",
+            "Sergiu Klainerman",
+            "Jérémie Szeftel"
+          ],
+          "major": true
+        },
+        {
+          "date": "2026-09-30",
+          "kind": "公告",
+          "title": "手稿给出 |a|<m 全亚极端范围的论证",
+          "detail": "Jérémie Szeftel 发布向全亚极端参数延拓的论证。本站核到作者手稿，尚未核到对该完整范围的独立验证记录。",
+          "source": "https://arxiv.org/abs/2609.40068",
+          "people": [
+            "Jérémie Szeftel"
+          ],
+          "major": true
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "修订",
+          "title": "作者更新全亚极端范围的论文",
+          "detail": "arXiv 版本历史收录 v2，此次仍按手稿证据展示。",
+          "source": "https://arxiv.org/abs/2609.40068",
+          "people": [
+            "Jérémie Szeftel"
+          ],
+          "major": false,
+          "substantive": false
+        }
+      ]
+    },
+    {
+      "id": "onsager-euler",
+      "zh": "Onsager 猜想的低正则性一侧",
+      "en": "Dissipative weak Euler solutions below the Onsager threshold",
+      "field": "数学物理",
+      "sub": "流体力学与湍流",
+      "summary": "没有黏性的 Euler 方程通常保持能量。若流速处处连续却足够粗糙，能量还能否在没有外力时改变？",
+      "statement": "任给 0<α<1/3，三维周期空间上是否存在速度属于 C_t C_x^α 的无外力不可压缩 Euler 弱解，其总动能不守恒？",
+      "since": "1949",
+      "proposer": "Lars Onsager",
+      "aliases": [
+        "昂萨格猜想",
+        "反常耗散",
+        "Euler"
+      ],
+      "tags": [
+        "偏微分方程",
+        "调和与傅里叶分析"
+      ],
+      "formula": "u\\in C_tC_x^\\alpha,\\qquad 0<\\alpha<1/3",
+      "sources": [
+        {
+          "label": "Isett 的预印本及日期",
+          "url": "https://arxiv.org/abs/1608.08301"
+        },
+        {
+          "label": "Annals 发表的证明",
+          "url": "https://annals.math.princeton.edu/2018/188-3/p04"
+        }
+      ],
+      "events": [
+        {
+          "date": "2016-08-30",
+          "kind": "首解",
+          "title": "构造任意低于 1/3 的 Hölder 指数下的非守恒解",
+          "detail": "Philip Isett 构造非零、时间方向有紧支集的弱解，证明能量可改变。该结论保留严格不等号，临界指数 1/3 的情形不包含在内。",
+          "source": "https://arxiv.org/abs/1608.08301",
+          "people": [
+            "Philip Isett"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "morrey-planar",
+      "zh": "平面弹性能量的 Morrey 问题",
+      "en": "Morrey's rank-one convexity problem in two by two matrices",
+      "field": "数学物理",
+      "sub": "连续介质与固体力学",
+      "summary": "在材料模型里，简单的分层变形不能降低能量，是否足以保证任何细小振荡都不能降低平均能量？矩阵尺寸关系到结论的真假。",
+      "statement": "对 f:ℝ²ˣ²→ℝ，若 f 在任意秩一方向上均凸，则是否对每个矩阵 F 与每个紧支光滑位移 φ:(0,1)²→ℝ²，都有 f(F)≤∫f(F+Dφ)？",
+      "since": "1952",
+      "proposer": "Charles B. Morrey Jr.",
+      "aliases": [
+        "Morrey",
+        "秩一凸与准凸"
+      ],
+      "tags": [
+        "变分法与几何分析",
+        "连续与凸优化"
+      ],
+      "sources": [
+        {
+          "label": "Gammer 对 2×2 情形的有限次数判据",
+          "url": "https://arxiv.org/abs/2611.35338"
+        },
+        {
+          "label": "Ball 关于非线性弹性与凸性条件的论文",
+          "url": "https://doi.org/10.1007/BF00279992"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "进展",
+          "title": "固定测试函数可用半定规划寻找反例",
+          "detail": "Gammer 把 2×2 问题约化到一类平方和秩一凸多项式。若给定的周期测试函数确实产生违反准凸性的例子，则某个有限次数的规划可检测到它。论文没有给出这样的测试函数。",
+          "source": "https://arxiv.org/abs/2611.35338",
+          "people": [
+            "Florian Gammer"
+          ],
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "undirected-multiple-unicast",
+      "zh": "无向网络的多路单播猜想",
+      "en": "Undirected multiple-unicast conjecture",
+      "field": "信息与工程数学",
+      "sub": "网络与通信数学",
+      "summary": "网络中的转发节点能组合多个消息。对双向共享容量的链路，这种编码是否会比把每条消息拆成流量分别运送更快？",
+      "statement": "在有共同双向边容量、独立单播需求的无向网络上，编码可达的共同速率是否总不超过最大分数多商品流共同速率？",
+      "since": "2004",
+      "proposer": "Zongpeng Li、Baochun Li",
+      "aliases": [
+        "Li-Li conjecture",
+        "李–李猜想",
+        "network coding"
+      ],
+      "tags": [
+        "信息论",
+        "算法设计与分析"
+      ],
+      "sources": [
+        {
+          "label": "Zhang、Li、Li 的反例与证明分工",
+          "url": "https://arxiv.org/html/2610.09367v1"
+        },
+        {
+          "label": "对应 Lean 定理与证明",
+          "url": "https://github.com/iqua/li-li-conjecture"
+        },
+        {
+          "label": "Braverman、He 的另一构造",
+          "url": "https://arxiv.org/abs/2610.10108"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-07",
+          "kind": "反例",
+          "title": "单位容量无向图上，编码速率严格超过路由",
+          "detail": "Xindan Zhang、Baochun Li、Zongpeng Li 公布最大度三、终端为叶的显式反例。GPT-6 Astra 参与数学证明和 Lean 代码；论文明确列出共享边容量、因果调度以及标准公理检查。",
+          "source": "https://arxiv.org/html/2610.09367v1",
+          "people": [
+            "Xindan Zhang",
+            "Baochun Li",
+            "Zongpeng Li"
+          ],
+          "major": true,
+          "state": "refuted",
+          "lead": "joint",
+          "model": "GPT-6 Astra"
+        },
+        {
+          "date": "2026-10-07",
+          "kind": "新证明",
+          "title": "另一支团队给出 182 个顶点的有限域反例",
+          "detail": "Braverman 与 He 使用 GPT-6 寻找非确定性候选，再经定向和局部搜索变为因果编码。157 对需求在 𝔽₉ 上编码速率至少 1，路由最多 147/157。",
+          "source": "https://arxiv.org/abs/2610.10108",
+          "people": [
+            "Mark Braverman",
+            "Zhongtian He"
+          ],
+          "major": true,
+          "model": "GPT-6（论文所用名称）"
+        }
+      ]
+    },
+    {
+      "id": "multicast-min-cut",
+      "zh": "单源多播的共同容量",
+      "en": "Single-source multicast capacity theorem",
+      "field": "信息与工程数学",
+      "sub": "网络与通信数学",
+      "summary": "许多接收者想要同一条消息。独立为每个接收者都找到一条高带宽路线，是否足以同时满足他们？",
+      "statement": "在无噪声有向网络上，一个源向多个接收点发送同一消息。允许节点进行网络编码时，多播容量是否等于从源到各个接收点的最小割容量的最小值？",
+      "tags": [
+        "信息论",
+        "图论"
+      ],
+      "aliases": [
+        "网络编码多播定理",
+        "network information flow"
+      ],
+      "sources": [
+        {
+          "label": "Ahlswede、Cai、Li、Yeung 的网络信息流论文",
+          "url": "https://www.cs.cornell.edu/courses/cs783/2007fa/papers/acly.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2000",
+          "kind": "首解",
+          "title": "单源多播可同时达到各接收点允许的最小割",
+          "detail": "作者用网络编码建立容量的可达性，并与割上界配合。多路单播的各源发送独立消息，属于另外的问题。",
+          "source": "https://www.cs.cornell.edu/courses/cs783/2007fa/papers/acly.pdf",
+          "people": [
+            "Rudolf Ahlswede",
+            "Ning Cai",
+            "Shuo-Yen Robert Li",
+            "Raymond W. Yeung"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "primitive-equations",
+      "zh": "三维黏性原始方程的全局适定性",
+      "en": "Global well-posedness of viscous primitive equations",
+      "field": "交叉与应用数学",
+      "sub": "地球与气候数学",
+      "summary": "大尺度海洋和大气模型常用静力平衡替代完整的垂直动量方程。这样得到的三维方程，从有限能量且有一阶导数的数据起步，会不会形成强解奇点？",
+      "statement": "对 Cao–Titi 的圆柱区域、侧边界与上下边界条件下的三维黏性、含热扩散的静力原始方程，给定满足相容条件的 H¹ 初始速度与温度和规定正则性的热源，强解是否全局存在且唯一？",
+      "tags": [
+        "偏微分方程",
+        "流体力学与湍流"
+      ],
+      "aliases": [
+        "大气原始方程",
+        "primitive equations"
+      ],
+      "sources": [
+        {
+          "label": "Cao、Titi 原始论文与 arXiv 首版",
+          "url": "https://arxiv.org/abs/math/0503028"
+        },
+        {
+          "label": "作者所在机构提供的正文",
+          "url": "https://www.math.uci.edu/~etiti/Publications/Cao/Geophysics/PE/prime-arXive.pdf"
+        }
+      ],
+      "events": [
+        {
+          "date": "2005-03-02",
+          "kind": "首解",
+          "title": "三维全黏性模型的强解可对任意时间延拓",
+          "detail": "曹崇生与 Edriss Titi 利用水平速度的分解及先验估计控制全局强解。该结论保留静力近似、黏性与边界条件。",
+          "source": "https://arxiv.org/abs/math/0503028",
+          "people": [
+            "Chongsheng Cao",
+            "Edriss S. Titi"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "fullerene-hamilton",
+      "zh": "富勒烯分子图的 Hamilton 回路",
+      "en": "Hamiltonicity of fullerene graphs",
+      "field": "交叉与应用数学",
+      "sub": "数学化学",
+      "summary": "把碳笼的成键关系画成图，是否能沿化学键走一圈，恰好访问每个碳原子一次？这是所有允许尺寸和结构的共同性质。",
+      "statement": "每个三连通、三正则、各面均为五边形或六边形的简单平面图，都含有通过每个顶点恰好一次的 Hamilton 回路。",
+      "since": "1960年代",
+      "proposer": "David Barnette、Peter Goodey（有界面数问题）",
+      "tags": [
+        "图论",
+        "离散与计算几何"
+      ],
+      "aliases": [
+        "C60",
+        "fullerene",
+        "富勒烯哈密顿性"
+      ],
+      "sources": [
+        {
+          "label": "Kardoš 的手稿与修订历史",
+          "url": "https://arxiv.org/abs/1409.2440"
+        },
+        {
+          "label": "发表于 SIAM Journal on Discrete Mathematics 的证明",
+          "url": "https://epubs.siam.org/doi/10.1137/22M1476915"
+        },
+        {
+          "label": "富勒烯研究问题综述",
+          "url": "https://arxiv.org/abs/2410.19322"
+        }
+      ],
+      "events": [
+        {
+          "date": "2014-09-08",
+          "kind": "公告",
+          "title": "Kardoš 公布有限构型检验与证明",
+          "detail": "预印本提出解决面至多六边的 Barnette–Goodey 问题。富勒烯是其中一类。",
+          "source": "https://arxiv.org/abs/1409.2440",
+          "people": [
+            "František Kardoš"
+          ],
+          "major": true
+        },
+        {
+          "date": "2017-08-16",
+          "kind": "验证",
+          "title": "经修订的计算机辅助证明覆盖全部富勒烯图",
+          "detail": "学科综述将有效证明记于 2017 年。枚举有限局部构型和归约共同给出所有顶点数的结论。",
+          "source": "https://arxiv.org/abs/2410.19322",
+          "people": [
+            "František Kardoš"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    },
+    {
+      "id": "pac-boosting",
+      "zh": "弱学习能否提升为强学习",
+      "en": "Equivalence of weak and strong PAC learnability",
+      "field": "交叉与应用数学",
+      "sub": "数据科学与机器学习数学",
+      "summary": "如果一个分类器只保证比随机猜测好一点，怎样利用它达到任意高的准确率？关键在于它必须对任意样本分布都能提供这个优势。",
+      "statement": "在分布无关的可实现 PAC 模型中，若概念类有多项式时间弱学习器，能以逆多项式优势超过二分类随机猜测，是否可在多项式时间内对任意 ε、δ>0 输出错误率至多 ε、成功概率至少 1−δ 的假设？",
+      "since": "1988",
+      "proposer": "Michael Kearns、Leslie Valiant",
+      "tags": [
+        "计算学习理论",
+        "数理统计"
+      ],
+      "aliases": [
+        "PAC",
+        "boosting",
+        "提升定理"
+      ],
+      "sources": [
+        {
+          "label": "Schapire 在 FOCS 1989 的论文",
+          "url": "https://doi.org/10.1109/SFCS.1989.63451"
+        },
+        {
+          "label": "完整期刊论文",
+          "url": "https://collaborate.princeton.edu/en/publications/the-strength-of-weak-learnability/"
+        }
+      ],
+      "events": [
+        {
+          "date": "1989",
+          "kind": "首解",
+          "title": "Schapire 证明可用弱学习器构造强学习器",
+          "detail": "算法重加权难学样本，在不同分布上调用弱学习器并组合预测。假设允许在概念类之外表示，这是原始可计算学习模型中的提升定理。",
+          "source": "https://doi.org/10.1109/SFCS.1989.63451",
+          "people": [
+            "Robert E. Schapire"
+          ],
+          "major": true,
+          "state": "solved",
+          "lead": "human"
+        }
+      ]
+    }
+  ],
+  "edges": []
+}

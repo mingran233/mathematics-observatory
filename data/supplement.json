@@ -1,0 +1,297 @@
+{
+  "problems": [
+    {
+      "id": "sunflower",
+      "zh": "Erdős–Rado 向日葵猜想",
+      "en": "Erdős–Rado sunflower conjecture",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "summary": "一组集合如果两两相交的部分完全相同，就像花瓣共用一个花心。集合族要足够大到什么程度，才能保证出现这种结构？",
+      "statement": "固定整数 r≥3。存在只依赖 r 的常数 Cᵣ，使任意多于 Cᵣᵏ 个不同的 k 元集合含有 r 个两两交集相同的成员。",
+      "sources": [
+        {
+          "label": "Alweiss 等的改进界",
+          "url": "https://arxiv.org/abs/1908.08483"
+        },
+        {
+          "label": "指数阈值的 Lean 命题",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Sunflower.lean#L13-L17"
+        }
+      ],
+      "events": [
+        {
+          "date": "2019",
+          "kind": "进展",
+          "title": "此前的阶乘型阈值降到对数依赖",
+          "detail": "Alweiss 等把所需集合族的大小降到对 k 的对数因子再取 k 次幂。",
+          "source": "https://arxiv.org/abs/1908.08483",
+          "major": true,
+          "people": [
+            "Ryan Alweiss",
+            "Shachar Lovett",
+            "Kewen Wu",
+            "Jiapeng Zhang"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "kind": "首解",
+          "title": "固定花瓣数的指数阈值成立",
+          "detail": "Lean 覆盖每个 r 的常底数阈值。对底数随 r 增长速度的更强显式估计见手稿。",
+          "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+          "major": true,
+          "batch": "openai-nov24",
+          "model": "OpenAI 内部模型",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ],
+      "aliases": [
+        "向日葵引理",
+        "sunflower"
+      ],
+      "tags": [],
+      "since": "1960",
+      "proposer": "Paul Erdős、Richard Rado"
+    },
+    {
+      "id": "eth",
+      "zh": "指数时间假设（ETH）",
+      "en": "Exponential Time Hypothesis",
+      "field": "理论计算机科学",
+      "sub": "计算复杂性",
+      "summary": "检查给定的布尔赋值很快，枚举全部赋值却需要指数时间。ETH 问，3-SAT 的确定性算法是否必然付出真正的指数代价。",
+      "statement": "对 n 个变量、编码长 L 的 3-CNF，确定性最坏情况判定算法不能达到 2ᵒ⁽ⁿ⁾·poly(L) 时间。",
+      "sources": [
+        {
+          "label": "Impagliazzo 与 Paturi 的论文",
+          "url": "https://doi.org/10.1109/CCC.1999.766282"
+        },
+        {
+          "label": "精确计数的 Comparator",
+          "url": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/ComparatorChallenges/SubexponentialSAT.lean"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-26",
+          "kind": "反例",
+          "title": "确定性次指数精确计数反驳 ETH",
+          "detail": "对于固定 k，规范编码的 k-CNF 可在多项式空间与 2ᵒ⁽ⁿ⁾·poly(L) 时间内精确计数。取 k=3 并判断计数是否为零即得到反例。该复杂度仍可能超过多项式。",
+          "source": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/378.md",
+          "major": true,
+          "state": "refuted",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        }
+      ],
+      "aliases": [
+        "ETH",
+        "3-SAT"
+      ],
+      "tags": [],
+      "since": "1999",
+      "proposer": "Russell Impagliazzo、Ramamohan Paturi"
+    },
+    {
+      "id": "hodge-cm",
+      "zh": "CM 阿贝尔簇的有理霍奇猜想",
+      "en": "Rational Hodge conjecture for CM abelian varieties",
+      "field": "几何",
+      "sub": "代数几何",
+      "summary": "复乘提供了额外的代数对称性。在这类空间上，拓扑检测出的有理霍奇类能否全部由代数子簇表示？",
+      "statement": "对复数域上的 CM 阿贝尔簇，任意余维 p 的有理霍奇类均为余维 p 的代数子簇的上同调类的有理线性组合。",
+      "sources": [
+        {
+          "label": "Milne 关于 CM 霍奇类的结果",
+          "url": "https://arxiv.org/abs/2010.08857"
+        },
+        {
+          "label": "修复后的目标及范围",
+          "url": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/docs/032.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-10-06",
+          "kind": "手稿公开",
+          "title": "CM 情形的证明手稿公开",
+          "detail": "手稿声称所有维数和余维的 CM 情形成立。",
+          "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md#family-032",
+          "major": true,
+          "batch": "openai-722",
+          "model": "OpenAI 内部模型"
+        },
+        {
+          "date": "2026-10-26",
+          "kind": "形式化",
+          "title": "新增 CM 子命题形式化",
+          "detail": "上游发布对应 Lean 工程。",
+          "source": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/032.md",
+          "major": true,
+          "model": "OpenAI 内部模型"
+        },
+        {
+          "date": "2026-10-29",
+          "kind": "验证",
+          "title": "修复 CM 霍奇类目标的 Comparator",
+          "detail": "公开版本对齐了命名空间，形式化覆盖所有维数与余维的 CM 阿贝尔簇。一般光滑射影簇仍是更广的命题。",
+          "source": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/docs/032.md",
+          "major": true,
+          "state": "solved",
+          "lead": "ai",
+          "model": "OpenAI 内部模型"
+        }
+      ],
+      "aliases": [],
+      "tags": [
+        "算术几何"
+      ],
+      "existenceBy": "2020-10-17"
+    },
+    {
+      "id": "dft-exponent",
+      "zh": "有限傅里叶变换的对数复杂度指数",
+      "en": "Logarithmic exponent of finite Fourier transforms",
+      "field": "理论计算机科学",
+      "sub": "算法设计与分析",
+      "summary": "快速傅里叶变换是一类基础算法。如果每一步允许对两个信号取任意加权和，最省的精确电路需要多少步？",
+      "statement": "对阶 n≥2 的有限阿贝尔群，在域内群指数阶的本原单位根存在且 n 可逆时，正、归一化逆变换的二输入线性电路所需门数的对数开销指数下确界是多少？",
+      "sources": [
+        {
+          "label": "有限傅里叶变换形式化范围",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md"
+        },
+        {
+          "label": "单次变换的上下界",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/ExactFourier.lean#L232-L245"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "首解",
+          "title": "二输入线性电路的对数指数为 1/2",
+          "detail": "下界 Ω(n√log n)，对任意 ε>0 有上界 Oε(n(log n)^(1/2+ε))。复数域上适用于每个 n。",
+          "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+          "major": true,
+          "batch": "openai-nov24",
+          "model": "OpenAI 内部模型",
+          "state": "solved",
+          "lead": "ai"
+        }
+      ],
+      "aliases": [
+        "DFT",
+        "FFT",
+        "离散傅里叶变换"
+      ],
+      "tags": [
+        "信号与图像处理"
+      ]
+    },
+    {
+      "id": "integer-product-tapes",
+      "zh": "多带图灵机整数乘法的对数指数",
+      "en": "Logarithmic exponent of integer multiplication on tapes",
+      "field": "理论计算机科学",
+      "sub": "算法设计与分析",
+      "summary": "整数位数翻倍时，精确写出乘积究竟要多花多少时间？算术电路与逐位读写的图灵机给出了不同的问题。",
+      "statement": "在固定的确定性多带图灵机上，计算两个 n 位整数的完整乘积，求时间上界 O(n(log n)ʳ) 可行的 r 的下确界。",
+      "sources": [
+        {
+          "label": "上下界和弱 ETH 条件",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md"
+        },
+        {
+          "label": "条件下界的 Comparator",
+          "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/MultitapeWeakETH.lean#L387-L401"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-24",
+          "kind": "进展",
+          "title": "无条件上界达到 n(log n)^(1/2+o(1))",
+          "detail": "使用 O(n) 个带格。在弱 ETH 成立时，仅读出低 n 位也需 Ω(n√log n)，从而对数指数下确界为 1/2。无条件下界和端点可达性仍待解决。",
+          "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+          "major": true,
+          "batch": "openai-nov24",
+          "model": "OpenAI 内部模型"
+        }
+      ],
+      "aliases": [
+        "整数乘法",
+        "位复杂度",
+        "弱 ETH"
+      ],
+      "tags": []
+    },
+    {
+      "id": "matrix-rank-4",
+      "zh": "两个四阶复矩阵相乘的最小双线性秩",
+      "en": "Bilinear rank of 4-by-4 complex matrix multiplication",
+      "field": "数值分析与科学计算",
+      "sub": "数值线性代数",
+      "summary": "固定为四行四列时，可以把行列组合提前相加，减少真正的标量乘法。这里关心的是固定大小的精确最小值。",
+      "statement": "求 ℂ 上 4×4 矩阵乘法张量的秩，即双线性算法中标量乘法次数的最小值。",
+      "sources": [
+        {
+          "label": "DeepMind 的构造公告",
+          "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+        },
+        {
+          "label": "Strassen 的递归构造",
+          "url": "https://doi.org/10.1007/BF02165411"
+        }
+      ],
+      "events": [
+        {
+          "date": "1969",
+          "kind": "进展",
+          "title": "两层 Strassen 构造使用 49 次乘法",
+          "detail": "两次应用二阶矩阵的七次乘法分解，得到 7² 的上界。",
+          "source": "https://doi.org/10.1007/BF02165411",
+          "major": true,
+          "people": [
+            "Volker Strassen"
+          ]
+        },
+        {
+          "date": "2025-05-14",
+          "kind": "进展",
+          "title": "四阶复矩阵乘法只需 48 次标量乘法",
+          "detail": "AlphaEvolve 设计优化过程，找到并核验一个新的双线性分解。这个构造给出固定阶数的上界。",
+          "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+          "major": true,
+          "batch": "alphaevolve",
+          "model": "AlphaEvolve"
+        }
+      ],
+      "aliases": [
+        "4×4",
+        "固定阶矩阵乘法"
+      ],
+      "tags": [
+        "代数复杂性"
+      ],
+      "existenceBy": "1969"
+    }
+  ],
+  "edges": [
+    {
+      "from": "hodge-cm",
+      "to": "hodge",
+      "type": "是以下命题的 CM 特例",
+      "source": "https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/docs/032.md",
+      "date": "2020-10-17"
+    },
+    {
+      "from": "borsuk-nine",
+      "to": "borsuk",
+      "type": "是以下猜想的九维特例",
+      "source": "https://doi.org/10.1090/S0273-0979-1993-00398-7",
+      "date": "1993"
+    }
+  ]
+}

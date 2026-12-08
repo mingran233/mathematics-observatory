@@ -1,0 +1,383 @@
+{
+  "problems": [
+    {
+      "id": "abc-rational",
+      "zh": "正整数上的显式 abc 不等式",
+      "en": "Explicit abc inequality over the rationals",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "aliases": [
+        "AbcInequalityRationals"
+      ],
+      "tags": [],
+      "summary": "把两个互素正整数相加，和的大小与三个数中不同素因子的乘积有多大关系？作者在有理数情形给出了一个具体常数。",
+      "statement": "对任意 n≥0 以及互素正整数 a+b=c，令 rad 取不同素因子的乘积。目标为 c≤Kₙ·rad(abc)^(1+1/(n+1))，其中 Kₙ 为从 12n+90 出发迭代三次 x↦2ˣ 的结果。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 AbcInequalityRationals.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 AbcInequalityRationals 的定理陈述",
+          "detail": "原文件最后的目标 AbcInequalityRationals.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "effective-ridout",
+      "zh": "带有限素数集的有效 Ridout 界",
+      "en": "Effective Ridout approximation",
+      "field": "数论",
+      "sub": "丢番图逼近",
+      "aliases": [
+        "EffectiveRidout"
+      ],
+      "tags": [],
+      "summary": "Roth 型逼近同时考虑实数距离和有限多个素数处的距离时，还能否显式截断所有例外分母？",
+      "statement": "给定次数 d≥2 的不可约整系数多项式的实根 α、有限素数集 S 与 ε=1/(t+1)，对既约非零 x/y、y>0，当 log y 达到由系数范数、S 与 d,t 显式计算的阈值时，|α−x/y|·∏ₗ∈S|xy|ₗ>y^(−2−ε)。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 EffectiveRidout.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 EffectiveRidout 的定理陈述",
+          "detail": "原文件最后的目标 EffectiveRidout.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "sum-product-fields",
+      "zh": "数域上的 Erdős–Szemerédi 和积界",
+      "en": "Erdős–Szemerédi sum–product bounds over number fields",
+      "field": "组合数学",
+      "sub": "加法组合",
+      "aliases": [
+        "ErdosSzemeredi"
+      ],
+      "tags": [],
+      "summary": "一个集合能否在加法和乘法下同时都不怎么扩张？公告给出有界次数数域上多重和集与积集的定量目标。",
+      "statement": "对 h≥2、次数至多 d 的数域中的非空有限集 A 和 n≥0，要求 |A|^(h−1/(n+1))≤C(h,d,n) max(|hA|,|A^(h)|)。hA 与 A^(h) 分别为 h 个元素的和集与积集，文件指定 C 的塔函数上界。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 ErdosSzemeredi.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 ErdosSzemeredi 的定理陈述",
+          "detail": "原文件最后的目标 ErdosSzemeredi.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "simple-recurrence-positivity",
+      "zh": "简单整数线性递推的全项非负判定",
+      "en": "Positivity for simple integer recurrence sequences",
+      "field": "微分方程与动力系统",
+      "sub": "差分与泛函方程",
+      "aliases": [
+        "SkolemPositivity"
+      ],
+      "tags": [],
+      "summary": "能否只看有限的递推系数和初值，就判断一个无限序列是否会出现负数？它与是否取到零是两个不同的判定问题。",
+      "statement": "对特征根互异的整数线性递推序列，是否存在一个总停机算法，恰在其每一项均非负时返回真？公告另列最终非负的判定与受限情形。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 SkolemPositivity.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 SkolemPositivity 的定理陈述",
+          "detail": "原文件最后的目标 SkolemPositivity.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "class-group-torsion",
+      "zh": "数域理想类群的挠点界",
+      "en": "Torsion in class groups of number fields",
+      "field": "数论",
+      "sub": "代数数论",
+      "aliases": [
+        "ClassGroupsAndFields"
+      ],
+      "tags": [],
+      "summary": "判别式增大时，理想类群中被固定整数消去的元素可以积聚得多快？公告把这项估计与若干数域计数估计列在同一文件。",
+      "statement": "对正整数 ℓ 和次数 d，给定 g≥0，要求所有 d 次数域 K 满足 |Cl(K)[ℓ]|≤C(d,ℓ,g)|disc(K)|^(1/(g+1))，其中 C 可由文件给定的五层塔函数计算。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 ClassGroupsAndFields.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 ClassGroupsAndFields 的定理陈述",
+          "detail": "原文件最后的目标 ClassGroupsAndFields.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "effective-shafarevich-curves",
+      "zh": "高亏格曲线的有效 Shafarevich 模型界",
+      "en": "Effective Shafarevich bound for curves",
+      "field": "数论",
+      "sub": "算术几何",
+      "aliases": [
+        "EffectiveShafarevich"
+      ],
+      "tags": [],
+      "summary": "如果坏约化只允许发生在有限多个素处，能否用可计算的方程复杂度上界列出可能的高亏格曲线？",
+      "statement": "对数域 F 上亏格 g≥2、在有限素处集 S 外有好约化的光滑曲线，要求其函数域有次数至多 8g−8 的平面模型，系数高度由 F、S 与 g 的指定有效函数控制。",
+      "existenceBy": "2026-12-07",
+      "sources": [
+        {
+          "label": "12 月 7 日作者公告",
+          "url": "https://x.com/__alpoge__/status/2130080183470411888"
+        },
+        {
+          "label": "作者原文件 EffectiveShafarevich.lean",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-07",
+          "kind": "公告",
+          "title": "发布 EffectiveShafarevich 的定理陈述",
+          "detail": "原文件最后的目标 EffectiveShafarevich.statement 使用 sorry 占位。作者表示与合作者大量使用 Claude，公开材料可核对条件和结论。",
+          "people": [
+            "Levent Alpöge",
+            "未具名合作者"
+          ],
+          "model": "Claude（型号未公开）",
+          "batch": "alpoge-dec7",
+          "major": true,
+          "source": "https://alpo.ge/statements_only.tar.gz"
+        }
+      ]
+    },
+    {
+      "id": "morley",
+      "zh": "不可数基数间的范畴性转移",
+      "en": "Morley’s categoricity theorem",
+      "field": "数理逻辑与基础",
+      "sub": "模型论",
+      "since": null,
+      "summary": "一个一阶理论在某一不可数规模只有一种模型，能否由此控制所有不可数规模的模型？",
+      "statement": "对可数语言的完备一阶理论，若在某个不可数基数上范畴，则在每个不可数基数上范畴。",
+      "tags": [],
+      "aliases": [],
+      "sources": [
+        {
+          "label": "作者的结果与证明",
+          "url": "https://doi.org/10.1073/pnas.49.2.213"
+        }
+      ],
+      "events": [
+        {
+          "date": "1963-02",
+          "kind": "首解",
+          "state": "solved",
+          "lead": "human",
+          "title": "Morley 公布不可数范畴性定理",
+          "detail": "这里的唯一性均指在同构意义下唯一。语言的可数性是该版本的条件。",
+          "people": [
+            "Michael Morley"
+          ],
+          "major": true,
+          "source": "https://doi.org/10.1073/pnas.49.2.213"
+        }
+      ]
+    },
+    {
+      "id": "spectral-gap",
+      "zh": "二维量子格点系统的谱隙不可判定性",
+      "en": "Undecidability of the spectral gap",
+      "field": "数学物理",
+      "sub": "量子力学与谱理论",
+      "since": null,
+      "summary": "只给局部相互作用，是否有通用算法判断无限系统的基态上方有无能隙？",
+      "statement": "存在固定局部维数的二维方格量子自旋系统族，平移不变且只有最近邻相互作用，热力学极限有隙与无隙的承诺判定问题不可判定。",
+      "tags": [
+        "可计算性理论",
+        "量子计算"
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "label": "作者的结果与证明",
+          "url": "https://arxiv.org/abs/1502.04573"
+        }
+      ],
+      "events": [
+        {
+          "date": "2015-02",
+          "kind": "首解",
+          "state": "solved",
+          "lead": "human",
+          "title": "通过编码停机问题证明不可判定",
+          "detail": "构造将计算过程写入局部哈密顿量。具体给定某个物理模型时，仍可用针对该模型的数学方法研究谱隙。",
+          "people": [
+            "Toby Cubitt",
+            "David Pérez-García",
+            "Michael M. Wolf"
+          ],
+          "major": true,
+          "source": "https://arxiv.org/abs/1502.04573"
+        }
+      ]
+    },
+    {
+      "id": "liquid-ext",
+      "zh": "液态向量空间的高阶 Ext 消失",
+      "en": "Ext vanishing for liquid vector spaces",
+      "field": "数理逻辑与基础",
+      "sub": "形式化数学",
+      "since": null,
+      "summary": "凝聚数学把拓扑代数对象放入适合做同调代数的范畴。一个消失定理保证特定测度对象到向量空间的高阶障碍消失。",
+      "statement": "设 0<p′<p≤1，S 为 profinite 集，V 为 p-Banach 空间。在凝聚阿贝尔群范畴中，对 i≥1 有 Extⁱ(ℳₚ′(S),V)=0。",
+      "tags": [
+        "范畴与同调代数"
+      ],
+      "aliases": [],
+      "sources": [
+        {
+          "label": "作者的结果与证明",
+          "url": "https://www.math.uni-bonn.de/people/scholze/Analytic.pdf"
+        },
+        {
+          "label": "形式化蓝图与主定理 2.4.15",
+          "url": "https://leanprover-community.github.io/liquid/sect0001.html"
+        }
+      ],
+      "events": [
+        {
+          "date": "2019",
+          "kind": "首解",
+          "state": "solved",
+          "lead": "human",
+          "title": "Clausen–Scholze 路线给出数学证明",
+          "detail": "该结果属于液态向量空间理论。Lean 社群随后围绕同一数学定理组织形式化。",
+          "people": [
+            "Dustin Clausen",
+            "Peter Scholze"
+          ],
+          "major": true,
+          "source": "https://www.math.uni-bonn.de/people/scholze/Analytic.pdf"
+        },
+        {
+          "date": "2022-07-14",
+          "kind": "形式化",
+          "title": "Liquid Tensor Experiment 完成主定理的 Lean 证明",
+          "detail": "Lean 社群将数学论证与蓝图逐层对齐，完成该消失定理的形式验证。",
+          "people": [
+            "Johan Commelin",
+            "Lean 社群"
+          ],
+          "source": "https://leanprover-community.github.io/blog/posts/lte-final/",
+          "major": true
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "effective-ridout",
+      "to": "effective-roth",
+      "type": "取空素数集可推出",
+      "date": "2026-12-07",
+      "source": "https://alpo.ge/statements_only.tar.gz"
+    },
+    {
+      "from": "abc-number-fields",
+      "to": "abc-rational",
+      "type": "有限制到有理数域的对应版本（显式常数另列）",
+      "date": "2026-12-07",
+      "source": "https://alpo.ge/statements_only.tar.gz"
+    }
+  ]
+}

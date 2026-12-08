@@ -1,0 +1,44 @@
+{
+  "problems": [
+    {
+      "id": "euler-powers",
+      "zh": "欧拉幂和猜想",
+      "en": "Euler’s sum of powers conjecture",
+      "aliases": [
+        "同次幂和"
+      ],
+      "field": "数论",
+      "sub": "丢番图方程",
+      "tags": [
+        "计算数论"
+      ],
+      "since": "1769",
+      "proposer": "Leonhard Euler（欧拉）",
+      "summary": "几个正整数的同次幂相加，最少要多少项才可能又是一个同次幂？欧拉试图把费马方程的限制推广到更多加数。",
+      "statement": "对每个整数 k > 2，若若干正整数的 k 次幂之和等于另一个正整数的 k 次幂，则加数至少有 k 个。",
+      "formula": "a_1^k+\\cdots+a_m^k=b^k\\quad\\Longrightarrow\\quad m\\ge k",
+      "sources": [
+        {
+          "label": "Lander 与 Parkin，AMS Bulletin（1966）",
+          "url": "https://doi.org/10.1090/S0002-9904-1966-11654-3"
+        }
+      ],
+      "events": [
+        {
+          "date": "1966",
+          "kind": "反例",
+          "title": "四个五次幂相加得到第五个五次幂",
+          "detail": "L. J. Lander 与 T. R. Parkin 用 CDC 6600 搜索得到 27⁵ + 84⁵ + 110⁵ + 133⁵ = 144⁵。直接整数运算即可核对，这一个反例终结了全称命题。",
+          "state": "refuted",
+          "lead": "human",
+          "people": [
+            "L. J. Lander",
+            "T. R. Parkin"
+          ],
+          "major": true,
+          "source": "https://doi.org/10.1090/S0002-9904-1966-11654-3"
+        }
+      ]
+    }
+  ]
+}
