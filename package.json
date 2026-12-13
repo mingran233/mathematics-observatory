@@ -5,6 +5,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "monitor:check": "node scripts/check-monitor.mjs",
+    "check:upstream": "python scripts/check-upstream.py",
     "import": "node scripts/reimport.mjs",
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs",

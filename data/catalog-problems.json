@@ -22,7 +22,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/005.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/005.md"
     },
     {
      "label": "Lean 目标声明 · Catalan",
@@ -68,7 +68,7 @@
    "statement": "存在常数 θ < 1，使黎曼 ζ 函数在 Re(s) > θ 没有零点。首发目标给出 θ = 7/8。",
    "en": "Riemann zeta $7/8$ bound",
    "aliases": [
-    "The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane $\\Re s\\gt 7/8$",
+    "The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re s > 7/8",
     "The quasi-Riemann hypothesis"
    ],
    "tags": [],
@@ -79,7 +79,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/003.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/003.md"
     },
     {
      "label": "Lean 目标声明 · QuasiRiemannHypothesis",
@@ -95,7 +95,7 @@
      "date": "2026-10-06",
      "kind": "手稿公开",
      "title": "首发手稿公开论证与形式化材料",
-     "detail": "OpenAI 将此稿归于未公开型号的内部模型。手稿原题为《The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane $\\Re s\\gt 7/8$》。",
+     "detail": "OpenAI 将此稿归于未公开型号的内部模型。手稿原题为《The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re s > 7/8》。",
      "batch": "openai-722",
      "model": "OpenAI 内部模型",
      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
@@ -136,7 +136,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/007.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/007.md"
     },
     {
      "label": "Lean 目标声明 · OrdinaryTwoPointCorrelations",
@@ -193,7 +193,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/013.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/013.md"
     },
     {
      "label": "Lean 目标声明 · OstmannPrimes",
@@ -250,7 +250,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/017.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/017.md"
     },
     {
      "label": "Lean 目标声明 · PiExponent",
@@ -307,7 +307,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/028.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/028.md"
     },
     {
      "label": "Lean 目标声明 · GaussianMoat",
@@ -364,7 +364,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/050.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/050.md"
     },
     {
      "label": "Lean 目标声明 · QuadricBundles",
@@ -421,7 +421,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/071.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/071.md"
     },
     {
      "label": "Lean 目标声明 · KoebeCircleDomains",
@@ -478,7 +478,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/072.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/072.md"
     },
     {
      "label": "Lean 目标声明 · Brennan",
@@ -535,7 +535,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/073.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/073.md"
     },
     {
      "label": "Lean 目标声明 · FalconerAllDimensions",
@@ -592,7 +592,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/075.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/075.md"
     },
     {
      "label": "Lean 目标声明 · FourierLLogL",
@@ -649,7 +649,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/087.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/087.md"
     },
     {
      "label": "Lean 目标声明 · MahlerConjecture",
@@ -706,7 +706,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/087.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/087.md"
     },
     {
      "label": "Lean 目标声明 · GeneralMahler",
@@ -763,7 +763,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/102.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/102.md"
     },
     {
      "label": "Lean 目标声明 · UniqueGamesTheorem",
@@ -820,7 +820,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/103.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/103.md"
     },
     {
      "label": "Lean 目标声明 · LogspaceEquality",
@@ -877,7 +877,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/113.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/113.md"
     },
     {
      "label": "Lean 目标声明 · MatchingFPRAS",
@@ -934,7 +934,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/124.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/124.md"
     },
     {
      "label": "Lean 目标声明 · ThreeMachine",
@@ -991,7 +991,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/129.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/129.md"
     },
     {
      "label": "Lean 目标声明 · TwoWayDeterminization",
@@ -1048,7 +1048,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/144.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/144.md"
     },
     {
      "label": "Lean 目标声明 · ThreeTorus",
@@ -1105,7 +1105,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/145.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/145.md"
     },
     {
      "label": "Lean 目标声明 · Rokhlin",
@@ -1162,7 +1162,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/146.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/146.md"
     },
     {
      "label": "Lean 目标声明 · StandardMapEntropy",
@@ -1219,7 +1219,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/156.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/156.md"
     },
     {
      "label": "Lean 目标声明 · BorsukNine",
@@ -1276,7 +1276,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/165.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/165.md"
     },
     {
      "label": "Lean 目标声明 · CompleteCrossing",
@@ -1333,7 +1333,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/165.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/165.md"
     },
     {
      "label": "Lean 目标声明 · BipartiteCrossing",
@@ -1390,7 +1390,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/173.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/173.md"
     },
     {
      "label": "Lean 目标声明 · SeymourSecondNeighborhood",
@@ -1447,7 +1447,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/179.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/179.md"
     },
     {
      "label": "Lean 目标声明 · CirculantHadamard",
@@ -1504,7 +1504,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/180.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/180.md"
     },
     {
      "label": "Lean 目标声明 · BarnetteHamiltonian",
@@ -1561,7 +1561,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/181.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/181.md"
     },
     {
      "label": "Lean 目标声明 · CycleDecomposition",
@@ -1618,7 +1618,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/196.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/196.md"
     },
     {
      "label": "Lean 目标声明 · TorsionFreeZeroDivisors",
@@ -1675,7 +1675,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/198.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/198.md"
     },
     {
      "label": "Lean 目标声明 · LittleFinitistic",
@@ -1732,7 +1732,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/205.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/205.md"
     },
     {
      "label": "Lean 目标声明 · Saxl",
@@ -1789,7 +1789,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/213.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/213.md"
     },
     {
      "label": "Lean 目标声明 · CriticalPercolation",
@@ -1846,7 +1846,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/214.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/214.md"
     },
     {
      "label": "Lean 目标声明 · BenjaminiSchramm",
@@ -1903,7 +1903,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/241.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/241.md"
     },
     {
      "label": "Lean 目标声明 · DegreeRigidity",
@@ -1960,7 +1960,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/245.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/245.md"
     },
     {
      "label": "Lean 目标声明 · TypeSystemNormalization",
@@ -2017,7 +2017,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/246.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/246.md"
     },
     {
      "label": "Lean 目标声明 · CannonGeometricAction",
@@ -2074,7 +2074,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/248.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/248.md"
     },
     {
      "label": "Lean 目标声明 · ThompsonNonamenability",
@@ -2131,7 +2131,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/253.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/253.md"
     },
     {
      "label": "Lean 目标声明 · SimpleAmenable",
@@ -2188,7 +2188,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/273.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/273.md"
     },
     {
      "label": "Lean 目标声明 · EntropyPhotonNumber",
@@ -2245,7 +2245,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/274.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/274.md"
     },
     {
      "label": "Lean 目标声明 · QACParity",
@@ -2302,7 +2302,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/279.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/279.md"
     },
     {
      "label": "Lean 目标声明 · ExactQuantumFactoring",
@@ -2359,7 +2359,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/287.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/287.md"
     },
     {
      "label": "Lean 目标声明 · InterpolatedFactors",
@@ -2416,7 +2416,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/288.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/288.md"
     },
     {
      "label": "Lean 目标声明 · KadisonSimilarity",
@@ -2473,7 +2473,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/295.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/295.md"
     },
     {
      "label": "Lean 目标声明 · KadisonRingrose",
@@ -2530,7 +2530,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/296.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/296.md"
     },
     {
      "label": "Lean 目标声明 · FactorGeneration",
@@ -2587,7 +2587,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/317.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/317.md"
     },
     {
      "label": "Lean 目标声明 · ThomasonModelStructures",
@@ -2644,7 +2644,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/322.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/322.md"
     },
     {
      "label": "Lean 目标声明 · TingleySphereIsometry",
@@ -2701,7 +2701,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/333.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/333.md"
     },
     {
      "label": "Lean 目标声明 · SurfaceImmersion",
@@ -2758,7 +2758,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/362.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/362.md"
     },
     {
      "label": "Lean 目标声明 · VlasovMaxwell",
@@ -2815,7 +2815,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/369.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/369.md"
     },
     {
      "label": "Lean 目标声明 · HotSpots",
@@ -2872,7 +2872,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/343.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/343.md"
     },
     {
      "label": "Lean 目标声明 · BallPacking",
@@ -2929,7 +2929,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/372.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/372.md"
     },
     {
      "label": "Lean 目标声明 · ElasticityUniqueness",
@@ -2986,7 +2986,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/169.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/169.md"
     },
     {
      "label": "Lean 目标声明 · ElementaryPositivity",
@@ -3043,7 +3043,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/179.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/179.md"
     },
     {
      "label": "Lean 目标声明 · EvenBarker",
@@ -3100,7 +3100,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/170.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/170.md"
     },
     {
      "label": "Lean 目标声明 · RamseyFive",
@@ -3157,7 +3157,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/003.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/003.md"
     },
     {
      "label": "Lean 目标声明 · SiegelZeros",
@@ -3214,7 +3214,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/242.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/242.md"
     },
     {
      "label": "Lean 目标声明 · SingleFold",
@@ -3271,7 +3271,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/325.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/325.md"
     },
     {
      "label": "Lean 目标声明 · DirectCrouzeix",
@@ -3328,7 +3328,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/174.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/174.md"
     },
     {
      "label": "Lean 目标声明 · StrongThinTree",
@@ -3385,7 +3385,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/249.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/249.md"
     },
     {
      "label": "Lean 目标声明 · EilenbergGanea",
@@ -3442,7 +3442,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/102.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/102.md"
     },
     {
      "label": "Lean 目标声明 · VertexCover",
@@ -3499,7 +3499,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/213.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/213.md"
     },
     {
      "label": "Lean 目标声明 · CriticalZ3",
@@ -3556,7 +3556,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/252.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/252.md"
     },
     {
      "label": "Lean 目标声明 · TorsionFreeHyperbolic",
@@ -3613,7 +3613,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/250.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/250.md"
     },
     {
      "label": "Lean 目标声明 · BooneHigman",
@@ -3670,7 +3670,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/131.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/131.md"
     },
     {
      "label": "Lean 目标声明 · SwitchChain",
@@ -3727,7 +3727,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/128.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/128.md"
     },
     {
      "label": "Lean 目标声明 · Superstring",
@@ -3784,7 +3784,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/025.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/025.md"
     },
     {
      "label": "Lean 目标声明 · ShortEgyptianFractions",
@@ -3841,7 +3841,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/049.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/049.md"
     },
     {
      "label": "Lean 目标声明 · AbhyankarSathaye",
@@ -3898,7 +3898,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/151.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/151.md"
     },
     {
      "label": "Lean 目标声明 · C1EntropyCounterexample",
@@ -3955,7 +3955,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/243.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/243.md"
     },
     {
      "label": "Lean 目标声明 · ChoicelessPolynomialTime",
@@ -4012,7 +4012,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/115.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/115.md"
     },
     {
      "label": "Lean 目标声明 · ContingencyTables",
@@ -4069,7 +4069,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/092.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/092.md"
     },
     {
      "label": "Lean 目标声明 · CoveringDensity",
@@ -4126,7 +4126,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/371.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/371.md"
     },
     {
      "label": "Lean 目标声明 · DefocusingNLS",
@@ -4183,7 +4183,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/008.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/008.md"
     },
     {
      "label": "Lean 目标声明 · DeligneDrinfeld",
@@ -4240,7 +4240,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/096.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/096.md"
     },
     {
      "label": "Lean 目标声明 · GaussianPropeller",
@@ -4297,7 +4297,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/294.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/294.md"
     },
     {
      "label": "Lean 目标声明 · KaplanskyQuasitrace",
@@ -4354,7 +4354,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/110.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/110.md"
     },
     {
      "label": "Lean 目标声明 · KServer",
@@ -4411,7 +4411,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/297.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/297.md"
     },
     {
      "label": "Lean 目标声明 · Naimark",
@@ -4468,7 +4468,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/155.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/155.md"
     },
     {
      "label": "Lean 目标声明 · PeriodicTilingThree",
@@ -4525,7 +4525,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/089.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/089.md"
     },
     {
      "label": "Lean 目标声明 · PlanarL1",
@@ -4582,7 +4582,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/328.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/328.md"
     },
     {
      "label": "Lean 目标声明 · ReflexiveFixedPoints",
@@ -4639,7 +4639,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/049.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/049.md"
     },
     {
      "label": "Lean 目标声明 · StableCoordinateFour",
@@ -4696,7 +4696,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/342.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/342.md"
     },
     {
      "label": "Lean 目标声明 · TamingCompatibility",
@@ -4753,7 +4753,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/024.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/024.md"
     },
     {
      "label": "Lean 目标声明 · TotientAsymptotic",
@@ -4810,7 +4810,7 @@
     },
     {
      "label": "Lean 形式化范围（按成果组说明）",
-     "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/324.md"
+     "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/324.md"
     },
     {
      "label": "Lean 目标声明 · LipschitzEquivalence",

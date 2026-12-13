@@ -1,0 +1,622 @@
+{
+  "problems": [
+    {
+      "id": "abc-integer",
+      "zh": "整数 abc 猜想",
+      "en": "The abc conjecture over the integers",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "summary": "只把每个素因子计一次，三数的乘积还保留多少关于和的大小的信息？这里允许常数依赖于 ε。",
+      "statement": "对任意 ε > 0，是否存在 K(ε)，使所有互素正整数 a+b=c 都满足 c ≤ K(ε)·rad(abc)^(1+ε)？rad 是不同素因子的乘积。",
+      "aliases": [
+        "ABC猜想",
+        "abc conjecture"
+      ],
+      "events": [],
+      "sources": []
+    },
+    {
+      "id": "padic-schanuel",
+      "zh": "p 进尚纽尔猜想",
+      "en": "The p-adic Schanuel conjecture",
+      "field": "数论",
+      "sub": "超越数论",
+      "summary": "p 进指数只在收敛圆盘内定义，不能直接套用复指数的结论。",
+      "statement": "对每个素数 p，若 ℂₚ 中 z₁,…,zₙ 位于 p 进指数的开收敛盘且在 ℚ 上线性无关，则它们及其指数在 ℚ 上生成的域的超越次数是否至少为 n？",
+      "aliases": [
+        "p-adic Schanuel"
+      ],
+      "events": [],
+      "sources": []
+    },
+    {
+      "id": "odd-zeta-independence",
+      "zh": "π 与奇数 ζ 值的代数独立性",
+      "en": "Algebraic independence of odd zeta values",
+      "field": "数论",
+      "sub": "解析数论",
+      "summary": "同时排除多个奇数点的 ζ 值与 π 之间的代数关系，比逐一证明无理性更强。",
+      "statement": "π, ζ(3), ζ(5), … 的任意有限子集是否在代数数域上代数独立？",
+      "aliases": [
+        "奇数zeta值",
+        "ζ(3)"
+      ],
+      "events": [],
+      "sources": []
+    },
+    {
+      "id": "mumford-tate-abelian",
+      "zh": "阿贝尔簇的 Mumford–Tate 猜想",
+      "en": "Mumford–Tate conjecture for abelian varieties",
+      "field": "数论",
+      "sub": "算术几何",
+      "summary": "比较同一阿贝尔簇的复 Hodge 结构和各素数处的伽罗瓦作用。",
+      "statement": "对数域上的阿贝尔簇 A 及每个素数 ℓ，ℓ 进 Tate 模上伽罗瓦像的 Zariski 闭包的单位连通分支是否等于 Mumford–Tate 群在 ℚℓ 上的基变换？",
+      "aliases": [],
+      "events": [],
+      "sources": []
+    },
+    {
+      "id": "leopoldt",
+      "zh": "Leopoldt 猜想",
+      "en": "Leopoldt conjecture",
+      "field": "数论",
+      "sub": "代数数论",
+      "summary": "数域单位群的秩在取 p 进对数后是否保持？",
+      "statement": "对每个数域和素数 p，基本单位在所有 p 上方素处的对数向量的 ℚₚ 秩是否为 r₁+r₂−1？其中 r₁、r₂ 分别为实嵌入数和复共轭嵌入对数。",
+      "aliases": [],
+      "events": [],
+      "sources": []
+    },
+    {
+      "id": "gross-kuzmin",
+      "zh": "Gross–Kuz’min 猜想",
+      "en": "Gross–Kuzmin conjecture",
+      "field": "数论",
+      "sub": "代数数论",
+      "summary": "考察允许在 p 上方素处有零极点的单位。",
+      "statement": "对每个数域和素数 p，p 单位在各 p 上方素处取到 ℚₚ 的局部范数后，其归一化 p 进对数向量是否张成坐标和为零的超平面？",
+      "aliases": [
+        "Gross-Kuzmin"
+      ],
+      "events": [],
+      "sources": []
+    }
+  ],
+  "events": {
+    "schanuel": {
+      "sources": [
+        {
+          "label": "Schanuel’s conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/schanuel/"
+        },
+        {
+          "label": "Schanuel · Lean 证明源码",
+          "url": "https://github.com/openai/math/tree/main/lean/OAI/NumberTheory/Transcendence/Schanuel"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "复 Schanuel 猜想的 Lean 证明通过独立核验",
+        "detail": "Sutherland 核验了 Schanuel 及 e、π 代数独立性的挑战。取 1 与 iπ，指数为 e 与 −1，可推出 e 与 π 代数独立，因而 e+π 和 eπ 都是超越数。",
+        "source": "https://math.mit.edu/~drew/schanuel/",
+        "kind": "首解",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "four-exponentials": {
+      "sources": [
+        {
+          "label": "Schanuel’s conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/schanuel/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "四指数猜想的复数版本通过核验",
+        "detail": "FourExponentials 和 ComplexFourExponentials 均通过 Sutherland 所列检查，涵盖两组各含两个有理线性无关复数的情形。",
+        "source": "https://math.mit.edu/~drew/schanuel/",
+        "kind": "首解",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "mumford-tate-abelian": {
+      "sources": [
+        {
+          "label": "The Mumford–Tate conjecture for abelian varieties · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "数域上阿贝尔簇的证明手稿公开",
+        "detail": "作者给出所有素数处的论证。成果组 382 的范围说明明确排除了这项猜想，不能沿用 Schanuel 的 Lean 核验。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "odd-zeta-independence": {
+      "sources": [
+        {
+          "label": "Algebraic independence of odd zeta values · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开奇数 ζ 值联合代数独立性的证明与形式化",
+        "detail": "作者列出的 Lean 目标包含 π 和从 ζ(3) 开始的所有奇数值，还涉及 Hoffman 基。未在本次独立核验清单中找到该目标。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "leopoldt": {
+      "sources": [
+        {
+          "label": "The conjectures of Leopoldt and Gross–Kuz’min · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开所有数域和素数的单位秩公式",
+        "detail": "作者列出了基本单位秩公式的 Lean 目标，尚未核实该目标的独立检查结果。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "gross-kuzmin": {
+      "sources": [
+        {
+          "label": "The conjectures of Leopoldt and Gross–Kuz’min · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开 p 单位的局部范数秩公式",
+        "detail": "此处对应和为零超平面的张成结论。作者说明未覆盖 Gross 首项公式，两个命题分别看待。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "padic-schanuel": {
+      "sources": [
+        {
+          "label": "The p-adic Schanuel conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 382 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "作者给出 p 进指数收敛盘上的证明",
+        "detail": "形式化范围覆盖所有素数 p。复 Schanuel 的独立核验未列入 PadicSchanuel，暂记进展。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "abc-integer": {
+      "sources": [
+        {
+          "label": "The abc conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/abc/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "整数 abc 猜想与显式界通过独立核验",
+        "detail": "ClassicalABC 和 EffectiveABC 通过检查。对正有理 ε，作者还给出计算最优常数和全部取等三元组的方法。四项例外集的比对失败不涉及这一命题。",
+        "source": "https://math.mit.edu/~drew/abc/",
+        "kind": "首解",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "abc-rational": {
+      "sources": [
+        {
+          "label": "The abc conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "另一种显式乘子通过检查",
+        "detail": "EffectiveABC 使用基于高度阈值的乘子 3^heightThreshold。尚未证明它能给出本页指定的三层幂塔常数，故保留本题状态。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "abc-number-fields": {
+      "sources": [
+        {
+          "label": "The abc conjecture · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/abc/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "高维 abc 界涵盖有界次数的数域三元组",
+        "detail": "SharpHigherABC 已通过核验。取三项、底域为 ℚ、扩张次数至多 d，例外多项式为 1，相对分歧项由归一化对数判别式控制，底域代价为 1。",
+        "source": "https://math.mit.edu/~drew/abc/",
+        "kind": "首解",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "vojta": {
+      "sources": [
+        {
+          "label": "Vojta’s conjecture and strong Bombieri–Lang · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开有界次数点的有效截断高度不等式",
+        "detail": "作者给出计算真闭例外集与加法常数的算法。该目标不在此次 abc 独立检查的四个挑战之内。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "bombieri-lang": {
+      "sources": [
+        {
+          "label": "Vojta’s conjecture and strong Bombieri–Lang · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开几何例外集之外的有限性证明",
+        "detail": "作者的 Lean 范围包括特征零有限生成域上的强形式。例外集外的有限性不直接给出仅依赖亏格和数域的一致界。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "zilber-pink": {
+      "sources": [
+        {
+          "label": "Effective Zilber–Pink for mixed Shimura varieties · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 383 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "公开混合 Shimura 簇上最优子簇的有效界",
+        "detail": "固定射影嵌入后，论文用输入次数的可计算函数控制最优子簇次数之和。代数数域上的列举算法另有模型与嵌入条件。",
+        "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+        "kind": "进展"
+      }
+    },
+    "dedekind-erh": {
+      "sources": [
+        {
+          "label": "The extended Riemann hypothesis for Dedekind zeta functions · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 384 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "所有数域的 Dedekind ζ 零点命题通过核验",
+        "detail": "ExtendedRiemannHypothesis 通过独立检查。对任意数域 K，开临界带内 ζ_K 的每个零点的实部均为 1/2。",
+        "source": "https://math.mit.edu/~drew/erh/",
+        "kind": "首解",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "rh": {
+      "sources": [
+        {
+          "label": "The extended Riemann hypothesis for Dedekind zeta functions · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 384 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "取有理数域得到经典黎曼猜想的独立证明",
+        "detail": "核验包含经典 RH。此前已有公开证明，本次只记录新方法。",
+        "source": "https://math.mit.edu/~drew/erh/",
+        "kind": "独立证明"
+      }
+    },
+    "dirichlet-grh": {
+      "sources": [
+        {
+          "label": "The extended Riemann hypothesis for Dedekind zeta functions · 原稿",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+        },
+        {
+          "label": "作者说明 · 成果组 384 的 Lean 覆盖范围",
+          "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+        },
+        {
+          "label": "Andrew Sutherland · 独立核验日志",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-12",
+        "batch": "openai-dec12",
+        "model": "OpenAI 内部模型",
+        "major": true,
+        "title": "本原狄利克雷特征的零点命题通过核验",
+        "detail": "独立核验包含本原特征版本。非本原特征额外的有限欧拉因子在开临界带内不引入零点。",
+        "source": "https://math.mit.edu/~drew/erh/",
+        "kind": "独立证明"
+      }
+    }
+  },
+  "links": {
+    "oai-a92765dfbe251815": [
+      "schanuel",
+      "four-exponentials"
+    ],
+    "oai-35f92a3ff1a081ab": [
+      "mumford-tate-abelian"
+    ],
+    "oai-e80c99d791f71d0c": [
+      "odd-zeta-independence"
+    ],
+    "oai-a440c6d000123cf2": [
+      "leopoldt",
+      "gross-kuzmin"
+    ],
+    "oai-ed5244821d827bad": [
+      "padic-schanuel"
+    ],
+    "oai-b4926e8bc217fc36": [
+      "abc-integer",
+      "abc-rational",
+      "abc-number-fields"
+    ],
+    "oai-b2af91658801be6b": [
+      "vojta",
+      "bombieri-lang"
+    ],
+    "oai-7e2b6dd2c0c160df": [
+      "zilber-pink"
+    ],
+    "oai-02ce9bfe60753f73": [
+      "dedekind-erh",
+      "rh",
+      "dirichlet-grh"
+    ]
+  },
+  "batches": [
+    {
+      "id": "openai-dec12",
+      "date": "2026-12-12",
+      "title": "OpenAI · 超越数论、丢番图问题与扩展黎曼猜想",
+      "manuscripts": 12,
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "summary": "成果组 382、383、384 分别新增 8、3、1 篇手稿。Sutherland 独立检查了部分 Lean 目标。整数 abc 的三项主要挑战通过检查，四项例外集 MinimalFourTermException 有两项比对失败。论文、形式化范围与独立核验分开记录。",
+      "papers": [
+        {
+          "id": "oai-888d2655525a7ec6",
+          "title": "Arithmetic tensor geometry"
+        },
+        {
+          "id": "oai-729d87f5836b9039",
+          "title": "Adelic comparison for tensors and Hodge filtrations"
+        },
+        {
+          "id": "oai-14e34c05fd73c2e8",
+          "title": "Monodromy and algebraic relations among periods"
+        },
+        {
+          "id": "oai-a92765dfbe251815",
+          "title": "Schanuel’s conjecture"
+        },
+        {
+          "id": "oai-35f92a3ff1a081ab",
+          "title": "The Mumford–Tate conjecture for abelian varieties"
+        },
+        {
+          "id": "oai-e80c99d791f71d0c",
+          "title": "Algebraic independence of odd zeta values"
+        },
+        {
+          "id": "oai-a440c6d000123cf2",
+          "title": "The conjectures of Leopoldt and Gross–Kuz’min"
+        },
+        {
+          "id": "oai-ed5244821d827bad",
+          "title": "The p-adic Schanuel conjecture"
+        },
+        {
+          "id": "oai-b4926e8bc217fc36",
+          "title": "The abc conjecture"
+        },
+        {
+          "id": "oai-b2af91658801be6b",
+          "title": "Vojta’s conjecture and strong Bombieri–Lang"
+        },
+        {
+          "id": "oai-7e2b6dd2c0c160df",
+          "title": "Effective Zilber–Pink for mixed Shimura varieties"
+        },
+        {
+          "id": "oai-02ce9bfe60753f73",
+          "title": "The extended Riemann hypothesis for Dedekind zeta functions"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "schanuel",
+      "to": "four-exponentials",
+      "type": "蕴含",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "from": "schanuel",
+      "to": "padic-schanuel",
+      "type": "复指数与 p 进指数的对应猜想",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "from": "abc-rational",
+      "to": "abc-integer",
+      "type": "指定乘子蕴含一般整数界",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "from": "abc-number-fields",
+      "to": "abc-integer",
+      "type": "取有理数域",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "from": "vojta",
+      "to": "abc-integer",
+      "type": "在标记 0、1、∞ 的射影直线上特化",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+    },
+    {
+      "from": "vojta",
+      "to": "bombieri-lang",
+      "type": "一般型簇上的应用",
+      "date": "2026-12-12",
+      "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+    }
+  ]
+}

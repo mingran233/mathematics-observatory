@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学监控"
+  short_description: "按快速、常规或全面审计模式更新数学监控并同步到 GitHub"
+  default_prompt: "用 $math-watch 快速更新数学监控，完成后同步到 GitHub。"

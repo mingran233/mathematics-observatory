@@ -75,6 +75,8 @@ export function archive(ctx: any) {
           pool.map((p: any) => a(["problem", p.id], h(p.zh))).join("") +
           "</div>" +
           link(b.url, "原始发布") +
+          (b.papers ? '<details class="scope"><summary>逐篇查看 ' + b.papers.length + ' 篇手稿</summary>' +
+            b.papers.map((m: any) => "<p>" + a(["archive","catalog",m.id], h(m.title), "inklink") + "</p>").join("") + "</details>" : "") +
           (b.id === "alpoge-dec7" ? '<details class="scope"><summary>核对 41 个 Lean 声明文件</summary><p>归档 SHA-256 <code>'+h(db.statements.sha256)+'</code></p>'+
             db.statements.files.map((f:any)=>'<div><code>'+h(f.target)+'</code> · '+(f.placeholder?'公开证明为 sorry 占位':'')+'</div>').join('')+'</details>' : '') +
           (b.id === "alphaproof-nexus"
@@ -182,7 +184,7 @@ export function archive(ctx: any) {
         .join("");
   if (t === "method")
     body =
-      '<article class="prose"><h2>怎样计算 AI 攻破率</h2><p>分子为 AI 首次完整证明或首次给出反例的问题数，包含人机合作首解，分母为当日该主领域本站收录的全部独立命题。点击热图的分数可逐题核算。人类已有首解的命题，后来的 AI 新证明只增加事件。</p><h2>何时标为已解决</h2><p>目标命题获得数学界认可的证明，或有对应完整 Lean 证明通过的公开记录，即计为首解。问题状态用同色标签分别标为「已证明」与「已证伪」。特例、条件性结果与只有声明的公告按实际范围记录。</p><h2>怎样回放</h2><p>所有日期按 UTC 比较。仅有年份或月份的记录保留原精度，回放在该年或月结束后才纳入。提出日期未知时，经已知公开事件确认当时已存在的题目可进入历史分母。最新快照包含已收录的无年代记录。</p><h2>来源与软件</h2><p>截点为 2026-12-08 06:34 UTC，北京时间 14:34。手稿目录按固定的 Git 提交重建。各题列出可核对的论文、公告或验证工程。MSC 分类按浏览方向给出代表码。</p><p>图表采用 Apache ECharts，三维视图采用 3d-force-graph 与 Three.js，公式采用 KaTeX。许可和来源随离线包提供。</p><a class="source" href="./assets/NOTICE.txt">第三方许可说明</a></article>';
+      '<article class="prose"><h2>怎样计算 AI 攻破率</h2><p>分子为 AI 首次完整证明或首次给出反例的问题数，包含人机合作首解，分母为当日该主领域本站收录的全部独立命题。点击热图的分数可逐题核算。人类已有首解的命题，后来的 AI 新证明只增加事件。</p><h2>何时标为已解决</h2><p>目标命题获得数学界认可的证明，或有对应完整 Lean 证明通过的公开记录，即计为首解。问题状态用同色标签分别标为「已证明」与「已证伪」。特例、条件性结果与只有声明的公告按实际范围记录。</p><h2>怎样回放</h2><p>所有日期按 UTC 比较。仅有年份或月份的记录保留原精度，回放在该年或月结束后才纳入。提出日期未知时，经已知公开事件确认当时已存在的题目可进入历史分母。最新快照包含已收录的无年代记录。</p><h2>来源与软件</h2><p>截点为 ' + h(db.cutoffLabel) + '。手稿目录按固定的 Git 提交重建。各题列出可核对的论文、公告或验证工程。MSC 分类按浏览方向给出代表码。</p><p>图表采用 Apache ECharts，三维视图采用 3d-force-graph 与 Three.js，公式采用 KaTeX。许可和来源随离线包提供。</p><a class="source" href="./assets/NOTICE.txt">第三方许可说明</a></article>';
   if (t === "method") {
     body += '<article class="prose"><h2>问题稀有度</h2><p>本站编辑按命题的影响范围和一般性分四级。等级固定于本版，同一问题在不同日期保留原等级；证明印章随该日公开证据变化。</p><dl>' +
       Object.entries(db.rarity).map(([tier, info]: [string,any])=>

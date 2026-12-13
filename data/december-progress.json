@@ -1,0 +1,72 @@
+{
+  "problems": [
+    {
+      "id": "wegner-square",
+      "zh": "Wegner 平面图平方着色猜想（最大度至少 8）",
+      "en": "Wegner’s conjecture for squares of planar graphs",
+      "field": "组合数学",
+      "sub": "图论",
+      "aliases": [
+        "韦格纳猜想",
+        "距离二着色"
+      ],
+      "summary": "给平面图的顶点着色，要求相邻或有共同邻点的顶点颜色不同。最大度能把所需颜色数限制到多低？",
+      "statement": "设 G 为最大度 Δ ≥ 8 的简单平面图。将距离为 1 或 2 的顶点连边得到平方图 G²。是否总有 χ(G²) ≤ ⌊3Δ/2⌋ + 1？",
+      "sources": [
+        {
+          "label": "Yuxuan Lu、Guanghui Wang · arXiv:2612.15150（预印本）",
+          "url": "https://arxiv.org/abs/2612.15150"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-09",
+          "kind": "进展",
+          "title": "最大度充分大时达到 Wegner 猜想的精确上界",
+          "detail": "Lu 与 Wang 的预印本给出 ⌊3Δ/2⌋ + 1 的上界，保留了猜想中的常数项。证明要求 Δ 充分大，尚不能据此覆盖从 8 开始的全部取值。",
+          "people": [
+            "Yuxuan Lu",
+            "Guanghui Wang"
+          ],
+          "source": "https://arxiv.org/abs/2612.15150",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "erdos-matching",
+      "zh": "埃尔德什匹配猜想",
+      "en": "Erdős matching conjecture",
+      "field": "组合数学",
+      "sub": "极值组合",
+      "since": "1965",
+      "aliases": [
+        "Erdos matching conjecture",
+        "超图匹配猜想",
+        "EMC"
+      ],
+      "proposer": "Paul Erdős",
+      "summary": "从 n 个点中选取若干个 r 元子集，禁止其中 k 个两两不交。两种自然构造分别把所有集合限制在 rk−1 个点内，或要求每个集合都碰到固定的 k−1 个点。",
+      "statement": "对 r ≥ 2、k ≥ 2、n ≥ rk−1，若 r 一致超图不含 k 条两两不交的边，其最大边数是否恰为 max{C(rk−1,r), C(n,r)−C(n−k+1,r)}？其中 C(a,b) 表示二项式系数。",
+      "sources": [
+        {
+          "label": "Daniel-Antoniu Bence-Muk · arXiv:2612.17085（预印本）",
+          "url": "https://arxiv.org/abs/2612.17085"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-10",
+          "kind": "进展",
+          "title": "禁止三条不交边时，4、5、6 元集合的极值确定",
+          "detail": "预印本证明 k = 3 且 r 为 4、5 或 6 时，对每个 n ≥ 3r−1，两种构造中较大的一个都达到极值。其他参数不能从这三种情形直接推出。",
+          "people": [
+            "Daniel-Antoniu Bence-Muk"
+          ],
+          "source": "https://arxiv.org/abs/2612.17085",
+          "major": true
+        }
+      ]
+    }
+  ]
+}

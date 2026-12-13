@@ -15,14 +15,40 @@ import {
 const db = compile(),
   last = db.cutoff.slice(0, 10),
   get = (id) => db.problems.find((p) => p.id === id);
+test("12 月 12 日官方批次、手稿、验证范围与历史状态一致", () => {
+  const c = JSON.parse(fs.readFileSync("data/catalog.json", "utf8"));
+  const scopes = JSON.parse(fs.readFileSync("data/catalog-scopes.json", "utf8"));
+  const batch = db.batches.find(b => b.id === "openai-dec12");
+  const papers = c.manuscripts.filter(m => m.date === batch.date);
+  assert.deepEqual(papers.map(m => m.id).sort(), batch.papers.map(m => m.id).sort());
+  assert.equal(papers.length, batch.manuscripts);
+  for (const [group, count, links] of [["382",8,24],["383",3,14],["384",1,5]]) {
+    assert.equal(papers.filter(m => m.family === group).length, count);
+    assert.equal(scopes[group].targets.length, links);
+  }
+  for (const p of db.problems.filter(p => p.events.some(e => e.batch === batch.id)))
+    assert.ok(papers.some(m => m.problemIds.includes(p.id)), p.id);
+  for (const id of ["schanuel","abc-integer","abc-number-fields","dedekind-erh","four-exponentials"]) {
+    assert.equal(at(get(id),"2026-12-11").state,"open");
+    assert.equal(at(get(id),batch.date).first.date,batch.date);
+  }
+  for (const id of ["rh","dirichlet-grh"])
+    assert.equal(at(get(id),batch.date).first.date,"2026-11-20");
+  for (const id of ["abc-rational","padic-schanuel","mumford-tate-abelian","vojta"])
+    assert.equal(at(get(id),batch.date).state,"open");
+});
 test("独立 ID、目录、专题和父子分类可对账", () => {
   const c = JSON.parse(fs.readFileSync("data/catalog.json", "utf8")),
     first = c.manuscripts.filter((m) => m.initial);
   assert.equal(first.length, 722);
   assert.equal(new Set(first.map((m) => m.history[0].family)).size, 372);
-  assert.equal(c.commit, "231fff3d84657fd4e36282e32c099d048bbe6b68");
-  assert.equal(c.manuscripts.length, 740);
-  assert.equal(c.releases.at(-1).count, 736);
+  const dec12 = c.releases.find(r => r.date === "2026-12-12");
+  assert.equal(dec12.commit, "0a7d702ba75db81ba09de7600adeefcd637588c1");
+  assert.equal(dec12.count, 748);
+  assert.equal(c.manuscripts.filter(m => m.date <= dec12.date).length, 752);
+  assert.equal(c.commit, c.releases.at(-1).commit);
+  assert.equal(c.releases.at(-1).count,
+    c.manuscripts.filter(m => !["已撤回", "后续论文已涵盖"].includes(m.status)).length);
   assert.equal(
     new Set(c.manuscripts.map((m) => m.id)).size,
     c.manuscripts.length,

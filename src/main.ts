@@ -33,6 +33,13 @@ const db = (window as any).MATH_DATA,
   all: Problem[] = db.problems,
   last = db.cutoff.slice(0, 10),
   fields: string[] = db.taxonomy.map((t: any) => t.field);
+const stamp = (t: number) => new Date(t).toISOString().slice(0, 16).replace("T", " ");
+const utc = Date.parse(db.cutoff);
+const localStamp = stamp(utc + 8 * 3600000);
+db.cutoffLabel = stamp(utc) + " UTC（北京时间 " + localStamp + "）";
+document.getElementById("snapshot-time")!.replaceChildren(
+  "静态快照 · " + stamp(utc) + " UTC", document.createElement("br"), "北京时间 " + localStamp,
+);
 const main = document.querySelector("main")!,
   nav = document.querySelector("nav")!;
 let parts: string[],
@@ -472,7 +479,7 @@ function entries(gr: Row[][], compact = false) {
               '<article class="entry"><div class="eventmeta"><time>' +
               h(when) +
               "</time><span>" +
-              h(e.kind) +
+              h(group.some(r => r.e.kind !== e.kind) ? "集中发布" : e.kind) +
               "</span></div>" +
               (e.batch
                 ? "<details><summary>" +
@@ -503,6 +510,7 @@ function entries(gr: Row[][], compact = false) {
                   }) +
                   " · " +
                   a(["timeline"], "只看此批次", "inklink", { batch: e.batch }) +
+                  (batch?.papers ? " · " + a(["archive","batches"], "查看手稿清单", "inklink") : "") +
                   "</details>"
                 : a(["problem", p.id], h(label), "eventtitle")) +
               '<div class="entryfoot">' +
@@ -554,7 +562,7 @@ function home() {
   return (
     title(
       field || "领域大盘",
-      '<span class="snap" title="数据截点为 2026-12-08 06:34 UTC（北京时间 14:34）">' +
+      '<span class="snap" title="数据截点为 ' + h(db.cutoffLabel) + '">' +
         icon("cal") +
         "快照 <b>" +
         h(d.replaceAll("-", ".")) +

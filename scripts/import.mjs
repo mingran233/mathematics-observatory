@@ -29,7 +29,18 @@ export function compile() {
       "open-applied",
       "expansion-a",
       "expansion-b",
+      "december-progress",
+      "openai-dec12",
+      ...fs.readdirSync("data").filter(f => /^update-\d{4}-\d{2}-\d{2}.*\.json$/.test(f))
+        .sort().map(f => f.slice(0, -5)),
     ].map(read);
+  // One problem can appear in several releases. Keep every dated event.
+  const updates = new Map();
+  for (const bundle of bundles)
+    for (const [id, change] of Object.entries(bundle.events || {})) {
+      if (!updates.has(id)) updates.set(id, []);
+      updates.get(id).push(change);
+    }
   const catalog = read("catalog"),
     pinUrl = (url, d) =>
       typeof url === "string" && url.includes("github.com/openai/math/")
@@ -41,6 +52,8 @@ export function compile() {
               "/",
           )
         : url;
+  if (catalog.cutoff !== config.cutoff)
+    throw Error("全站与手稿核对截点不一致，请先核对上游版本及发布历史");
   const seen = new Set(),
     ids = new Set(),
     problems = [];
@@ -60,6 +73,12 @@ export function compile() {
       p.tags ??= [];
       p.sources ??= [];
       p.events ??= [];
+      for (const update of updates.get(p.id) || []) {
+        p.sources.push(...update.sources);
+        p.events.push(update.event);
+      }
+      if (p.id === "schanuel") p.aliases.push("Schanuel", "e+π", "e+pi", "沙努埃尔猜想");
+      updates.delete(p.id);
       for (const source of p.sources) source.url = pinUrl(source.url, last);
       for (const bound of p.bounds || [])
         bound.source = pinUrl(bound.source, bound.date);
@@ -88,6 +107,7 @@ export function compile() {
       }
       problems.push(p);
     }
+  if (updates.size) throw Error("未匹配事件 " + [...updates.keys()]);
   for (const id of tiers.keys()) {
     if (!ids.has(id)) throw Error("稀有度引用了未知题目 " + id);
   }

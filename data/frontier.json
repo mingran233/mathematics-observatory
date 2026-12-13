@@ -1171,7 +1171,7 @@
       "sub": "算术几何",
       "since": "",
       "proposer": "Boris Zilber、Richard Pink",
-      "summary": "Zilber–Pink 猜想预言异常的特殊相交受到有限性约束。12 月 7 日，Alpöge 与合作者宣布借助 Claude 得到所有混合 Shimura 簇的有效结果。截至快照，公开包给出了目标和有效界的表述，完整证明尚待公开核验。",
+      "summary": "Zilber–Pink 猜想预言异常的特殊相交受到有限性约束。12 月 7 日，Alpöge 与合作者宣布借助 Claude 得到所有混合 Shimura 簇的有效结果。该批公开包只有声明。12 月 12 日 OpenAI 另行发布了论文与形式化材料。",
       "statement": "对混合 Shimura 簇中的不可约代数子簇 V，按照特殊闭包维数与自身维数之差定义缺陷，V 中最优子簇应该只有有限多个。",
       "aliases": [
         "Zilber–Pink conjecture for mixed Shimura varieties",

@@ -276,7 +276,7 @@
       "since": "1960年代",
       "proposer": "Stephen Schanuel",
       "statement": "对任意 n 个在 ℚ 上线性无关的复数 zᵢ，数域 ℚ(z₁,…,zₙ,exp z₁,…,exp zₙ) 的超越次数是否至少为 n？",
-      "summary": "这一条猜想把多种指数函数值的代数独立性联系起来。微分域里的 Ax 型定理提供了函数类比，复数点的结论仍然开放。",
+      "summary": "这一条猜想把多种指数函数值的代数独立性联系起来。微分域里的 Ax 型定理提供了函数类比，复数点的结论蕴含 e 与 π 的代数独立性。",
       "sources": [
         {
           "label": "Schanuel's conjecture",

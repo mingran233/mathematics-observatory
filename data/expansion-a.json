@@ -72,6 +72,18 @@
         {
           "label": "若干完整横贯基的渐近最优打包",
           "url": "https://arxiv.org/abs/2508.05601"
+        },
+        {
+          "label": "Eren Ercan · arXiv:2612.11136（预印本）",
+          "url": "https://arxiv.org/abs/2612.11136"
+        },
+        {
+          "label": "Eren Ercan · arXiv:2612.11180（预印本）",
+          "url": "https://arxiv.org/abs/2612.11180"
+        },
+        {
+          "label": "Marcus Kühn · arXiv:2612.13854（预印本）",
+          "url": "https://arxiv.org/abs/2612.13854"
         }
       ],
       "events": [
@@ -96,6 +108,39 @@
             "Lisa Sauermann"
           ],
           "source": "https://arxiv.org/abs/2508.05601",
+          "major": true
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "进展",
+          "title": "维数与域的特征同为素数 p 时得到完整排列",
+          "detail": "预印本给出任意特征为 p 的域上 p 维情形的证明。此时每个输入向量只使用一次，恰好排出 p 列基。一般维数与特征的组合仍待解决。",
+          "people": [
+            "Eren Ercan"
+          ],
+          "source": "https://arxiv.org/abs/2612.11136",
+          "major": true
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "进展",
+          "title": "特征零时可把多份输入完整分组",
+          "detail": "若每个输入向量都有 k 份，且 k ≥ ⌈n/2⌉，预印本证明可分成 kn 个横贯基。原猜想要求 k = 1，不能直接由多份结果推出。",
+          "people": [
+            "Eren Ercan"
+          ],
+          "source": "https://arxiv.org/abs/2612.11180",
+          "major": true
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "进展",
+          "title": "随机生成树以高概率可以完全重排",
+          "detail": "把生成树视作图拟阵的基。预印本证明，独立均匀抽取的生成树能以趋于 1 的概率重排成横贯生成树。该概率结论不涵盖任意指定的输入。",
+          "people": [
+            "Marcus Kühn"
+          ],
+          "source": "https://arxiv.org/abs/2612.13854",
           "major": true
         }
       ],

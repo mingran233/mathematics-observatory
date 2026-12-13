@@ -108,6 +108,15 @@ try {
   assert.ok((await page.locator(".katex").count()) > 0);
   assert.ok(await page.locator("#bounds-chart canvas").count());
   await go("#/timeline");
+  await page.locator(".entry summary").filter({hasText:"超越数论、丢番图问题"}).click();
+  await page.waitForSelector('.entry a[href*="/problem/schanuel"]');
+  await go("#/archive/batches");
+  const december = page.locator(".batch").filter({hasText:"MinimalFourTermException"});
+  await december.locator("summary").click();
+  assert.equal(await december.locator('details a[href*="archive/catalog/"]').count(), 12);
+  await go("#/problem/schanuel");
+  assert.match(await page.locator("body").innerText(), /e\+π/);
+  await go("#/timeline");
   await page.locator("[data-key=major]").selectOption("all");
   assert.ok((await page.locator(".entry").count()) > 10);
   await go("#/archive/catalog");

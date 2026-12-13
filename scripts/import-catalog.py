@@ -28,6 +28,7 @@ RELEASES = [
     ("2026-11-23", "f5702854040e97fa7675c21ba37a9608f5f92dd3"),
     ("2026-11-24", "3344da59991ed94f9ba711217b29c1d760badfa6"),
     ("2026-12-04", "231fff3d84657fd4e36282e32c099d048bbe6b68"),
+    ("2026-12-12", "0a7d702ba75db81ba09de7600adeefcd637588c1"),
 ]
 FIELDS = {
     "Number theory": "数论", "Algebraic and complex geometry": "几何",
@@ -469,6 +470,12 @@ def build():
         r["history"].sort(key=lambda h:h["date"])
     connect_featured(records)
     make_problems(records, challenges)
+    by_id = {record["id"]: record for record in records.values()}
+    data = ROOT / "data"
+    for file in [data / "openai-dec12.json", *sorted(data.glob("update-????-??-??*.json"))]:
+        release = json.loads(file.read_text(encoding="utf8"))
+        for manuscript, problems in release.get("links", {}).items():
+            by_id[manuscript]["problemIds"].extend(problems)
     for r in records.values():
         r["problemIds"] = list(dict.fromkeys(r["problemIds"]))
     registry = index_paper_targets(records, challenges)
@@ -476,7 +483,7 @@ def build():
     assert len(initial) == 722
     assert len({r["history"][0]["family"] for r in initial}) == 372
     assert len(set(r["id"] for r in records.values())) == len(records)
-    catalog = {"cutoff": "2026-12-08T06:34:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
+    catalog = {"cutoff": "2026-12-13T16:00:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
                "releases": summaries, "initialCount": len(initial), "initialFamilies": 372,
                "historyUrl": source_url(sha,"history.md"), "source": source_url(sha,"CONTENTS.md"),
                "mathvetUrl": f"https://github.com/mathvet/mathvet/tree/{MATHVET}/reviews/openai-math",

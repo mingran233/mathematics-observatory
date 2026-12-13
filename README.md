@@ -19,7 +19,17 @@
 
 直接用浏览器打开 **[dist/index.html](dist/index.html)**。整个 `dist` 目录可以复制到另一台电脑，也可以原样放到静态服务器。问题、公式、图表、三维代码和数学字体均在本地。浏览原始论文链接时才需要联网。
 
-数据截点为 **2026-12-08 06:34 UTC（北京时间 14:34）**。查询全部问题、按主领域核算 AI 首解比例、展开一条批次记录或拖动历史时间尺，使用的都是同一份快照。
+最新截点、问题数和手稿版本见[快照核对](快照核对.md)。查询全部问题、按主领域核算 AI 首解比例、展开一条批次记录或拖动历史时间尺，使用的都是同一份快照。
+
+## 数学监控快捷指令
+
+安装 [math-watch 技能](skills/math-watch/SKILL.md) 后，在 Codex 中输入「数快」「数更」「数审」分别运行快速更新、常规更新、全面审计。默认「更新数学监控」使用快速模式。加「仅本地」可跳过发布。首次使用可将 `skills/math-watch` 文件夹复制到 `~/.codex/skills/` 并重新打开会话。发布目标仅限项目所有者授权的原仓库。
+
+`npm run monitor:check -- quick`、`regular`、`audit` 只运行相应的本地检查和构建。加 `--plan` 查看步骤，`--import` 重建缓存索引，`--ui` 测试界面。联网检索、内容编辑和推送由技能执行。
+
+## 更新前先核对来源
+
+运行 `npm run check:upstream` 联网比较 OpenAI Math、MathVet 和 AlphaProof Nexus 的最新提交。任何仓库有新提交或查询失败时，命令返回非零状态。逐项检查差异、发布日志、撤回和修订，再查 [Sutherland 的独立核验记录](https://math.mit.edu/~drew/) 和已收录作者的后续公告。确认命题范围和首次可核验证据后再同步全站与手稿核对截点。导入、构建和单元测试均使用本地数据，不能代替联网核对。
 
 ## 从源码运行
 
@@ -80,7 +90,7 @@ npm run test:browser
 | 日期语义、归属、计数和活跃度 | `src/core.ts` |
 | 网页、二维图表、三维图及公式 | `src/main.ts`、`src/graph.ts`、`src/details.ts` |
 
-首发提交为 `adc7f1241b42e322a6451854ab7e4b4c146bf78a`，截止提交为 `231fff3d84657fd4e36282e32c099d048bbe6b68`。默认导入读取固定缓存。需要重新下载同一批输入时可运行下列命令。
+首发提交为 `adc7f1241b42e322a6451854ab7e4b4c146bf78a`，截止提交为 `0a7d702ba75db81ba09de7600adeefcd637588c1`。默认导入读取固定缓存。需要重新下载同一批输入时可运行下列命令。
 
 ~~~sh
 python scripts/import-catalog.py --fetch
@@ -106,4 +116,4 @@ python scripts/import-proof-index.py --fetch
 
 上游代码保持原版，项目的接入逻辑位于 `src` 与 `scripts`。开源组件、许可证全文及数据归属随网站打包。[第三方许可](dist/assets/NOTICE.txt)
 
-VibeMath 的代码为 MIT，其自编数据为 CC BY 4.0，VibeMathed 导入内容另有署名要求。经评估，本项目直接使用 OpenAI 的提交历史、MathVet 检查表与作者的数学来源，以便按公开日期重放。OpenAI 目录的英文说明沿用作者表述。其他学术资料采用中文概述和原文链接。[VibeMath 数据说明](https://github.com/cyanseek/VibeMath/blob/main/DATA_LICENSE.md) · [OpenAI 原始目录](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md) · [MathVet](https://github.com/mathvet/mathvet)
+VibeMath 的代码为 MIT，其自编数据为 CC BY 4.0，VibeMathed 导入内容另有署名要求。经评估，本项目直接使用 OpenAI 的提交历史、MathVet 检查表与作者的数学来源，以便按公开日期重放。OpenAI 目录的英文说明沿用作者表述。其他学术资料采用中文概述和原文链接。[VibeMath 数据说明](https://github.com/cyanseek/VibeMath/blob/main/DATA_LICENSE.md) · [OpenAI 原始目录](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md) · [MathVet](https://github.com/mathvet/mathvet)
