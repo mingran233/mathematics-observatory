@@ -1,0 +1,24 @@
+{
+  "problems": [],
+  "events": {
+    "abc-integer": {
+      "sources": [
+        {
+          "label": "Xavier Roulleau · arXiv:2612.15853（预印本）",
+          "url": "https://arxiv.org/abs/2612.15853"
+        }
+      ],
+      "event": {
+        "date": "2026-12-09",
+        "kind": "进展",
+        "title": "整数 abc 可归约到一类立方与平方之和",
+        "detail": "预印本证明，只需考虑 x³ + y² = z² 中 x 为偶数的本原正整数解，对三元组 (x³, y², z²) 建立 abc 不等式即可推出一般情形。归约本身没有给出该不等式。",
+        "source": "https://arxiv.org/abs/2612.15853",
+        "people": [
+          "Xavier Roulleau"
+        ],
+        "major": true
+      }
+    }
+  }
+}

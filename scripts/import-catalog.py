@@ -483,7 +483,7 @@ def build():
     assert len(initial) == 722
     assert len({r["history"][0]["family"] for r in initial}) == 372
     assert len(set(r["id"] for r in records.values())) == len(records)
-    catalog = {"cutoff": "2026-12-13T16:00:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
+    catalog = {"cutoff": "2026-12-13T16:52:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
                "releases": summaries, "initialCount": len(initial), "initialFamilies": 372,
                "historyUrl": source_url(sha,"history.md"), "source": source_url(sha,"CONTENTS.md"),
                "mathvetUrl": f"https://github.com/mathvet/mathvet/tree/{MATHVET}/reviews/openai-math",

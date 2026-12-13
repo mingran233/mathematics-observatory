@@ -1,0 +1,90 @@
+{
+  "problems": [],
+  "events": {
+    "abc-integer": {
+      "sources": [
+        {
+          "label": "Hector Pasten · arXiv:2612.02284（预印本）",
+          "url": "https://arxiv.org/abs/2612.02284"
+        }
+      ],
+      "event": {
+        "date": "2026-12-01",
+        "kind": "进展",
+        "title": "整数 abc 的次指数上界",
+        "detail": "设 R = rad(abc)。Pasten 的预印本给出 log log c ≪ (log R)/log log R。这个估计把双重对数的上界压到低于 log R 的阶，仍弱于 abc 所要求的幂次界。",
+        "source": "https://arxiv.org/abs/2612.02284",
+        "people": [
+          "Hector Pasten"
+        ],
+        "major": true
+      }
+    },
+    "serre-uniformity": {
+      "sources": [
+        {
+          "label": "George C. Ţurcaş · arXiv:2612.13015（预印本）",
+          "url": "https://arxiv.org/abs/2612.13015"
+        }
+      ],
+      "event": {
+        "date": "2026-12-08",
+        "kind": "进展",
+        "title": "弱 Bombieri–Lang 猜想可推出 Serre 一致性",
+        "detail": "在弱 Bombieri–Lang 猜想成立的条件下，对次数至多 d 的数域和无复乘椭圆曲线，素数 p 超过仅依赖 d 的界后，模 p 表示像包含 SL₂(𝔽ₚ)。在 ℚ 上，行列式满射进一步给出 GL₂(𝔽ₚ)。",
+        "source": "https://arxiv.org/abs/2612.13015",
+        "people": [
+          "George C. Ţurcaş"
+        ],
+        "major": true
+      }
+    },
+    "hadamard-4792": {
+      "sources": [
+        {
+          "label": "Caden Young · arXiv:2612.12372（预印本）",
+          "url": "https://arxiv.org/abs/2612.12372"
+        }
+      ],
+      "event": {
+        "date": "2026-12-08",
+        "kind": "进展",
+        "title": "部分 Hadamard 矩阵的行数逼近列数",
+        "detail": "对每个 4 的正倍数 n，预印本给出 n−O(n^(3/4)) 个长度为 n、分量均为 ±1 的两两正交向量。行数与 n 之比趋于 1，尚未保证能补齐为 n 行方阵。",
+        "source": "https://arxiv.org/abs/2612.12372",
+        "people": [
+          "Caden Young"
+        ],
+        "major": true
+      }
+    },
+    "littlewood-diophantine": {
+      "sources": [
+        {
+          "label": "Nikolay Moshchevitin · arXiv:2612.15829（预印本）",
+          "url": "https://arxiv.org/abs/2612.15829"
+        }
+      ],
+      "event": {
+        "date": "2026-12-09",
+        "kind": "进展",
+        "title": "带平移的非齐次版本出现反例",
+        "detail": "预印本构造了 1、α、β 在 ℚ 上线性无关的例子。选取平移量 η₁、η₂ 后，所有非零整数 q 对应的 |q|·‖qα−η₁‖·‖qβ−η₂‖ 有统一的正下界。原猜想要求两项平移均为零，这个反例不适用。",
+        "source": "https://arxiv.org/abs/2612.15829",
+        "people": [
+          "Nikolay Moshchevitin"
+        ],
+        "major": true
+      }
+    }
+  },
+  "edges": [
+    {
+      "from": "bombieri-lang",
+      "to": "serre-uniformity",
+      "type": "弱 Bombieri–Lang 猜想蕴含有理数域上的 Serre 一致性",
+      "date": "2026-12-08",
+      "source": "https://arxiv.org/abs/2612.13015"
+    }
+  ]
+}
