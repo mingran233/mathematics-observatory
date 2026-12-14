@@ -1338,3 +1338,13 @@ dialog input {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.pilot { margin-block: 1.25rem; overflow-wrap: anywhere; line-height: 1.65; }
+.pilot summary { cursor: pointer; padding: .55rem .2rem; font-weight: 600; }
+.pilot details, .pilot article { border-top: 1px solid #92867542; }
+.pilot article, .pilot li { padding-block: .7rem; }
+.pilot .archive-tabs,.pilot .filters { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: .8rem; }
+.pilot .archive-tabs a { white-space: normal; }
+.pilot-compare { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); }
+.pilot-inset,.pilot-compare { border-left: 3px solid #47766a; padding: .6rem 1rem; background: #47766a08; }
+.pilot-alert { color: #94472f; }
+.pilot :focus-visible { outline: 2px solid #147b70; outline-offset: 2px; }

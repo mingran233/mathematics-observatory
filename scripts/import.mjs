@@ -1,11 +1,13 @@
 import fs from "node:fs";
+import {pilotIndex} from "./pilot.mjs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 const read = (name) =>
   JSON.parse(
     fs.readFileSync(`data/${name}.json`, "utf8").replace(/^\uFEFF/, ""),
   );
-export function compile() {
+export function compile({pilot=process.env.MATH_PILOT!=="off",write=true}={}) {
+  const frozen=pilot?read('pilot-events'):[];
   const taxonomy = read("taxonomy");
   const rarity = read("rarity");
   const tiers = new Map();
@@ -95,6 +97,12 @@ export function compile() {
           !["ai", "joint", "human"].includes(e.lead)
         )
           throw Error("归属缺失 " + p.id);
+        const saved=frozen.find(x=>x.problemId===p.id&&x.source===e.source&&x.date===e.date);
+        if(saved){
+          if(p.events.filter(y=>y.date===e.date&&pinUrl(y.source,y.date)===e.source).length!==1)
+            throw Error("请显式消歧事件 "+saved.eventId);
+          e.id ??= saved.eventId;
+        }
         e.id ??=
           p.id +
           "-" +
@@ -147,6 +155,10 @@ export function compile() {
   };
   for (const item of db.coverage)
     item.sub = item.sub.replace("（合并入口）", "");
+  if(pilot) db.pilot=pilotIndex(db,catalog,read("pilot-cohort"),fs.readdirSync("data")
+    .filter(name=>/^pilot-(progress|reviews|update-[\w-]+)\.json$/.test(name))
+    .sort().map(name=>read(name.slice(0,-5))));
+  if(!write)return db;
   fs.mkdirSync("dist/assets", { recursive: true });
   fs.writeFileSync(
     "dist/assets/snapshot.js",

@@ -1,4 +1,5 @@
 import katex from "katex";
+import {research,recordTable} from "./research";
 import { at, endDate, modes, eventModels } from "./core";
 import { esc as h, link, a } from "./ui";
 export function detail(p: any, ctx: any) {
@@ -79,8 +80,10 @@ export function detail(p: any, ctx: any) {
     h(p.statement) +
     "</p>" +
     (formula ? '<div class="formula">' + formula + "</div>" : "") +
+    research(p,ctx) +
     (p.bounds
-      ? '<h2>矩阵乘法指数的上下界</h2><div id="bounds-chart"></div><p class="muted">横轴为已公开的记录。历史上界与下界按相邻记录连接。</p><div class="tablewrap"><table><tr><th>公开时间</th><th>下界</th><th>上界</th><th>模型与来源</th></tr>' +
+      ? '<h2>矩阵乘法指数的上下界</h2><div id="bounds-chart"></div><p class="muted">横轴为已公开的记录。历史上界与下界按相邻记录连接。</p>' +
+        (db.pilot ? recordTable(p,ctx) : '<div class="tablewrap"><table><tr><th>公开时间</th><th>下界</th><th>上界</th><th>模型与来源</th></tr>' +
         p.bounds
           .filter((b: any) => endDate(b.date) <= d)
           .map(
@@ -96,7 +99,7 @@ export function detail(p: any, ctx: any) {
               "</td></tr>",
           )
           .join("") +
-        "</table></div>"
+        "</table></div>")
       : "") +
     "<h2>演进时间线</h2>" +
     (ev.length

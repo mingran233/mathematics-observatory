@@ -1,0 +1,909 @@
+{
+  "progress": [
+    {
+      "problemId": "abc-integer",
+      "eventId": "abc-integer-2cc674c67d7c",
+      "evidenceId": "abc-integer-2cc674c67d7c-v1",
+      "targetId": "abc-integer",
+      "source": "https://arxiv.org/abs/2612.02284v1",
+      "publicDate": "2026-12-01",
+      "version": "2612.02284v1",
+      "locator": "摘要 · Pasten",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "弱化",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "设 R = rad(abc)。Pasten 的预印本给出 log log c ≪ (log R)/log log R。这个估计把双重对数的上界压到低于 log R 的阶，仍弱于 abc 所要求的幂次界。",
+      "scope": "双对数上界，未达到固定幂次",
+      "remaining": "还需对每个 ε 控制幂次"
+    },
+    {
+      "problemId": "abc-integer",
+      "eventId": "abc-integer-49986e45ae9f",
+      "evidenceId": "abc-integer-49986e45ae9f-v1",
+      "targetId": "abc-integer",
+      "source": "https://arxiv.org/abs/2612.15853v1",
+      "publicDate": "2026-12-09",
+      "version": "2612.15853v1",
+      "locator": "摘要 · Roulleau",
+      "kinds": [
+        "等价转化"
+      ],
+      "relation": "已证等价",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "预印本证明，只需考虑 x³ + y² = z² 中 x 为偶数的本原正整数解，对三元组 (x³, y², z²) 建立 abc 不等式即可推出一般情形。归约本身没有给出该不等式。",
+      "scope": "仅需处理偶数 x 的本原三元组",
+      "remaining": "限制族本身仍须证明",
+      "equivalence": "一般式限制即得特例，反向见摘要第一项归约"
+    },
+    {
+      "problemId": "abc-integer",
+      "eventId": "abc-integer-cd3deb29b3c6",
+      "evidenceId": "abc-integer-cd3deb29b3c6-v1",
+      "targetId": "abc-integer",
+      "source": "https://math.mit.edu/~drew/abc/",
+      "publicDate": "2026-12-12",
+      "version": "2026-12-12",
+      "locator": "ClassicalABC",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "对每个正 ε 存在所需乘子。ClassicalABC 通过独立检查。",
+      "scope": "互素正整数，常数依赖 ε",
+      "remaining": "不指定三层幂塔常数",
+      "sourceId": "oai-b4926e8bc217fc36",
+      "tex": "thm-fce0332d8cb77535d3de"
+    },
+    {
+      "problemId": "abc-rational",
+      "eventId": "abc-rational-7230f0f86b75",
+      "evidenceId": "abc-rational-7230f0f86b75-v1",
+      "targetId": "EffectiveABC",
+      "source": "https://math.mit.edu/~drew/abc/",
+      "publicDate": "2026-12-12",
+      "version": "2026-12-12",
+      "locator": "EffectiveABC · 仅相关界",
+      "kinds": [
+        "部分结论"
+      ],
+      "relation": "待判定",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "EffectiveABC 的相关界通过检查，尚未比对出指定乘子。",
+      "scope": "EffectiveABC 的乘子为 3^heightThreshold",
+      "remaining": "仍需推出指定的三层幂塔常数",
+      "sourceId": "oai-b4926e8bc217fc36"
+    },
+    {
+      "problemId": "abc-number-fields",
+      "eventId": "abc-number-fields-491612d1208c",
+      "evidenceId": "abc-number-fields-491612d1208c-v1",
+      "targetId": "SharpHigherABC",
+      "source": "https://math.mit.edu/~drew/abc/",
+      "publicDate": "2026-12-12",
+      "version": "2026-12-12",
+      "locator": "SharpHigherABC",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "辅助",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "SharpHigherABC 挑战通过检查。三项专门化给出数域界，见本题原事件。",
+      "scope": "核验对象是高维挑战。取三项、底域 ℚ 并控制相对分歧，得到本题数域界",
+      "remaining": "专门化是数学推论，未单列本站原式的核验",
+      "sourceId": "oai-b4926e8bc217fc36"
+    },
+    {
+      "problemId": "dedekind-erh",
+      "eventId": "dedekind-erh-8f1404fb9db5",
+      "evidenceId": "dedekind-erh-8f1404fb9db5-v1",
+      "targetId": "dedekind-erh",
+      "source": "https://math.mit.edu/~drew/erh/",
+      "publicDate": "2026-12-12",
+      "version": "2026-12-12",
+      "locator": "ExtendedRiemannHypothesis",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "ExtendedRiemannHypothesis 通过独立检查。对任意数域 K，开临界带内 ζ_K 的每个零点的实部均为 1/2。",
+      "scope": "任意数域，开临界带",
+      "remaining": "不涉及临界带外零点",
+      "sourceId": "oai-02ce9bfe60753f73",
+      "tex": "thm-c2aca689cb5bfc770a31"
+    },
+    {
+      "problemId": "rh",
+      "eventId": "rh-0b80a5911e50",
+      "evidenceId": "rh-0b80a5911e50-v1",
+      "targetId": "rh",
+      "source": "https://math.mit.edu/~drew/grh/",
+      "publicDate": "2026-11-20",
+      "version": "2026-11-20",
+      "locator": "RiemannHypothesis",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "Claude 与 Levent Alpöge 共同研究。Alpöge 提供数学构思并描述了模型在证明后段占主导的工作。Sutherland 的当日记录包括编译、全库内核回放以及对五个目标的独立比较。",
+      "scope": "限经典 ζ 零点",
+      "remaining": "不由此推断所有数域",
+      "chain": "grh-original"
+    },
+    {
+      "problemId": "rh",
+      "eventId": "rh-13acc96b6043",
+      "evidenceId": "rh-13acc96b6043-v1",
+      "targetId": "rh",
+      "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "publicDate": "2026-11-21",
+      "version": "2026-11-21",
+      "locator": "RiemannHypothesis",
+      "kinds": [
+        "核验"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "联合说明核对了库中结论与 Mathlib 的 RiemannHypothesis，含公理检查与独立比较。",
+      "scope": "经典 RH 目标的独立比对",
+      "remaining": "不改变原结论",
+      "math": false,
+      "chain": "grh-original"
+    },
+    {
+      "problemId": "rh",
+      "eventId": "rh-d26f3d432c0d",
+      "evidenceId": "rh-d26f3d432c0d-v1",
+      "targetId": "rh",
+      "source": "https://math.mit.edu/~drew/grh/",
+      "publicDate": "2026-11-25",
+      "version": "2026-11-25",
+      "locator": "RiemannHypothesis",
+      "kinds": [
+        "核验"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "对最初版本的挑战文件、导出证明和内核检查完成端到端复核。",
+      "scope": "经典 RH 目标的独立比对",
+      "remaining": "不改变原结论",
+      "math": false,
+      "chain": "grh-original"
+    },
+    {
+      "problemId": "rh",
+      "eventId": "rh-e2517d236919",
+      "evidenceId": "rh-e2517d236919-v1",
+      "targetId": "ExtendedRiemannHypothesis",
+      "source": "https://math.mit.edu/~drew/erh/",
+      "publicDate": "2026-12-12",
+      "version": "2026-12-12",
+      "locator": "ExtendedRiemannHypothesis · K=ℚ",
+      "kinds": [
+        "新方法"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "核验包含经典 RH。此前已有公开证明，本次只记录新方法。",
+      "scope": "取 K=ℚ 得到独立证明",
+      "remaining": "不改变首次归属",
+      "sourceId": "oai-02ce9bfe60753f73",
+      "tex": "thm-c2aca689cb5bfc770a31"
+    },
+    {
+      "problemId": "navier-stokes",
+      "eventId": "navier-stokes-766b83e3434c",
+      "evidenceId": "navier-stokes-766b83e3434c-v1",
+      "targetId": "navier-stokes",
+      "source": "https://openai.com/index/navier-stokes-solution/",
+      "publicDate": "2026-09-08",
+      "version": "2026-09-08",
+      "locator": "发布说明 · Lean formalized proof",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "OpenAI 内部模型于 9 月 5 日得到论证。GPT-6 Astra 参与形式化，9 月 6 日完成 Lean 验证，9 月 8 日首次公开。",
+      "scope": "三维、有外力、零初值",
+      "remaining": "不涵盖无外力问题"
+    },
+    {
+      "problemId": "unit-distance",
+      "eventId": "unit-distance-d8ddce63d50c",
+      "evidenceId": "unit-distance-d8ddce63d50c-v1",
+      "targetId": "unit-distance",
+      "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "publicDate": "2026-05-20",
+      "version": "2026-05-20",
+      "locator": "发布说明 · 外部数学家评论",
+      "kinds": [
+        "反例主张"
+      ],
+      "relation": "原命题",
+      "method": "独立数学核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "OpenAI 内部模型对无穷多个 n 构造至少 n^(1+δ) 个单位距离点对，δ 为固定正数。原论证由外部数学家核对，Will Sawin 的细化给出 δ=0.014。",
+      "scope": "无穷多个规模的平面构造",
+      "remaining": "不确定最大数的精确阶"
+    },
+    {
+      "problemId": "hopf-s6",
+      "eventId": "hopf-s6-40069326f2dc",
+      "evidenceId": "hopf-s6-40069326f2dc-v1",
+      "targetId": "hopf-s6",
+      "source": "https://alpo.ge/s6.pdf",
+      "publicDate": "2026-08-23",
+      "version": "2026-08-23",
+      "locator": "手稿摘要",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "Alpöge 公布与 Claude 得到的构造，使用以射影直线为底的复环面族及特殊纤维的补全。",
+      "scope": "标准拓扑，复维三",
+      "remaining": "需核对构造各步",
+      "chain": "hopf-construction"
+    },
+    {
+      "problemId": "hopf-s6",
+      "eventId": "hopf-s6-68b0832ed613",
+      "evidenceId": "hopf-s6-68b0832ed613-v1",
+      "targetId": "hopf-s6",
+      "source": "https://github.com/plby/HopfProblem",
+      "publicDate": "2026-08-27",
+      "version": "2026-08-27",
+      "locator": "README · Formalization",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "Boris Alexeev 发布与标准球面拓扑相容的复流形结构证明。模型与数学家共同构造，形式化另记 Alexeev。",
+      "scope": "标准拓扑相容，不指定光滑结构",
+      "remaining": "不等于嵌入构造",
+      "chain": "hopf-construction"
+    },
+    {
+      "problemId": "kakeya",
+      "eventId": "kakeya-0ea2245e62be",
+      "evidenceId": "kakeya-0ea2245e62be-v1",
+      "targetId": "kakeya",
+      "source": "https://arxiv.org/abs/2502.17655v1",
+      "publicDate": "2025-02-24",
+      "version": "2502.17655v1",
+      "locator": "摘要 · Wang–Zahl",
+      "kinds": [
+        "特例"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "王虹与 Joshua Zahl 证明三维欧氏挂谷集有满 Hausdorff 维数和满 Minkowski 维数。",
+      "scope": "仅三维",
+      "remaining": "尚需更高维"
+    },
+    {
+      "problemId": "kakeya",
+      "eventId": "kakeya-b5ae620ec412",
+      "evidenceId": "kakeya-b5ae620ec412-v1",
+      "targetId": "kakeya",
+      "source": "https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026",
+      "publicDate": "2026-10-06",
+      "version": "2026-10-06",
+      "locator": "四维主定理",
+      "kinds": [
+        "特例"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "OpenAI 首发手稿将四维情形闭合。",
+      "scope": "仅四维",
+      "remaining": "尚需五维及以上",
+      "sourceId": "oai-e420b714dc099bdf",
+      "tex": "thm-5c0135a4fa4ba5468b7c"
+    },
+    {
+      "problemId": "kakeya",
+      "eventId": "kakeya-dc563c3c33d2",
+      "evidenceId": "kakeya-dc563c3c33d2-v1",
+      "targetId": "kakeya",
+      "source": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/079.md",
+      "publicDate": "2026-10-26",
+      "version": "2026-10-26",
+      "locator": "079 · Kakeya",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "全维欧氏波方程局部光滑估计推出结论。形式化范围明确列出每个维数及不需要可测性的版本。",
+      "scope": "所有 n≥2，不要求可测",
+      "remaining": "不等同极大算子估计",
+      "sourceId": "oai-d1a6ed500014bf5f"
+    },
+    {
+      "problemId": "bsd",
+      "eventId": "bsd-26fc6fd13647",
+      "evidenceId": "bsd-26fc6fd13647-v1",
+      "targetId": "low-selmer",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md#family-002",
+      "publicDate": "2026-10-06",
+      "version": "2026-10-06",
+      "locator": "thm:main",
+      "kinds": [
+        "特例",
+        "完整证明主张"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "针对有理数域上的椭圆曲线，并假设存在素数 q 使 q 主 Selmer 群余秩为 0 或 1。手稿给出该范围的完整首项公式。一般 BSD 命题没有据此结案。",
+      "scope": "存在 q 使 Selmer 余秩至多 1",
+      "remaining": "须去掉低余秩假设",
+      "sourceId": "oai-87762d0d88d93eef",
+      "tex": "thm-23750c2cf5870b12a11f"
+    },
+    {
+      "problemId": "bsd",
+      "eventId": "bsd-26fc6fd13647",
+      "evidenceId": "bsd-revision",
+      "targetId": "low-selmer",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md#family-002",
+      "publicDate": "2026-10-07",
+      "version": "2026-10-07",
+      "locator": "thm:main",
+      "kinds": [
+        "特例",
+        "完整证明主张"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "修订",
+      "summary": "更新引用，低余秩条件与主结论未变。",
+      "scope": "存在 q 使 Selmer 余秩至多 1",
+      "remaining": "须去掉低余秩假设",
+      "sourceId": "oai-87762d0d88d93eef",
+      "tex": "thm-23750c2cf5870b12a11f",
+      "priorId": "bsd-26fc6fd13647-v1",
+      "mathDate": "2026-10-06"
+    },
+    {
+      "problemId": "hodge",
+      "eventId": "hodge-33bde0e36f7b",
+      "evidenceId": "hodge-33bde0e36f7b-v1",
+      "targetId": "split-weil",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Algebraicity-of-Weil-classes-on-split-abelian-eightfolds-September-18-2026/paper.pdf",
+      "publicDate": "2026-10-06",
+      "version": "2026-10-06",
+      "locator": "Weil 类主定理",
+      "kinds": [
+        "特例"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "作者主张此范围的 Weil 类具有代数性。",
+      "scope": "分裂 Weil 型八维簇",
+      "remaining": "未涉及一般有理 Hodge 类",
+      "sourceId": "oai-09389d89805dbdb6",
+      "tex": "thm-875456f8d0ff48c6d5bf"
+    },
+    {
+      "problemId": "hodge",
+      "eventId": "hodge-33bde0e36f7b",
+      "evidenceId": "weil-withdraw",
+      "targetId": "split-weil",
+      "source": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/history.md",
+      "publicDate": "2026-10-07",
+      "version": "2026-10-07",
+      "locator": "Weil 类主定理",
+      "kinds": [
+        "特例"
+      ],
+      "relation": "特例",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "撤回",
+      "summary": "原稿的稳定化迹消去论证有符号错误，另两稿依赖该步骤。作者撤回页标注 10 月 6 日；本条按版本日志公开更新日 10 月 7 日回放。",
+      "scope": "分裂 Weil 型八维簇",
+      "remaining": "未涉及一般有理 Hodge 类",
+      "sourceId": "oai-09389d89805dbdb6",
+      "priorId": "hodge-33bde0e36f7b-v1",
+      "math": false
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-36132dfe1e58",
+      "evidenceId": "omega-36132dfe1e58-v1",
+      "targetId": "omega",
+      "source": "https://doi.org/10.1007/BF02165411",
+      "publicDate": "1969",
+      "version": "1969",
+      "locator": "Strassen 的七次乘法",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "七次乘法递归给出 ω ≤ log₂7。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-b7ec8569bbb8",
+      "evidenceId": "omega-b7ec8569bbb8-v1",
+      "targetId": "omega",
+      "source": "https://doi.org/10.1145/28395.28396",
+      "publicDate": "1987",
+      "version": "1987",
+      "locator": "Coppersmith–Winograd 的算术级数构造",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "复数域上的算术运算指数得到上界 2.376。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-a7c816235557",
+      "evidenceId": "omega-a7c816235557-v1",
+      "targetId": "omega",
+      "source": "https://arxiv.org/abs/1401.7714v1",
+      "publicDate": "2014",
+      "version": "1401.7714v1",
+      "locator": "Le Gall 的张量幂方法",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "复数域上的算术运算指数得到上界 2.3728639。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-c3e0d1d12ac6",
+      "evidenceId": "omega-c3e0d1d12ac6-v1",
+      "targetId": "omega",
+      "source": "https://arxiv.org/abs/2010.05846v1",
+      "publicDate": "2020",
+      "version": "2010.05846v1",
+      "locator": "Alman 与 Vassilevska Williams 精化激光方法",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "复数域上的算术运算指数得到上界 2.37286。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-0f36f41047c2",
+      "evidenceId": "omega-0f36f41047c2-v1",
+      "targetId": "omega",
+      "source": "https://arxiv.org/abs/2210.10173v1",
+      "publicDate": "2022",
+      "version": "2210.10173v1",
+      "locator": "Duan、Wu 与 Zhou 的非对称哈希方法",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "复数域上的算术运算指数得到上界 2.37188。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-ca4b7df0241d",
+      "evidenceId": "omega-ca4b7df0241d-v1",
+      "targetId": "omega",
+      "source": "https://arxiv.org/abs/2404.16349v1",
+      "publicDate": "2024-04-25",
+      "version": "2404.16349v1",
+      "locator": "Alman 等，严格上界",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "对复数域算术运算的上界降至 2.371339。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-9719eb579890",
+      "evidenceId": "omega-9719eb579890-v1",
+      "targetId": "omega",
+      "source": "https://arxiv.org/abs/2608.16884v1",
+      "publicDate": "2026-08-17",
+      "version": "2608.16884v1",
+      "locator": "Dupont 等与 AlphaEvolve，严格上界",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "作者手稿",
+      "verdict": "待定",
+      "action": "发布",
+      "summary": "对复数域算术运算的上界降至 2.371177。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-2fa704545db3",
+      "evidenceId": "omega-2fa704545db3-v1",
+      "targetId": "omega",
+      "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/107.md",
+      "publicDate": "2026-10-06",
+      "version": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+      "locator": "首发证明复数域上界",
+      "kinds": [
+        "界限改进"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "复数域上得到 ω ≤ 9/4。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "上下界尚未重合"
+    },
+    {
+      "problemId": "omega",
+      "eventId": "omega-ad23d18147bf",
+      "evidenceId": "omega-ad23d18147bf-v1",
+      "targetId": "omega",
+      "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+      "publicDate": "2026-11-24",
+      "version": "2026-11-24",
+      "locator": "所有域的上下界相合",
+      "kinds": [
+        "完整证明主张"
+      ],
+      "relation": "原命题",
+      "method": "形式化核验",
+      "verdict": "通过",
+      "action": "发布",
+      "summary": "全域算术电路中精确指数为 9/4。Lean 的已证内容含允许除法不改变方阵指数；逐个 n 的非标量门数常数项更强结论仅见文稿。",
+      "scope": "统一比较复数域方阵的形式算术指数",
+      "remaining": "逐规模门数不在此列",
+      "sourceId": "oai-5acdb82bf71d19d0",
+      "tex": "thm-d994e35284b6c580fca1"
+    }
+  ],
+  "records": [
+    {
+      "evidenceId": "omega-36132dfe1e58-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-36132dfe1e58-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.807354922057604,
+      "expression": "≤ log₂7"
+    },
+    {
+      "evidenceId": "omega-b7ec8569bbb8-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-b7ec8569bbb8-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.376,
+      "expression": "≤ 2.376"
+    },
+    {
+      "evidenceId": "omega-a7c816235557-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-a7c816235557-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.3728639,
+      "expression": "< 2.3728639"
+    },
+    {
+      "evidenceId": "omega-c3e0d1d12ac6-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-c3e0d1d12ac6-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.37286,
+      "expression": "< 2.37286"
+    },
+    {
+      "evidenceId": "omega-0f36f41047c2-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-0f36f41047c2-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.37188,
+      "expression": "< 2.37188"
+    },
+    {
+      "evidenceId": "omega-ca4b7df0241d-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-ca4b7df0241d-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.371339,
+      "expression": "< 2.371339"
+    },
+    {
+      "evidenceId": "omega-9719eb579890-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-9719eb579890-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.371177,
+      "expression": "< 2.371177"
+    },
+    {
+      "evidenceId": "omega-2fa704545db3-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2,
+      "expression": "≥ 2"
+    },
+    {
+      "evidenceId": "omega-2fa704545db3-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.25,
+      "expression": "≤ 9/4"
+    },
+    {
+      "evidenceId": "omega-ad23d18147bf-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "lower",
+      "value": 2.25,
+      "expression": "≥ 9/4"
+    },
+    {
+      "evidenceId": "omega-ad23d18147bf-v1",
+      "metric": "ω",
+      "domain": "ℂ",
+      "definition": "方阵形式算术指数",
+      "side": "upper",
+      "value": 2.25,
+      "expression": "≤ 9/4"
+    }
+  ],
+  "members": [
+    {
+      "problemId": "bsd",
+      "collection": "经典难题",
+      "reason": "Clay 千年问题中的独立命题",
+      "source": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "hodge",
+      "collection": "经典难题",
+      "reason": "Clay 千年问题中的独立命题",
+      "source": "https://www.claymath.org/millennium/hodge-conjecture/",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "rh",
+      "collection": "经典难题",
+      "reason": "Clay 千年问题中的独立命题",
+      "source": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "navier-stokes",
+      "collection": "经典难题",
+      "reason": "Clay 陈述 C 和 D",
+      "source": "https://www.claymath.org/millennium/navier-stokes-equation/",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "navier-stokes",
+      "collection": "AI 成果",
+      "reason": "内部模型构造有外力爆破解",
+      "source": "https://openai.com/index/navier-stokes-solution/",
+      "role": "首解",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "unit-distance",
+      "collection": "AI 成果",
+      "reason": "内部模型给出超线性幂次反例",
+      "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "role": "首解",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "hopf-s6",
+      "collection": "AI 成果",
+      "reason": "Claude 参与环面纤维化构造",
+      "source": "https://alpo.ge/s6.pdf",
+      "role": "协作",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "kakeya",
+      "collection": "AI 成果",
+      "reason": "局部光滑估计推出全维结论",
+      "source": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/079.md",
+      "role": "推进",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "omega",
+      "collection": "AI 成果",
+      "reason": "AlphaEvolve 改进指数上界",
+      "source": "https://arxiv.org/abs/2608.16884",
+      "role": "推进",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "kakeya",
+      "collection": "现代前沿",
+      "reason": "维数猜想中的三维满维问题",
+      "source": "https://arxiv.org/abs/2502.17655",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "omega",
+      "collection": "现代前沿",
+      "reason": "以改进方阵乘法上界刻画运算复杂度",
+      "source": "https://arxiv.org/abs/2608.16884",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "abc-integer",
+      "collection": "现代前沿",
+      "reason": "把整数根基不等式归约到指定本原族",
+      "source": "https://arxiv.org/abs/2612.15853",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "problemId": "navier-stokes",
+      "collection": "现代前沿",
+      "reason": "有外力情形的有限时奇性检验光滑性",
+      "source": "https://openai.com/index/navier-stokes-solution/",
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "exceptions": [
+    {
+      "sourceId": "oai-b4926e8bc217fc36",
+      "publicDate": "2026-12-12",
+      "source": "https://math.mit.edu/~drew/abc/",
+      "locator": "MinimalFourTermException",
+      "summary": "四项例外集两项 Comparator 比对失败，另八项通过。单独复核，不归给三道 abc 题。"
+    }
+  ]
+}

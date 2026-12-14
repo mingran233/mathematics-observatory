@@ -1,0 +1,431 @@
+{
+  "reviews": [
+    {
+      "reviewId": "oai-a19e586401b71799-0",
+      "sourceId": "oai-a19e586401b71799",
+      "version": "2026-10-06",
+      "targetId": "thm-8886c38914ce83effbd7",
+      "selection": "同组线索 006",
+      "decision": "待核验",
+      "reason": "平均解析秩不是逐曲线的 BSD 公式，需对照 Goldfeld 的密度目标和修订版",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-5cd98fd1180dd3f2-0",
+      "sourceId": "oai-5cd98fd1180dd3f2",
+      "version": "2026-10-06",
+      "targetId": "thm-48f4a56a337645a235f4",
+      "selection": "同组线索 079",
+      "decision": "待核验",
+      "reason": "三维波方程的 L³ 估计与挂谷维数不同，需找到推论对应的维数与损失",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-e36d9f76e8e47d7e-0",
+      "sourceId": "oai-e36d9f76e8e47d7e",
+      "version": "2026-10-06",
+      "targetId": "thm-67aabc2b73eb978defee",
+      "selection": "同组线索 087",
+      "decision": "待核验",
+      "reason": "对称极积的 Gromov 宽度为 4，需核验到 Mahler 体积积的蕴含方向",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-e089cf466df99e43-0",
+      "sourceId": "oai-e089cf466df99e43",
+      "version": "2026-10-06",
+      "targetId": "thm-7bd91c0d1d551361c78a",
+      "selection": "同组线索 089",
+      "decision": "待核验",
+      "reason": "树分解袋大小有界不等于平面性，需核对畸变常数对袋大小的依赖",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-70d1d5e8de2b6c76-0",
+      "sourceId": "oai-70d1d5e8de2b6c76",
+      "version": "2026-10-06",
+      "targetId": "thm-36de93ecffb6f1909cff",
+      "selection": "同组线索 092",
+      "decision": "待核验",
+      "reason": "单格平移给出覆盖上界，本站另需最坏凸体的下界，需核对是否只补上界进展",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-2bbf22c9516fe8b1-0",
+      "sourceId": "oai-2bbf22c9516fe8b1",
+      "version": "2026-10-06",
+      "targetId": "thm-28bce339ebd1e34cf5ae",
+      "selection": "同组线索 102",
+      "decision": "待核验",
+      "reason": "Max-Cut 的近似阈值不直接等于唯一游戏猜想，需复核归约方向",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-2b841125eaeb62a3-0",
+      "sourceId": "oai-2b841125eaeb62a3",
+      "version": "2026-10-06",
+      "targetId": "thm-d514b023ea7518ecbe09",
+      "selection": "同组线索 102",
+      "decision": "待核验",
+      "reason": "Min-UnCut 的常数困难性需核查间隙参数与唯一游戏的关系",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-9974465726aa7e9a-0",
+      "sourceId": "oai-9974465726aa7e9a",
+      "version": "2026-10-06",
+      "targetId": "thm-5142bafa7acf04c097c8",
+      "selection": "同组线索 102",
+      "decision": "待核验",
+      "reason": "有向反馈点集的常数近似困难性需核对与同组归约的独立性",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-ed950d687992db36-0",
+      "sourceId": "oai-ed950d687992db36",
+      "version": "2026-10-06",
+      "targetId": "thm-23f7c47ab7b9348fd5ca",
+      "selection": "同组线索 110",
+      "decision": "待核验",
+      "reason": "有限有理度量上的计算成本与竞争比是不同目标，需核对随机模型",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-4d92b5e067a2099e-0",
+      "sourceId": "oai-4d92b5e067a2099e",
+      "version": "2026-10-06",
+      "targetId": "thm-f67b2221aba0355d575d",
+      "selection": "同组线索 115",
+      "decision": "待核验",
+      "reason": "任意边际的精确采样与有界边际的计数近似不同，需核对复杂度与采样归约",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-46c0a6864eb9a545-0",
+      "sourceId": "oai-46c0a6864eb9a545",
+      "version": "2026-10-06",
+      "targetId": "thm-06be339756fa53d3e719",
+      "selection": "低样本方向 · 代数 K 理论",
+      "decision": "待核验",
+      "reason": "模 ℓ 的 Milnor K 理论重建需核对特征限制与函数域同构的歧义",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-ee6e9e8a23b11c0c-0",
+      "sourceId": "oai-ee6e9e8a23b11c0c",
+      "version": "2026-10-06",
+      "targetId": "thm-ea91fce25647c8417ddd",
+      "selection": "低样本方向 · 代数 K 理论",
+      "decision": "待核验",
+      "reason": "特征 p 下模 p 重建需对照同组异特征版本的超越次数条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-a07e672bdc181f0a-0",
+      "sourceId": "oai-a07e672bdc181f0a",
+      "version": "2026-10-06",
+      "targetId": "thm-6d731cf94ebea7536c5f",
+      "selection": "低样本方向 · 格论与泛代数",
+      "decision": "待核验",
+      "reason": "需核对有限非空代数与有限签名的量词，区分本站其他有限格命题",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-a07e672bdc181f0a-1",
+      "sourceId": "oai-a07e672bdc181f0a",
+      "version": "2026-10-06",
+      "targetId": "thm-4677440114703d64f335",
+      "selection": "低样本方向 · 格论与泛代数",
+      "decision": "待核验",
+      "reason": "有限群子群区间表示需复核与同余格版本的等价依据，再决定是否合并",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-4f0e421e46661bd6-0",
+      "sourceId": "oai-4f0e421e46661bd6",
+      "version": "2026-10-06",
+      "targetId": "thm-21927af771349c5fa77f",
+      "selection": "低样本方向 · 广义相对论与引力",
+      "decision": "待核验",
+      "reason": "需核对极小前沿的正则性和维数范围后再与 Penrose 其他版本合并",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-f6e4ceba9c6b0235-0",
+      "sourceId": "oai-f6e4ceba9c6b0235",
+      "version": "2026-10-06",
+      "targetId": "thm-4d5082190d6df08d38b9",
+      "selection": "低样本方向 · 广义相对论与引力",
+      "decision": "待核验",
+      "reason": "需逐项核对 CKS 外部区域和 Bondi 质量条件，不能直接套用黎曼版本",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-be54ef4dd100f2d5-0",
+      "sourceId": "oai-be54ef4dd100f2d5",
+      "version": "2026-10-06",
+      "targetId": "thm-60445a3fb5d3dc999d22",
+      "selection": "低样本方向 · 量子场论与规范理论",
+      "decision": "待核验",
+      "reason": "需展开框架假设中的有限标度支撑，核查与通常共形不变性的差距",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-1426c651f38926cf-0",
+      "sourceId": "oai-1426c651f38926cf",
+      "version": "2026-10-06",
+      "targetId": "thm-33824a088b7f288338a1",
+      "selection": "低样本方向 · 微分与黎曼几何",
+      "decision": "待核验",
+      "reason": "标准光滑球上的素闭测地线需核对像互异与迭代排除条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-888b2b3e449a6777-0",
+      "sourceId": "oai-888b2b3e449a6777",
+      "version": "2026-10-06",
+      "targetId": "thm-d1f94686d6d3afe761b9",
+      "selection": "低样本方向 · 随机分析与随机方程",
+      "decision": "待核验",
+      "reason": "弦 SLE 的确定性量规存在性需与显式量规的参数区间比对",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-8d9aa50b90853a17-0",
+      "sourceId": "oai-8d9aa50b90853a17",
+      "version": "2026-10-06",
+      "targetId": "thm-06416520bd173a3c1209",
+      "selection": "低样本方向 · 随机分析与随机方程",
+      "decision": "待核验",
+      "reason": "需核对显式量规在紧子弧上的几乎必然量词和存在性论文是否相同",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-652310b6d5dd1db6-0",
+      "sourceId": "oai-652310b6d5dd1db6",
+      "version": "2026-10-06",
+      "targetId": "thm-de8752638cebe1c7d547",
+      "selection": "低样本方向 · 博弈与社会选择",
+      "decision": "待核验",
+      "reason": "均值收益博弈的非负值判定需区分精确值计算与编码长度",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-0e4cf36ddbaf8386-0",
+      "sourceId": "oai-0e4cf36ddbaf8386",
+      "version": "2026-10-06",
+      "targetId": "thm-125dddc5c71998089151",
+      "selection": "等距抽样 1",
+      "decision": "待核验",
+      "reason": "随机恢复的近似保证需对照输入度量与运行时间对精度的依赖",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-0e4cf36ddbaf8386-1",
+      "sourceId": "oai-0e4cf36ddbaf8386",
+      "version": "2026-10-06",
+      "targetId": "thm-19d0538d9dd6bafd770a",
+      "selection": "等距抽样 1",
+      "decision": "待核验",
+      "reason": "正整数距离多项式有界，且坏中心数至多对数阶，需核对这些条件能否从一般恢复问题导出",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-2a3d3abc508c44d4-0",
+      "sourceId": "oai-2a3d3abc508c44d4",
+      "version": "2026-10-06",
+      "targetId": "thm-391510563f9a3a35e5c5",
+      "selection": "等距抽样 2",
+      "decision": "仅目录",
+      "reason": "临界蜂窝格条带穿越权重为 N 的负四分之一次方量级。只估计条带质量，未给出本站方格自避行走的曲线分布收敛，本轮按辅助估计保留目录",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-43706803f1a7cb60-0",
+      "sourceId": "oai-43706803f1a7cb60",
+      "version": "2026-10-06",
+      "targetId": "thm-826fa68a83a18aae649a",
+      "selection": "等距抽样 3",
+      "decision": "待核验",
+      "reason": "四次全实域的环面包需核对本原性与序的判别式增长条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-5924d5288e185d41-0",
+      "sourceId": "oai-5924d5288e185d41",
+      "version": "2026-10-06",
+      "targetId": "thm-94d344436cc1d4098ea9",
+      "selection": "等距抽样 4",
+      "decision": "待核验",
+      "reason": "二维 O(n) 在 n≥3 的指数衰减需核对温度及边界条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-757f079c1754f9d9-0",
+      "sourceId": "oai-757f079c1754f9d9",
+      "version": "2026-10-06",
+      "targetId": "thm-54710c665978935e8e0c",
+      "selection": "等距抽样 5",
+      "decision": "待核验",
+      "reason": "复配边压缩需补齐 CW 对与复合映射的零伦条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-919717d765521c1e-0",
+      "sourceId": "oai-919717d765521c1e",
+      "version": "2026-10-06",
+      "targetId": "thm-180cbf55a856495bb7e7",
+      "selection": "等距抽样 6",
+      "decision": "待核验",
+      "reason": "Littlewood 多项式的模上下界需核对系数、圆周范围与同时性",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-ab42d10c79d0bbcf-0",
+      "sourceId": "oai-ab42d10c79d0bbcf",
+      "version": "2026-10-06",
+      "targetId": "thm-1e13375bda39f7008a0c",
+      "selection": "等距抽样 7",
+      "decision": "待核验",
+      "reason": "需核对 Snaky 棋盘、合法策略与 21 步是上界还是最优值",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-c2bfcf16b5ea252a-0",
+      "sourceId": "oai-c2bfcf16b5ea252a",
+      "version": "2026-10-06",
+      "targetId": "thm-27f3475f6253106acd93",
+      "selection": "等距抽样 8",
+      "decision": "待核验",
+      "reason": "需核查闭四维流形上变形路径保持的结构及其终点条件",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-da393860dc119939-0",
+      "sourceId": "oai-da393860dc119939",
+      "version": "2026-10-06",
+      "targetId": "thm-8281dd5c8756bc16228d",
+      "selection": "等距抽样 9",
+      "decision": "待核验",
+      "reason": "需核对伴随数值定理的外部区域假设与等号刚性是否独立",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "reviewId": "oai-f24f8471ec1cb470-0",
+      "sourceId": "oai-f24f8471ec1cb470",
+      "version": "2026-10-06",
+      "targetId": "thm-32251747e9e14e000ce7",
+      "selection": "等距抽样 10",
+      "decision": "待核验",
+      "reason": "稀薄硬球气体的动量分布需逐项核对密度极限与测试函数量词",
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "independent": [
+    {
+      "targetId": "clay-bsd",
+      "statement": "对每条有理数域上的椭圆曲线 E，E(ℚ) 的秩等于 L(E,s) 在 s=1 的零点阶数。精细版另要求首个非零系数的算术公式。",
+      "source": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+      "locator": "Clay 千年问题 · bsd",
+      "decision": "关联已有问题",
+      "linked": "bsd",
+      "reason": "按本站主命题拆分，仅计此行所列目标",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "clay-hodge",
+      "statement": "在光滑复射影簇上，每个次数 2p、Hodge 类型为 (p,p) 的有理上同调类，是否是余维 p 的代数轮换类的有理线性组合？",
+      "source": "https://www.claymath.org/millennium/hodge-conjecture/",
+      "locator": "Clay 千年问题 · hodge",
+      "decision": "关联已有问题",
+      "linked": "hodge",
+      "reason": "按本站主命题拆分，仅计此行所列目标",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "clay-p-np",
+      "statement": "在确定型与非确定型图灵机模型中，以输入长度计时，判定语言类 P 是否等于 NP？",
+      "source": "https://www.claymath.org/millennium/p-vs-np/",
+      "locator": "Clay 千年问题 · p-np",
+      "decision": "关联已有问题",
+      "linked": "p-np",
+      "reason": "按本站主命题拆分，仅计此行所列目标",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "clay-rh",
+      "statement": "黎曼 ζ 函数在临界带 0 < Re(s) < 1 中的每个零点都满足 Re(s)=1/2。",
+      "source": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "locator": "Clay 千年问题 · rh",
+      "decision": "关联已有问题",
+      "linked": "rh",
+      "reason": "按本站主命题拆分，仅计此行所列目标",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "clay-yang-mills",
+      "statement": "对任一紧单李群 G，在 ℝ⁴ 上构造非平凡量子 Yang–Mills 理论，满足指定公理并具有严格正的质量间隙 Δ。",
+      "source": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+      "locator": "Clay 千年问题 · yang-mills",
+      "decision": "关联已有问题",
+      "linked": "yang-mills",
+      "reason": "按本站主命题拆分，仅计此行所列目标",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "plane-A",
+      "statement": "每个 n 阶平面图是否含至少 n/2 个顶点的诱导森林？",
+      "reason": "诱导无环性给出独立集下界，区别于四色着色",
+      "source": "https://arxiv.org/pdf/2506.10471v4",
+      "locator": "Conjecture A",
+      "decision": "候选新题",
+      "candidateId": "candidate-plane-A",
+      "sub": "图论",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "plane-G",
+      "statement": "每个 n 阶平面图是否含至少 2n/3 个顶点的诱导外平面子图？",
+      "reason": "允许重嵌入，区别于固定嵌入的外面条件",
+      "source": "https://arxiv.org/pdf/2506.10471v4",
+      "locator": "Conjecture G",
+      "decision": "候选新题",
+      "candidateId": "candidate-plane-G",
+      "sub": "图论",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "plane-3",
+      "statement": "每个 n 阶平面图是否含至少 2n/3 个顶点且无 K₄ 子式的诱导子图？",
+      "reason": "以树宽约束替代外平面性，区别于 Hadwiger 的着色目标",
+      "source": "https://arxiv.org/pdf/2506.10471v4",
+      "locator": "Conjecture 3",
+      "decision": "候选新题",
+      "candidateId": "candidate-plane-3",
+      "sub": "图论",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "plane-I",
+      "statement": "每个充分大的 n 阶平面三角剖分是否有至多 n/4 个顶点的支配集？",
+      "reason": "支配数与着色数不同，需保留充分大的限定",
+      "source": "https://arxiv.org/pdf/2506.10471v4",
+      "locator": "Conjecture I",
+      "decision": "候选新题",
+      "candidateId": "candidate-plane-I",
+      "sub": "图论",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "targetId": "plane-19",
+      "statement": "固定平面嵌入的 n 阶图是否总有至少 2n/3 个顶点的诱导子图在继承嵌入中全部顶点位于外面？",
+      "reason": "原文给出反例，需复核第 8 节构造及与可重嵌入版本的区分",
+      "source": "https://arxiv.org/pdf/2506.10471v4",
+      "locator": "§1.3 / Remark 19",
+      "decision": "候选新题",
+      "candidateId": "candidate-plane-19",
+      "sub": "图论",
+      "reviewedAt": "2026-12-14"
+    }
+  ]
+}
