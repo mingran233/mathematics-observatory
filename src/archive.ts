@@ -1,3 +1,4 @@
+import {coverage} from "./coverage";
 import { esc as h, a, link, loadScript } from "./ui";
 import { norm, endDate, at, modes } from "./core";
 const tabs = [
@@ -132,6 +133,7 @@ export function archive(ctx: any) {
   }
   if (t === "coverage")
     body =
+      (db.pilot ? '<section class="pilot">'+coverage(ctx)+'</section><h3>分类与资料出处</h3>' : '') +
       '<p class="muted">按主领域统计本站收录。展开板块可核对细分方向、MSC2020 分类、资料和缺口。</p>' +
       db.taxonomy
         .map(

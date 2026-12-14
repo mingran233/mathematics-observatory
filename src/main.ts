@@ -1,3 +1,5 @@
+import {controls,eventCount,boundSeries} from "./research";
+import {matches} from "./pilot";
 import * as echarts from "echarts/core";
 import { TreemapChart, LineChart } from "echarts/charts";
 import {
@@ -590,7 +592,7 @@ function home() {
   );
 }
 function listBlock(pool: Problem[]) {
-  return pool.length
+  return eventCount(pool,{db,d,params})+(pool.length
     ? '<div class="problems">' +
         pool
           .map((p) => {
@@ -615,7 +617,7 @@ function listBlock(pool: Problem[]) {
           })
           .join("") +
         "</div>"
-    : empty("此日期和筛选条件下尚无收录。");
+    : empty("此日期和筛选条件下尚无收录。"));
 }
 function poolForList() {
   return ps.filter(
@@ -624,7 +626,7 @@ function poolForList() {
       (!sub || p.sub === sub) &&
       (!param("lead") || at(p, d).lead === param("lead")) &&
       (!param("rarity") || p.rarity === param("rarity")) &&
-      match(p, param("q")),
+      match(p, param("q")) && (!db.pilot || matches(p,db.pilot,d,params)),
   );
 }
 function listPage() {
@@ -665,7 +667,7 @@ function listPage() {
       '<option value="'+id+'"'+selected(id,param("rarity"))+'>'+h(tier.name)+'级</option>').join("") +
     '</select></label><label>搜索 <input id="list-q" type="search" value="' +
     h(param("q")) +
-    '" placeholder="名称、别名或方向"></label></div><div id="list-body">' +
+    '" placeholder="名称、别名或方向"></label></div>'+controls({params,parts,db})+'<div id="list-body">' +
     listBlock(pool) +
     "</div></div>"
   );
@@ -755,7 +757,12 @@ function graphPage() {
 function chartBounds(p: any) {
   const el = document.getElementById("bounds-chart");
   if (!el) return;
-  const b = p.bounds.filter((r: any) => endDate(r.date) <= d);
+  const groups = boundSeries(p, { db, d });
+  const b = db.pilot
+    ? [...new Set(groups.flat().map(x => x.e.publicDate))]
+        .sort((a,b) => endDate(a).localeCompare(endDate(b)))
+        .map(date => ({date}))
+    : p.bounds.filter((r: any) => endDate(r.date) <= d);
   if (!b.length) {
     el.innerHTML = empty("该日期尚无收录的界。");
     return;
@@ -772,7 +779,12 @@ function chartBounds(p: any) {
       data: b.map((r: any) => r.date),
     },
     yAxis: { type: "value", scale: true },
-    series: [
+    series: db.pilot ? groups.map(group => ({
+      name: group[0].side === "upper" ? "上界" : "下界",
+      itemStyle: {color: group[0].side === "upper" ? "#b45d3b" : "#485c66"},
+      type: "line", step: "end", connectNulls: true,
+      data: b.map((r:any) => group.find(x => x.e.publicDate === r.date)?.value ?? null)
+    })) : [
       ["上界", "upper", "#b45d3b"],
       ["下界", "lower", "#485c66"],
     ].map(([name, k, color]) => ({

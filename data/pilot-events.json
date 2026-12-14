@@ -1,0 +1,198 @@
+[
+  {
+    "problemId": "rh",
+    "eventId": "rh-0b80a5911e50",
+    "source": "https://math.mit.edu/~drew/grh/",
+    "date": "2026-11-20",
+    "ordinal": 0
+  },
+  {
+    "problemId": "rh",
+    "eventId": "rh-13acc96b6043",
+    "source": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "date": "2026-11-21",
+    "ordinal": 0
+  },
+  {
+    "problemId": "rh",
+    "eventId": "rh-d26f3d432c0d",
+    "source": "https://math.mit.edu/~drew/grh/",
+    "date": "2026-11-25",
+    "ordinal": 0
+  },
+  {
+    "problemId": "rh",
+    "eventId": "rh-e2517d236919",
+    "source": "https://math.mit.edu/~drew/erh/",
+    "date": "2026-12-12",
+    "ordinal": 0
+  },
+  {
+    "problemId": "hopf-s6",
+    "eventId": "hopf-s6-40069326f2dc",
+    "source": "https://alpo.ge/s6.pdf",
+    "date": "2026-08-23",
+    "ordinal": 0
+  },
+  {
+    "problemId": "hopf-s6",
+    "eventId": "hopf-s6-68b0832ed613",
+    "source": "https://github.com/plby/HopfProblem",
+    "date": "2026-08-27",
+    "ordinal": 0
+  },
+  {
+    "problemId": "navier-stokes",
+    "eventId": "navier-stokes-766b83e3434c",
+    "source": "https://openai.com/index/navier-stokes-solution/",
+    "date": "2026-09-08",
+    "ordinal": 0
+  },
+  {
+    "problemId": "unit-distance",
+    "eventId": "unit-distance-d8ddce63d50c",
+    "source": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+    "date": "2026-05-20",
+    "ordinal": 0
+  },
+  {
+    "problemId": "kakeya",
+    "eventId": "kakeya-0ea2245e62be",
+    "source": "https://arxiv.org/abs/2502.17655",
+    "date": "2025-02-24",
+    "ordinal": 0
+  },
+  {
+    "problemId": "kakeya",
+    "eventId": "kakeya-b5ae620ec412",
+    "source": "https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026",
+    "date": "2026-10-06",
+    "ordinal": 0
+  },
+  {
+    "problemId": "kakeya",
+    "eventId": "kakeya-dc563c3c33d2",
+    "source": "https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/079.md",
+    "date": "2026-10-26",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-36132dfe1e58",
+    "source": "https://doi.org/10.1007/BF02165411",
+    "date": "1969",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-b7ec8569bbb8",
+    "source": "https://doi.org/10.1145/28395.28396",
+    "date": "1987",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-a7c816235557",
+    "source": "https://arxiv.org/abs/1401.7714",
+    "date": "2014",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-c3e0d1d12ac6",
+    "source": "https://arxiv.org/abs/2010.05846",
+    "date": "2020",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-0f36f41047c2",
+    "source": "https://arxiv.org/abs/2210.10173v1",
+    "date": "2022",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-ca4b7df0241d",
+    "source": "https://arxiv.org/abs/2404.16349v1",
+    "date": "2024-04-25",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-9719eb579890",
+    "source": "https://arxiv.org/abs/2608.16884",
+    "date": "2026-08-17",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-2fa704545db3",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/107.md",
+    "date": "2026-10-06",
+    "ordinal": 0
+  },
+  {
+    "problemId": "omega",
+    "eventId": "omega-ad23d18147bf",
+    "source": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/379.md",
+    "date": "2026-11-24",
+    "ordinal": 0
+  },
+  {
+    "problemId": "abc-number-fields",
+    "eventId": "abc-number-fields-491612d1208c",
+    "source": "https://math.mit.edu/~drew/abc/",
+    "date": "2026-12-12",
+    "ordinal": 0
+  },
+  {
+    "problemId": "dedekind-erh",
+    "eventId": "dedekind-erh-8f1404fb9db5",
+    "source": "https://math.mit.edu/~drew/erh/",
+    "date": "2026-12-12",
+    "ordinal": 0
+  },
+  {
+    "problemId": "bsd",
+    "eventId": "bsd-26fc6fd13647",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md#family-002",
+    "date": "2026-10-06",
+    "ordinal": 0
+  },
+  {
+    "problemId": "hodge",
+    "eventId": "hodge-33bde0e36f7b",
+    "source": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/history.md",
+    "date": "2026-10-07",
+    "ordinal": 0
+  },
+  {
+    "problemId": "abc-rational",
+    "eventId": "abc-rational-7230f0f86b75",
+    "source": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "date": "2026-12-12",
+    "ordinal": 0
+  },
+  {
+    "problemId": "abc-integer",
+    "eventId": "abc-integer-cd3deb29b3c6",
+    "source": "https://math.mit.edu/~drew/abc/",
+    "date": "2026-12-12",
+    "ordinal": 0
+  },
+  {
+    "problemId": "abc-integer",
+    "eventId": "abc-integer-49986e45ae9f",
+    "source": "https://arxiv.org/abs/2612.15853",
+    "date": "2026-12-09",
+    "ordinal": 0
+  },
+  {
+    "problemId": "abc-integer",
+    "eventId": "abc-integer-2cc674c67d7c",
+    "source": "https://arxiv.org/abs/2612.02284",
+    "date": "2026-12-01",
+    "ordinal": 0
+  }
+]

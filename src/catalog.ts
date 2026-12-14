@@ -1,3 +1,4 @@
+import {targets} from "./research";
 import { esc as h, a, link, href, loadScript } from "./ui";
 import { norm } from "./core";
 import katex from "katex";
@@ -169,7 +170,7 @@ export async function wireCatalog(ctx: any) {
         ? '<article class="prose"><h2>' +
           h(m.title) +
           "</h2>" +
-          evidence(m, c, d, last, ps) +
+          targets(m,ctx) + evidence(m, c, d, last, ps) +
           "</article>"
         : "<p>该日期未收录这篇手稿。</p>");
     return;

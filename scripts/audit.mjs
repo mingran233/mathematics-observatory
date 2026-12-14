@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {pilotAudit} from './pilot-audit.mjs';
 import {compile} from './import.mjs';
 import {stats,at} from '../src/core.ts';
 const db=compile(),date=db.cutoff.slice(0,10),totals=stats(db.problems,date);
@@ -32,5 +33,5 @@ const md=[
  '| 问题 | 日期 | 状态 / 归属 |','|---|---|---|',
  ...[['hopf-s6','2026-08-23'],['hopf-s6','2026-08-27'],['effective-mordell',date],['mordell',date],['primitive-set',date],['omega','2026-10-06'],['omega','2026-11-24']].map(([id,d])=>{let p=db.problems.find(x=>x.id===id),st=at(p,d);return '| '+[p.zh,d,({open:'开放',solved:'已证明',refuted:'已证伪'})[st.state]+' / '+({ai:'AI',human:'人类',open:'待解决'})[st.lead]].join(' | ')+' |'}),''
 ].join('\n');
-fs.writeFileSync('快照核对.md',md);
+fs.writeFileSync('快照核对.md',md+(db.pilot?pilotAudit(db):""));
 console.log(totals,'有题方向',110-gaps.length,'首发映射',launch.length,'其中关联问题页',launch.filter(x=>x.problemIds.length).length);
