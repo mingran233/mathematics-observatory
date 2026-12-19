@@ -1,0 +1,300 @@
+{
+  "problems": [
+    {
+      "id": "beal",
+      "zh": "比尔猜想",
+      "en": "Beal’s conjecture",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "aliases": [
+        "Beal conjecture",
+        "比尔猜想"
+      ],
+      "summary": "与费马大定理不同，三个幂的指数可以各不相同。",
+      "statement": "正整数满足 xⁱ+yʲ=zᵏ 且 i、j、k 均至少为 3 时，x、y、z 是否必有公共素因子？",
+      "sources": [
+        {
+          "label": "Beal’s conjecture and primes of order three",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+        },
+        {
+          "label": "成果组 385 形式化范围",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-14",
+          "kind": "进展",
+          "model": "OpenAI 内部模型",
+          "title": "不同指数的完全幂方程证明公开",
+          "detail": "论文与 Lean 工程同时发布。令三个指数相等并约去公因子即可推出费马大定理。",
+          "source": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "batch": "openai-385",
+          "major": true
+        }
+      ]
+    },
+    {
+      "id": "erdos-mollin-walsh",
+      "zh": "连续三个强数猜想",
+      "en": "Erdős–Mollin–Walsh conjecture",
+      "field": "数论",
+      "sub": "丢番图方程",
+      "aliases": [
+        "Erdos-Mollin-Walsh",
+        "powerful numbers"
+      ],
+      "summary": "若每个整除正整数 n 的素数的平方也整除 n，就称 n 为强数。",
+      "statement": "是否不存在三个连续的正整数，使它们全是强数？",
+      "sources": [
+        {
+          "label": "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
+        },
+        {
+          "label": "成果组 385 形式化范围",
+          "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-14",
+          "kind": "进展",
+          "model": "OpenAI 内部模型",
+          "title": "强数三项等差数列的公差下界",
+          "detail": "作者报告公差至少为 3，排除了公差 1 和 2。该论文的计算论证不在本组两项 Lean 核验之内。",
+          "source": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+          "batch": "openai-385",
+          "major": true
+        }
+      ]
+    }
+  ],
+  "events": {
+    "beal": {
+      "sources": [
+        {
+          "label": "Sutherland · 比尔猜想通过独立 Lean 检查",
+          "url": "https://math.mit.edu/~drew/beal/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "kind": "首解",
+        "title": "比尔猜想通过独立 Lean 检查",
+        "detail": "Beal 挑战与 Formal Conjectures 的表述匹配，公因子形式的结论通过全部检查。",
+        "source": "https://math.mit.edu/~drew/beal/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "fermat": {
+      "sources": [
+        {
+          "label": "Sutherland · 由比尔猜想推出费马大定理",
+          "url": "https://math.mit.edu/~drew/beal/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "kind": "Lean 验证",
+        "title": "由比尔猜想推出费马大定理",
+        "detail": "FermatLastTheorem 挑战通过核验。这是已有定理的新证明。",
+        "source": "https://math.mit.edu/~drew/beal/",
+        "major": true,
+        "model": "OpenAI 内部模型"
+      }
+    },
+    "padic-schanuel": {
+      "sources": [
+        {
+          "label": "Sutherland · p 进 Schanuel 挑战通过核验",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-14",
+        "kind": "首解",
+        "title": "p 进 Schanuel 挑战通过核验",
+        "detail": "PadicSchanuel 涵盖各素数 p 的指数收敛开圆盘，与复指数结果分别核验。",
+        "source": "https://math.mit.edu/~drew/leopoldt/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai",
+        "batch": "oai-padic-check"
+      }
+    },
+    "leopoldt": {
+      "sources": [
+        {
+          "label": "Sutherland · Leopoldt 单位秩公式通过核验",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-14",
+        "kind": "首解",
+        "title": "Leopoldt 单位秩公式通过核验",
+        "detail": "PadicLogarithms.leopoldt 针对任意一组基本单位。",
+        "source": "https://math.mit.edu/~drew/leopoldt/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai",
+        "batch": "oai-padic-check"
+      }
+    },
+    "gross-kuzmin": {
+      "sources": [
+        {
+          "label": "Sutherland · Gross–Kuz’min 局部范数公式通过核验",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-14",
+        "kind": "首解",
+        "title": "Gross–Kuz’min 局部范数公式通过核验",
+        "detail": "grossKuzmin_localNormLog 给出局部范数对数张成的超平面，不推广到 Gross 首项公式。",
+        "source": "https://math.mit.edu/~drew/leopoldt/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai",
+        "batch": "oai-padic-check"
+      }
+    },
+    "odd-zeta-independence": {
+      "sources": [
+        {
+          "label": "Sutherland · π 与所有奇数 ζ 值联合代数独立",
+          "url": "https://math.mit.edu/~drew/leopoldt/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-14",
+        "kind": "首解",
+        "title": "π 与所有奇数 ζ 值联合代数独立",
+        "detail": "HoffmanBasis 的核验目标包括 π 与 ζ(3)、ζ(5) 等在代数数域上的代数独立性。",
+        "source": "https://math.mit.edu/~drew/leopoldt/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai",
+        "batch": "oai-padic-check"
+      }
+    },
+    "abc-integer": {
+      "sources": [
+        {
+          "label": "Sutherland · 四项 abc 例外集重新比对通过",
+          "url": "https://math.mit.edu/~drew/abc/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "kind": "Lean 验证",
+        "title": "四项 abc 例外集重新比对通过",
+        "detail": "修正 MinimalFourTermException 挑战文件后，两项此前失败的比较均通过。证明导出内容未改变。",
+        "source": "https://math.mit.edu/~drew/abc/",
+        "major": true,
+        "model": "OpenAI 内部模型"
+      }
+    },
+    "vojta": {
+      "sources": [
+        {
+          "label": "Sutherland · 截断 Vojta 高度不等式通过复核",
+          "url": "https://math.mit.edu/~drew/vojta/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "kind": "首解",
+        "title": "截断 Vojta 高度不等式通过复核",
+        "detail": "TruncatedVojta、EffectiveVojta 和 UnboundedVojta 均通过检查。此次修正了挑战文件的辅助证明。",
+        "source": "https://math.mit.edu/~drew/vojta/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai"
+      }
+    },
+    "zilber-pink": {
+      "sources": [
+        {
+          "label": "Sutherland · 混合 Shimura 簇的有效 Zilber–Pink 通过复核",
+          "url": "https://math.mit.edu/~drew/zilber-pink/"
+        }
+      ],
+      "event": {
+        "date": "2026-12-16",
+        "kind": "首解",
+        "title": "混合 Shimura 簇的有效 Zilber–Pink 通过复核",
+        "detail": "EffectiveZilberPink 通过检查，给出最优子簇总次数的可计算界。",
+        "source": "https://math.mit.edu/~drew/zilber-pink/",
+        "major": true,
+        "model": "OpenAI 内部模型",
+        "state": "solved",
+        "lead": "ai"
+      }
+    }
+  },
+  "batches": [
+    {
+      "id": "openai-385",
+      "date": "2026-12-14",
+      "title": "OpenAI · 比尔猜想与强数等差数列",
+      "summary": "第 385 组共四篇手稿。形式化目标包括比尔猜想和由此推出的费马大定理，连续强数的结论单独记录。",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026",
+      "manuscripts": 4,
+      "papers": [
+        {
+          "id": "oai-1c6f39c619b960df",
+          "title": "Beal’s conjecture and primes of order three"
+        },
+        {
+          "id": "oai-08ba16478b8bd9d7",
+          "title": "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions"
+        },
+        {
+          "id": "oai-f74c20436573508d",
+          "title": "Simultaneous adelic comparison and arithmetic tensor geometry"
+        },
+        {
+          "id": "oai-1c0c9365a7921989",
+          "title": "Absolute spectral height inequalities on the projective line"
+        }
+      ]
+    },
+    {
+      "id": "oai-padic-check",
+      "date": "2026-12-14",
+      "title": "p 进指数、单位秩与奇数 ζ 值通过核验",
+      "summary": "Sutherland 公布第 382 组的补充检查结果，涉及 p 进指数、对数、奇数 ζ 值及周期逼近等目标。",
+      "url": "https://math.mit.edu/~drew/leopoldt/"
+    }
+  ],
+  "edges": [
+    {
+      "from": "beal",
+      "to": "fermat",
+      "type": "指数相同并约去公因子",
+      "date": "2026-12-14",
+      "source": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md"
+    }
+  ],
+  "links": {
+    "oai-1c6f39c619b960df": [
+      "beal",
+      "fermat"
+    ],
+    "oai-08ba16478b8bd9d7": [
+      "erdos-mollin-walsh"
+    ]
+  }
+}

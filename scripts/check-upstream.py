@@ -11,8 +11,8 @@ nexus = runpy.run_path(str(root / 'scripts/import-proof-index.py'))
 pins = {
     'openai/math': catalog['commit'],
     nexus['REPO']: nexus['PIN'],
-    # Latest review inspected. Dec 13 reports drift only, no new checks.
-    'mathvet/mathvet': '91241707b3a5c18a1923db1b61b5392d1ba607f7',
+    # Latest review inspected. Latest commit reports drift only, no new checks.
+    'mathvet/mathvet': '46f665fc026cc19963b5f5ca30ae80a21189051e',
 }
 def check(item):
     repo, expected = item

@@ -1,10 +1,10 @@
 # OpenAI 手稿目录的来源与读法
 
-固定截点为 2026-12-13 16:00 UTC。每篇手稿保留它最先公开的日期。目录路径中的九月、十月日期可能是写作或修订日期，不会被用来提前回放。
+固定截点为 2026-12-19 16:04 UTC。每篇手稿保留它最先公开的日期。目录路径中的九月、十月日期可能是写作或修订日期，不会被用来提前回放。
 
 ## 版本与授权
 
-- 首发和截点分别使用 OpenAI 仓库的两个不可变提交。中间保留公开修订节点，撤回记录指向首发版本和撤回说明。原作者为 OpenAI，生成者为其内部模型。原仓库的目录、标题、摘要、论文 TeX 和形式化材料由 Apache-2.0 覆盖。本站从目录中提取摘要、清理排版标记、关联版本并另写中文说明。[首发目录](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md) · [截点版本](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md) · [许可证](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/LICENSE)
+- 首发和截点分别使用 OpenAI 仓库的两个不可变提交。中间保留公开修订节点，撤回记录指向首发版本和撤回说明。原作者为 OpenAI，生成者为其内部模型。原仓库的目录、标题、摘要、论文 TeX 和形式化材料由 Apache-2.0 覆盖。本站从目录中提取摘要、清理排版标记、关联版本并另写中文说明。[首发目录](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md) · [截点版本](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/CONTENTS.md) · [许可证](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/LICENSE)
 - MathVet 固定到提交 bfe0260b9fd25fc053ad21f67cd7839ffcfeb682。使用逐篇定理位置表和逐个 Comparator 检查表。其数据说明逐项列明作者摘要、论文 TeX 段落及其衍生标记的 Apache-2.0 授权。保留许可证和原数据的压缩副本。检查状态是特定目标上的核对，成果组的结论不能自动分配给组内每一条定理。[提取方法和授权](https://github.com/mathvet/mathvet/blob/bfe0260b9fd25fc053ad21f67cd7839ffcfeb682/dataset/README.md) · [逐篇定理](https://github.com/mathvet/mathvet/blob/bfe0260b9fd25fc053ad21f67cd7839ffcfeb682/dataset/paper_main_theorems.json) · [检查记录](https://github.com/mathvet/mathvet/blob/bfe0260b9fd25fc053ad21f67cd7839ffcfeb682/reviews/openai-math/challenge-status.json)
 - 评估了 VibeMath 的来源适配器及静态发布方式。其适配器面向 VibeMathed 数据接口，无法重建 OpenAI 首发与撤回版本之间的逐稿关联。本工程直接导入一手来源。VibeMath 代码为 MIT，自编数据为 CC BY 4.0，VibeMathed 导入数据另需署名。本站没有复制该站的结构化数据。[适配器](https://github.com/cyanseek/VibeMath/tree/b97b11de6be385c3c7b10aeca8863bf244b96611/adapters) · [数据授权](https://github.com/cyanseek/VibeMath/blob/b97b11de6be385c3c7b10aeca8863bf244b96611/DATA_LICENSE.md)
 
@@ -22,6 +22,12 @@
 - [Schanuel](https://math.mit.edu/~drew/schanuel/) 的独立记录逐项标明复数版、四指数以及 e 和 π 的代数独立性检查通过。不能推广到 p 进版本或整个成果组。
 - [abc](https://math.mit.edu/~drew/abc/) 的 ClassicalABC、EffectiveABC、SharpHigherABC 通过。数域条目以 [SharpHigherABC](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/SharpHigherABC.lean#L50-L63) 取 n=2、底域 ℚ、扩域次数上界 d 得出。四项例外集有两个比对失败。指定三层幂塔常数的旧条目保留原状态。
 - [扩展黎曼猜想](https://math.mit.edu/~drew/erh/) 的检查含所有数域。经典 RH 和狄利克雷版沿用已有的首解日期。检查结果针对形式化命题，论文含义仍需逐项核对。
+
+## 12 月 14 日至 16 日补核
+
+[第 385 组](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)新增四篇手稿。[比尔猜想与费马大定理](https://math.mit.edu/~drew/beal/)的检查均通过。12 月 15 日 [四项 abc 例外集](https://math.mit.edu/~drew/abc/)已通过复核。MathVet 的新提交 46f665fc0 仅报告版本变动。
+
+[Alpöge 团队](https://github.com/AndrewVSutherland/alpoge-anon-claude)于 12 日公开原始证明。本站采用 [16 日可读版完整核验记录](https://math.mit.edu/~drew/alpoge-anon-claude/)的日期为保守记账日。41 项声明关联到本站 23 道既有问题。其中 4 道另有通过核验的证明，同日记录不用于判断团队间的优先权。独立验证针对形式化陈述。
 
 ## 重建
 

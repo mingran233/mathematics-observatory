@@ -522,7 +522,7 @@
       "title": "OpenAI · 超越数论、丢番图问题与扩展黎曼猜想",
       "manuscripts": 12,
       "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
-      "summary": "成果组 382、383、384 分别新增 8、3、1 篇手稿。Sutherland 独立检查了部分 Lean 目标。整数 abc 的三项主要挑战通过检查，四项例外集 MinimalFourTermException 有两项比对失败。论文、形式化范围与独立核验分开记录。",
+      "summary": "成果组 382、383、384 分别新增 8、3、1 篇手稿。Sutherland 独立检查了部分 Lean 目标。整数 abc 的三项主要挑战通过检查，四项例外集 MinimalFourTermException 在 12 月 12 日有两项比对失败，后续复核见整数 abc 时间线。论文、形式化范围与独立核验分开记录。",
       "papers": [
         {
           "id": "oai-888d2655525a7ec6",

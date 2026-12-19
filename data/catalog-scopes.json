@@ -3105,189 +3105,202 @@
   ]
  },
  "382": {
-  "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md",
+  "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/382.md",
   "targets": [
    {
     "title": "Complex Schanuel conjecture",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/Schanuel.lean#L40-L41"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/Schanuel.lean#L40-L41"
    },
    {
     "title": "Rank of the exponential differentials and realization of additive maps by derivations",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/SchanuelDiscrepancies.lean#L18-L26"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/SchanuelDiscrepancies.lean#L18-L26"
    },
    {
     "title": "$p$-adic Schanuel bound and rank of the exponential differentials",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicSchanuel.lean#L29-L36"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicSchanuel.lean#L29-L36"
    },
    {
     "title": "Algebraic independence of $e$ and $\\pi$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/AlgebraicIndependenceEPi.lean#L31-L32"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/AlgebraicIndependenceEPi.lean#L31-L32"
    },
    {
     "title": "Algebraic independence of $e^\\beta$ and $\\pi$ for nonzero algebraic $\\beta$, and of $e+\\pi$ and $e\\pi$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/AlgebraicIndependenceExpPi.lean#L12-L17"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/AlgebraicIndependenceExpPi.lean#L12-L17"
    },
    {
     "title": "Transcendence of $e^e$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/TranscendentalExpExp.lean#L31"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/TranscendentalExpExp.lean#L31"
    },
    {
     "title": "Transcendence of $2^e$ and all nontrivial integer-power products of $e^e$ and $2^e$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExponentialPowers.lean#L9-L13"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ExponentialPowers.lean#L9-L13"
    },
    {
     "title": "Complex four exponentials conjecture; transcendence of $2^t$ or $3^t$ for irrational real $t$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/FourExponentials.lean#L39-L49"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/FourExponentials.lean#L39-L49"
    },
    {
     "title": "Strong four exponentials theorem in logarithmic form",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ComplexFourExponentials.lean#L12-L14"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ComplexFourExponentials.lean#L12-L14"
    },
    {
     "title": "Algebraic independence of complex logarithms, and of $\\pi$ together with the logarithms of all primes",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ComplexLogarithms.lean#L15-L23"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ComplexLogarithms.lean#L15-L23"
    },
    {
     "title": "Algebraic independence of $p$-adic logarithms and generators of their polynomial relations",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicLogarithms.lean#L38-L50"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicLogarithms.lean#L38-L50"
    },
    {
     "title": "Lower bound for nonzero integer polynomials evaluated at independent $p$-adic logarithms",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicLogarithms.lean#L54-L60"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicLogarithms.lean#L54-L60"
    },
    {
     "title": "$p$-adic four exponentials conjecture on the exponential disk",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicLogarithms.lean#L64-L68"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicLogarithms.lean#L64-L68"
    },
    {
     "title": "Leopoldt’s rank formula for fundamental units",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicLogarithms.lean#L79-L84"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicLogarithms.lean#L79-L84"
    },
    {
     "title": "Local norm logarithms of $p$-units span the sum-zero hyperplane",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PadicLogarithms.lean#L93-L104"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PadicLogarithms.lean#L93-L104"
    },
    {
     "title": "Joint algebraic independence of $\\pi$ and all odd zeta values from $\\zeta(3)$ onward",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HoffmanBasis.lean#L56-L59"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/HoffmanBasis.lean#L56-L59"
    },
    {
     "title": "Hoffman basis over the rationals and the algebraic numbers",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HoffmanBasis.lean#L62-L65"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/HoffmanBasis.lean#L62-L65"
    },
    {
     "title": "Zagier’s dimension formula over the rationals",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ZagierMZV.lean#L96-L97"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ZagierMZV.lean#L96-L97"
    },
    {
     "title": "Irrationality of every odd zeta value from $\\zeta(3)$ onward and transcendence of $\\zeta(3)$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/RiemannZetaValues.lean#L37-L64"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/RiemannZetaValues.lean#L37-L64"
    },
    {
     "title": "Irrationality exponent of irrational real curve periods",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/CurvePeriodApproximation.lean#L37-L39"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/CurvePeriodApproximation.lean#L37-L39"
    },
    {
     "title": "Polynomial and simultaneous approximation of transcendental real curve periods",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/CurvePeriodApproximation.lean#L44-L61"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/CurvePeriodApproximation.lean#L44-L61"
    },
    {
     "title": "Sharp approximation bounds for integer polynomials at $\\pi$ and simultaneous rational approximations to its powers",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/PiPolynomialApproximation.lean#L13-L28"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/PiPolynomialApproximation.lean#L13-L28"
    },
    {
     "title": "Subspace theorem for projective points over number fields",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/CurvePeriodSubspace.lean#L62-L79"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/CurvePeriodSubspace.lean#L62-L79"
    },
    {
     "title": "Subspace theorem for integer vectors",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/CurvePeriodSubspace.lean#L84-L94"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/CurvePeriodSubspace.lean#L84-L94"
    }
   ]
  },
  "383": {
-  "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md",
+  "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/383.md",
   "targets": [
    {
     "title": "Integer $abc$: finiteness of exceptions, the uniform inequality, and finiteness above quality $1+\\varepsilon$",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ClassicalABC.lean#L46-L66"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ClassicalABC.lean#L46-L66"
    },
    {
     "title": "Explicit threshold for the logarithmic radical and explicit $abc$ inequality",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean#L59-L69"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveABC.lean#L59-L69"
    },
    {
     "title": "Strict cutoff and attainment of the least multiplier",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean#L73-L81"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveABC.lean#L73-L81"
    },
    {
     "title": "Primitive recursive computation of all maximizing triples and of the optimum",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean#L86-L103"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveABC.lean#L86-L103"
    },
    {
     "title": "Higher $abc$ for zero-sum tuples of bounded relative coordinate-ratio degree; no exceptional hypersurface for triples",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/SharpHigherABC.lean#L50-L63"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/SharpHigherABC.lean#L50-L63"
    },
    {
     "title": "Smallest closed exception for four terms and computation of its curve equations",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/MinimalFourTermException.lean#L378-L379"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/MinimalFourTermException.lean#L384-L385"
    },
    {
     "title": "Truncated Vojta inequality in bounded degree",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/TruncatedVojta.lean#L281-L291"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/TruncatedVojta.lean#L282-L292"
    },
    {
     "title": "Finite encodings and computation of the exceptional set and additive constant",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveVojta.lean#L1035-L1045"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveVojta.lean#L1040-L1050"
    },
    {
     "title": "Computation of an exceptional set for any prescribed integer constant in positive dimension",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveVojta.lean#L1049-L1053"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveVojta.lean#L1054-L1058"
    },
    {
     "title": "Relative truncated Vojta inequality with a varying base field and relative ramification term",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/UnboundedVojta.lean#L284-L298"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/UnboundedVojta.lean#L285-L299"
    },
    {
     "title": "Ample height bound for positive slopes below the threshold outside the geometric exceptional locus",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/TruncatedVojta.lean#L381-L392"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/TruncatedVojta.lean#L382-L393"
    },
    {
     "title": "Strong Bombieri–Lang over finitely generated fields of characteristic zero and finiteness of integral sections",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/TruncatedVojta.lean#L405-L422"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/TruncatedVojta.lean#L406-L423"
    },
    {
     "title": "Computable bound for the total degree of all optimal subvarieties",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveZilberPink.lean#L996-L1004"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveZilberPink.lean#L1003-L1011"
    },
    {
     "title": "Computable listing of optima, defects, and special closures without repetition",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveZilberPink.lean#L1008-L1019"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/EffectiveZilberPink.lean#L1015-L1026"
    }
   ]
  },
  "384": {
-  "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md",
+  "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/384.md",
   "targets": [
    {
     "title": "Extended Riemann hypothesis for Dedekind zeta functions of all number fields",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L110-L111"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L110-L111"
    },
    {
     "title": "Classical Riemann hypothesis",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L58"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L58"
    },
    {
     "title": "Generalized Riemann hypothesis for primitive Dirichlet characters",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L81-L84"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L81-L84"
    },
    {
     "title": "Holomorphy in the strip and location of zeros for finite-order Hecke $L$-functions",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean#L66-L69"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/HeckeArtin.lean#L66-L69"
    },
    {
     "title": "Location of zeros and poles for Artin $L$-functions",
-    "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HeckeArtin.lean#L102-L108"
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/HeckeArtin.lean#L102-L108"
+   }
+  ]
+ },
+ "385": {
+  "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md",
+  "targets": [
+   {
+    "title": "Beal’s conjecture",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/Beal.lean#L22-L26"
+   },
+   {
+    "title": "Fermat’s Last Theorem",
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/ComparatorChallenges/FermatLastTheorem.lean#L22"
    }
   ]
  }

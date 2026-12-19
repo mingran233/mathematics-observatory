@@ -104,7 +104,9 @@ test("首解、公告和后续形式化按当日公开记录计算", () => {
   assert.equal(at(f, "2000-01-01").lead, "human");
   assert.equal(at(f, last).lead, "human");
   assert.ok(at(f, last).events.some((e) => eventModels(e).length));
-  assert.equal(at(get("effective-mordell"), last).lead, "open");
+  assert.equal(at(get("effective-mordell"), "2026-12-11").lead, "open");
+  assert.equal(at(get("effective-mordell"), "2026-12-16").first.lead, "joint");
+  assert.equal(at(get("beal"), "2026-12-15").lead, "ai");
   assert.equal(at(get("mordell"), last).lead, "human");
   assert.equal(at(get("unit-distance"), last).state, "refuted");
   assert.equal(at(get("unit-distance-extremal"), last).state, "open");
@@ -146,7 +148,7 @@ test("搜索、模型协作和活跃度去重", () => {
     earnActivity([
       {
         p: get("effective-mordell"),
-        e: get("effective-mordell").events.at(-1),
+        e: get("effective-mordell").events.find(e => e.batch === "alpoge-dec7"),
       },
     ]),
     [],

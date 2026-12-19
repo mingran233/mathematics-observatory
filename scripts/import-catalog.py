@@ -29,6 +29,7 @@ RELEASES = [
     ("2026-11-24", "3344da59991ed94f9ba711217b29c1d760badfa6"),
     ("2026-12-04", "231fff3d84657fd4e36282e32c099d048bbe6b68"),
     ("2026-12-12", "0a7d702ba75db81ba09de7600adeefcd637588c1"),
+    ("2026-12-14", "d8a83e95f2784780115951f4e26343f0de305676"),
 ]
 FIELDS = {
     "Number theory": "数论", "Algebraic and complex geometry": "几何",
@@ -483,7 +484,7 @@ def build():
     assert len(initial) == 722
     assert len({r["history"][0]["family"] for r in initial}) == 372
     assert len(set(r["id"] for r in records.values())) == len(records)
-    catalog = {"cutoff": "2026-12-13T16:52:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
+    catalog = {"cutoff": "2026-12-19T16:04:00Z", "initialCommit": RELEASES[0][1], "commit": sha,
                "releases": summaries, "initialCount": len(initial), "initialFamilies": 372,
                "historyUrl": source_url(sha,"history.md"), "source": source_url(sha,"CONTENTS.md"),
                "mathvetUrl": f"https://github.com/mathvet/mathvet/tree/{MATHVET}/reviews/openai-math",
